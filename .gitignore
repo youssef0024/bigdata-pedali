@@ -1,0 +1,27 @@
+﻿# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Spark / Java / Maven / Ivy
+target/
+derby.log
+metastore_db/
+.ivy2/
+*.jar
+
+# Logs, données brutes, checkpoints & exports lourds
+logs/
+*.log
+checkpoints/
+outputs/*.png
+data/
+lake/
+
+# Secrets & OS
+.env
+.env.*
+Thumbs.db
+Desktop.ini
