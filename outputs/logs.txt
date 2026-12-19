@@ -1,0 +1,1146 @@
+PS C:\users\asus\Downloads\pedali_bigdata_complete_v3> docker exec pedali-jupyter sh -c "ls -la /home/jovyan/.ivy2/jars /opt/spark/jars /usr/local/spark/jars 2>/dev/null | head -n 60"
+/usr/local/spark/jars:
+total 413364
+drwxr-xr-x 1 root root     4096 Dec 15 03:18 .
+drwxr-xr-x 1 root root     4096 Dec 15 03:18 ..
+-rw-r--r-- 1 root root   136363 Oct 27 01:02 HikariCP-2.5.1.jar
+-rw-r--r-- 1 root root   232470 Oct 27 01:02 JLargeArrays-1.5.jar
+-rw-r--r-- 1 root root  1175798 Oct 27 01:02 JTransforms-3.1.jar
+-rw-r--r-- 1 root root   474620 Oct 27 01:02 RoaringBitmap-1.6.10.jar
+-rw-r--r-- 1 root root   236660 Oct 27 01:02 ST4-4.0.4.jar
+-rw-r--r-- 1 root root   255256 Oct 27 01:02 aircompressor-2.0.3.jar
+-rw-r--r-- 1 root root  1662620 Oct 27 01:02 algebra_2.13-2.8.0.jar
+-rw-r--r-- 1 root root   167761 Oct 27 01:02 antlr-runtime-3.5.2.jar
+-rw-r--r-- 1 root root   326305 Oct 27 01:02 antlr4-runtime-4.13.1.jar
+-rw-r--r-- 1 root root    27419 Oct 27 01:02 aopalliance-repackaged-3.0.6.jar
+-rw-r--r-- 1 root root   199147 Oct 27 01:02 arpack-3.2.0.jar
+-rw-r--r-- 1 root root  1194003 Oct 27 01:02 arpack_combined_all-0.1.jar
+-rw-r--r-- 1 root root    14797 Oct 27 01:02 arrow-compression-19.0.0.jar
+-rw-r--r-- 1 root root   121518 Oct 27 01:02 arrow-format-19.0.0.jar
+-rw-r--r-- 1 root root   118167 Oct 27 01:02 arrow-memory-core-19.0.0.jar
+-rw-r--r-- 1 root root    10829 Oct 27 01:02 arrow-memory-netty-19.0.0.jar
+-rw-r--r-- 1 root root    32356 Oct 27 01:02 arrow-memory-netty-buffer-patch-19.0.0.jar
+-rw-r--r-- 1 root root  1594858 Oct 27 01:02 arrow-vector-19.0.0.jar
+-rw-r--r-- 1 root root    20891 Oct 27 01:02 audience-annotations-0.12.0.jar
+-rw-r--r-- 1 root root   718936 Oct 27 01:02 avro-1.12.1.jar
+-rw-r--r-- 1 root root   192853 Oct 27 01:02 avro-ipc-1.12.1.jar
+-rw-r--r-- 1 root root   189536 Oct 27 01:02 avro-mapred-1.12.1.jar
+-rw-r--r-- 1 root root   284830 Oct 27 01:02 blas-3.2.0.jar
+-rw-r--r-- 1 root root    81671 Oct 27 01:02 breeze-macros_2.13-2.1.0.jar
+-rw-r--r-- 1 root root 13334870 Oct 27 01:02 breeze_2.13-2.1.0.jar
+-rw-r--r-- 1 root root  5339598 Oct 27 01:02 cats-kernel_2.13-2.8.0.jar
+-rw-r--r-- 1 root root    58683 Oct 27 01:02 chill-java-0.10.0.jar
+-rw-r--r-- 1 root root   212772 Oct 27 01:02 chill_2.13-0.10.0.jar
+-rw-r--r-- 1 root root   110167 Oct 27 01:02 commons-cli-1.11.0.jar
+-rw-r--r-- 1 root root   420480 Oct 27 01:02 commons-codec-1.22.0.jar
+-rw-r--r-- 1 root root   898652 Oct 27 01:02 commons-collections4-4.5.0.jar
+-rw-r--r-- 1 root root   173752 Oct 27 01:02 commons-compiler-3.1.9.jar
+-rw-r--r-- 1 root root  1117221 Oct 27 01:02 commons-compress-1.28.0.jar
+-rw-r--r-- 1 root root   166244 Oct 27 01:02 commons-crypto-1.1.0.jar
+-rw-r--r-- 1 root root   160519 Oct 27 01:02 commons-dbcp-1.4.jar
+-rw-r--r-- 1 root root   609182 Oct 27 01:02 commons-io-2.22.0.jar
+-rw-r--r-- 1 root root   284220 Oct 27 01:02 commons-lang-2.6.jar
+-rw-r--r-- 1 root root   713862 Oct 27 01:02 commons-lang3-3.20.0.jar
+-rw-r--r-- 1 root root  2213560 Oct 27 01:02 commons-math3-3.6.1.jar
+-rw-r--r-- 1 root root    96221 Oct 27 01:02 commons-pool-1.5.4.jar
+-rw-r--r-- 1 root root   264873 Oct 27 01:02 commons-text-1.15.0.jar
+-rw-r--r-- 1 root root    85617 Oct 27 01:02 compress-lzf-1.2.0.jar
+-rw-r--r-- 1 root root  3274774 Oct 27 01:02 curator-client-5.9.0.jar
+-rw-r--r-- 1 root root   343451 Oct 27 01:02 curator-framework-5.9.0.jar
+-rw-r--r-- 1 root root   318709 Oct 27 01:02 curator-recipes-5.9.0.jar
+-rw-r--r-- 1 root root   366748 Oct 27 01:02 datanucleus-api-jdo-4.2.4.jar
+-rw-r--r-- 1 root root  2016766 Oct 27 01:02 datanucleus-core-4.1.17.jar
+-rw-r--r-- 1 root root  1908681 Oct 27 01:02 datanucleus-rdbms-4.1.19.jar
+-rw-r--r-- 1 root root  1022777 Oct 27 01:02 datasketches-java-6.2.0.jar
+-rw-r--r-- 1 root root   109882 Oct 27 01:02 datasketches-memory-3.0.2.jar
+-rw-r--r-- 1 root root  3544643 Dec 15 03:18 derby-10.17.1.0.jar
+-rw-r--r-- 1 root root    88705 Oct 27 01:02 derbyshared-10.16.1.1.jar
+-rw-r--r-- 1 root root   252754 Oct 27 01:02 derbytools-10.16.1.1.jar
+-rw-r--r-- 1 root root    15935 Oct 27 01:02 dropwizard-metrics-hadoop-metrics2-reporter-0.1.2.jar
+-rw-r--r-- 1 root root    10763 Oct 27 01:02 failureaccess-1.0.3.jar
+-rw-r--r-- 1 root root   110881 Oct 27 01:02 flatbuffers-java-25.2.10.jar
+PS C:\users\asus\Downloads\pedali_bigdata_complete_v3> docker exec pedali-jupyter sh -c "echo HOME=$HOME; ls -la /root/.ivy2/jars /home/jovyan/.ivy2/jars 2>/dev/null | grep -iE 'delta|hadoop-aws|graphframes|aws-java-sdk|bundle'"
+HOME=C:Usersasus
+PS C:\users\asus\Downloads\pedali_bigdata_complete_v3> docker exec pedali-jupyter cat /home/jovyan/work/scripts/common_spark.py
+from pyspark.sql import SparkSession
+
+
+def get_spark(app_name="PedaliBigData", with_delta=False):
+    builder = (
+        SparkSession.builder
+        .appName(app_name)
+        .master("spark://spark-master:7077")
+        .config("spark.hadoop.fs.s3a.endpoint", "http://s3:8333")
+        .config("spark.hadoop.fs.s3a.access.key", "any")
+        .config("spark.hadoop.fs.s3a.secret.key", "any")
+        .config("spark.hadoop.fs.s3a.path.style.access", "true")
+        .config("spark.hadoop.fs.s3a.impl", "org.apache.hadoop.fs.s3a.S3AFileSystem")
+        .config("spark.hadoop.fs.s3a.connection.ssl.enabled", "false")
+    )
+    if with_delta:
+        builder = (
+            builder
+            .config("spark.sql.extensions", "io.delta.sql.DeltaSparkSessionExtension")
+            .config("spark.sql.catalog.spark_catalog", "org.apache.spark.sql.delta.catalog.DeltaCatalog")
+        )
+    return builder.getOrCreate()
+PS C:\users\asus\Downloads\pedali_bigdata_complete_v3> docker exec -e HOME=/root pedali-jupyter sh -c "find / -name '*delta-spark*.jar' -o -name '*hadoop-aws*.jar' -o -name '*graphframes*.jar' -o -name '*aws-java-sdk-bundle*.jar' -o -name '*bundle*.jar' 2>/dev/null"
+/root/.ivy2.5.2/cache/io.delta/delta-spark_4.3_2.13/jars/delta-spark_4.3_2.13-4.5.0.jar
+/root/.ivy2.5.2/cache/software.amazon.awssdk/bundle/jars/bundle-2.23.19.jar
+/root/.ivy2.5.2/cache/software.amazon.awssdk/bundle/jars/bundle-2.35.4.jar
+/root/.ivy2.5.2/cache/org.apache.hadoop/hadoop-aws/jars/hadoop-aws-3.5.0.jar
+/root/.ivy2.5.2/cache/org.apache.hadoop/hadoop-aws/jars/hadoop-aws-3.4.0.jar
+/root/.ivy2.5.2/cache/io.graphframes/graphframes-spark4_2.13/jars/graphframes-spark4_2.13-0.10.0.jar
+/root/.ivy2.5.2/cache/io.graphframes/graphframes-graphx-spark4_2.13/jars/graphframes-graphx-spark4_2.13-0.10.0.jar
+/root/.ivy2.5.2/jars/org.apache.hadoop_hadoop-aws-3.5.0.jar
+/root/.ivy2.5.2/jars/software.amazon.awssdk_bundle-2.23.19.jar
+/root/.ivy2.5.2/jars/io.graphframes_graphframes-graphx-spark4_2.13-0.10.0.jar
+/root/.ivy2.5.2/jars/io.graphframes_graphframes-spark4_2.13-0.10.0.jar
+/root/.ivy2.5.2/jars/software.amazon.awssdk_bundle-2.35.4.jar
+/root/.ivy2.5.2/jars/org.apache.hadoop_hadoop-aws-3.4.0.jar
+/root/.ivy2.5.2/jars/io.delta_delta-spark_4.3_2.13-4.5.0.jar
+PS C:\users\asus\Downloads\pedali_bigdata_complete_v3> docker exec -it -e HOME=/root pedali-jupyter spark-submit `
+>>   --jars /root/.ivy2.5.2/jars/io.delta_delta-spark_4.3_2.13-4.5.0.jar,/root/.ivy2.5.2/jars/org.apache.hadoop_hadoop-aws-3.5.0.jar,/root/.ivy2.5.2/jars/software.amazon.awssdk_bundle-2.35.4.jar,/root/.ivy2.5.2/jars/io.graphframes_graphframes-spark4_2.13-0.10.0.jar,/root/.ivy2.5.2/jars/io.graphframes_graphframes-graphx-spark4_2.13-0.10.0.jar `
+>>   --conf spark.sql.shuffle.partitions=8 `
+>>   --conf spark.default.parallelism=8 `
+>>   --conf spark.ui.showConsoleProgress=false `
+>>   /home/jovyan/work/scripts/part6_graphframes.py 2>&1 | Select-String -NotMatch "BlockManager|ShuffleBlockFetcherIterator|NativeMethodAccessorImpl"
+
+WARNING: Using incubator modules: jdk.incubator.vector
+26/12/19 23:19:52 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using
+builtin-java classes where applicable
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+26/12/19 23:19:54 INFO SparkContext: Running Spark version 4.3.0
+26/12/19 23:19:54 INFO SparkContext: OS info Linux, 6.18.33.2-microsoft-standard-WSL2, amd64
+26/12/19 23:19:54 INFO SparkContext: Java version 21.0.13.1+2-1-26.04.1-Ubuntu
+26/12/19 23:19:54 INFO ResourceUtils: ==============================================================
+26/12/19 23:19:54 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/12/19 23:19:54 INFO ResourceUtils: ==============================================================
+26/12/19 23:19:54 INFO SparkContext: Submitted application: Part6-GraphFrames
+26/12/19 23:19:54 INFO SecurityManager: Changing view acls to: root
+26/12/19 23:19:54 INFO SecurityManager: Changing modify acls to: root
+26/12/19 23:19:54 INFO SecurityManager: Changing view acls groups to: root
+26/12/19 23:19:54 INFO SecurityManager: Changing modify acls groups to: root
+26/12/19 23:19:54 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with
+view permissions: root groups with view permissions: EMPTY; users with modify permissions: root; groups with
+modify permissions: EMPTY; RPC SSL disabled
+26/12/19 23:19:54 INFO Utils: Successfully started service 'sparkDriver' on port 32813.
+26/12/19 23:19:54 INFO SparkEnv: Registering MapOutputTracker
+26/12/19 23:19:54 INFO SparkEnv: Registering OutputCommitCoordinator
+26/12/19 23:19:54 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
+26/12/19 23:19:54 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+26/12/19 23:19:54 INFO SparkContext: Added JAR
+file:///root/.ivy2.5.2/jars/io.delta_delta-spark_4.3_2.13-4.5.0.jar at
+spark://78973f0cc4e0:32813/jars/io.delta_delta-spark_4.3_2.13-4.5.0.jar with timestamp 1797722394411
+26/12/19 23:19:54 INFO SparkContext: Added JAR
+file:///root/.ivy2.5.2/jars/org.apache.hadoop_hadoop-aws-3.5.0.jar at
+spark://78973f0cc4e0:32813/jars/org.apache.hadoop_hadoop-aws-3.5.0.jar with timestamp 1797722394411
+26/12/19 23:19:54 INFO SparkContext: Added JAR
+file:///root/.ivy2.5.2/jars/software.amazon.awssdk_bundle-2.35.4.jar at
+spark://78973f0cc4e0:32813/jars/software.amazon.awssdk_bundle-2.35.4.jar with timestamp 1797722394411
+26/12/19 23:19:54 INFO SparkContext: Added JAR
+file:///root/.ivy2.5.2/jars/io.graphframes_graphframes-spark4_2.13-0.10.0.jar at
+spark://78973f0cc4e0:32813/jars/io.graphframes_graphframes-spark4_2.13-0.10.0.jar with timestamp 1797722394411
+26/12/19 23:19:54 INFO SparkContext: Added JAR
+file:///root/.ivy2.5.2/jars/io.graphframes_graphframes-graphx-spark4_2.13-0.10.0.jar at
+spark://78973f0cc4e0:32813/jars/io.graphframes_graphframes-graphx-spark4_2.13-0.10.0.jar with timestamp
+1797722394411
+26/12/19 23:19:54 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name:
+cores, amount: 1, script: , vendor: , memory -> name: memory, amount: 1024, script: , vendor: , offHeap ->
+name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/12/19 23:19:54 INFO ResourceProfile: Limiting resource is cpu
+26/12/19 23:19:54 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/12/19 23:19:54 INFO SecurityManager: Changing view acls to: root
+26/12/19 23:19:54 INFO SecurityManager: Changing modify acls to: root
+26/12/19 23:19:54 INFO SecurityManager: Changing view acls groups to: root
+26/12/19 23:19:54 INFO SecurityManager: Changing modify acls groups to: root
+26/12/19 23:19:54 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with
+view permissions: root groups with view permissions: EMPTY; users with modify permissions: root; groups with
+modify permissions: EMPTY; RPC SSL disabled
+26/12/19 23:19:54 INFO StreamingShuffleManager: Using StreamingShuffleManager
+26/12/19 23:19:55 INFO Executor: Starting executor ID driver on host 78973f0cc4e0
+26/12/19 23:19:55 INFO Executor: Running Spark version 4.3.0
+26/12/19 23:19:55 INFO Executor: OS info Linux, 6.18.33.2-microsoft-standard-WSL2, amd64
+26/12/19 23:19:55 INFO Executor: Java version 21.0.13.1+2-1-26.04.1-Ubuntu
+26/12/19 23:19:55 INFO Executor: Starting executor with user classpath (userClassPathFirst = false): ''
+26/12/19 23:19:55 INFO Executor: Created or updated repl class loader
+org.apache.spark.util.MutableURLClassLoader@693ef95 for default.
+26/12/19 23:19:55 INFO Executor: Fetching
+spark://78973f0cc4e0:32813/jars/io.graphframes_graphframes-spark4_2.13-0.10.0.jar with timestamp 1797722394411
+26/12/19 23:19:55 INFO TransportClientFactory: Successfully created connection to 78973f0cc4e0/172.18.0.8:32813
+after 14 ms (0 ms spent in bootstraps)
+26/12/19 23:19:55 INFO Utils: Fetching
+spark://78973f0cc4e0:32813/jars/io.graphframes_graphframes-spark4_2.13-0.10.0.jar to /tmp/spark-05305303-424e-4e
+75-af45-b5e75c73c188/userFiles-810a7134-c614-4e33-ad35-cb0821b5ae8a/fetchFileTemp9399032238728043309.tmp
+26/12/19 23:19:55 INFO Executor: Adding file:/tmp/spark-05305303-424e-4e75-af45-b5e75c73c188/userFiles-810a7134-
+c614-4e33-ad35-cb0821b5ae8a/io.graphframes_graphframes-spark4_2.13-0.10.0.jar to class loader default
+26/12/19 23:19:55 INFO Executor: Fetching
+spark://78973f0cc4e0:32813/jars/software.amazon.awssdk_bundle-2.35.4.jar with timestamp 1797722394411
+26/12/19 23:19:55 INFO Utils: Fetching spark://78973f0cc4e0:32813/jars/software.amazon.awssdk_bundle-2.35.4.jar
+to /tmp/spark-05305303-424e-4e75-af45-b5e75c73c188/userFiles-810a7134-c614-4e33-ad35-cb0821b5ae8a/fetchFileTemp6
+530925257954338181.tmp
+26/12/19 23:19:56 INFO Executor: Adding file:/tmp/spark-05305303-424e-4e75-af45-b5e75c73c188/userFiles-810a7134-
+c614-4e33-ad35-cb0821b5ae8a/software.amazon.awssdk_bundle-2.35.4.jar to class loader default
+26/12/19 23:19:56 INFO Executor: Fetching
+spark://78973f0cc4e0:32813/jars/org.apache.hadoop_hadoop-aws-3.5.0.jar with timestamp 1797722394411
+26/12/19 23:19:56 INFO Utils: Fetching spark://78973f0cc4e0:32813/jars/org.apache.hadoop_hadoop-aws-3.5.0.jar
+to /tmp/spark-05305303-424e-4e75-af45-b5e75c73c188/userFiles-810a7134-c614-4e33-ad35-cb0821b5ae8a/fetchFileTemp5
+882202366961887581.tmp
+26/12/19 23:19:56 INFO Executor: Adding file:/tmp/spark-05305303-424e-4e75-af45-b5e75c73c188/userFiles-810a7134-
+c614-4e33-ad35-cb0821b5ae8a/org.apache.hadoop_hadoop-aws-3.5.0.jar to class loader default
+26/12/19 23:19:56 INFO Executor: Fetching
+spark://78973f0cc4e0:32813/jars/io.delta_delta-spark_4.3_2.13-4.5.0.jar with timestamp 1797722394411
+26/12/19 23:19:56 INFO Utils: Fetching spark://78973f0cc4e0:32813/jars/io.delta_delta-spark_4.3_2.13-4.5.0.jar
+to /tmp/spark-05305303-424e-4e75-af45-b5e75c73c188/userFiles-810a7134-c614-4e33-ad35-cb0821b5ae8a/fetchFileTemp5
+493964202399253613.tmp
+26/12/19 23:19:56 INFO Executor: Adding file:/tmp/spark-05305303-424e-4e75-af45-b5e75c73c188/userFiles-810a7134-
+c614-4e33-ad35-cb0821b5ae8a/io.delta_delta-spark_4.3_2.13-4.5.0.jar to class loader default
+26/12/19 23:19:56 INFO Executor: Fetching
+spark://78973f0cc4e0:32813/jars/io.graphframes_graphframes-graphx-spark4_2.13-0.10.0.jar with timestamp
+1797722394411
+26/12/19 23:19:56 INFO Utils: Fetching
+spark://78973f0cc4e0:32813/jars/io.graphframes_graphframes-graphx-spark4_2.13-0.10.0.jar to /tmp/spark-05305303-
+424e-4e75-af45-b5e75c73c188/userFiles-810a7134-c614-4e33-ad35-cb0821b5ae8a/fetchFileTemp16130779473413920972.tmp
+26/12/19 23:19:56 INFO Executor: Adding file:/tmp/spark-05305303-424e-4e75-af45-b5e75c73c188/userFiles-810a7134-
+c614-4e33-ad35-cb0821b5ae8a/io.graphframes_graphframes-graphx-spark4_2.13-0.10.0.jar to class loader default
+26/12/19 23:19:56 INFO Utils: Successfully started service
+'org.apache.spark.network.netty.NettyBlockTransferService' on port 44289.
+26/12/19 23:19:56 INFO NettyBlockTransferService: Server created on 78973f0cc4e0:44289
+26/12/19 23:19:58 INFO SharedState: Setting hive.metastore.warehouse.dir ('null') to the value of
+spark.sql.warehouse.dir.
+26/12/19 23:19:58 INFO SharedState: Warehouse path is 'file:/home/jovyan/spark-warehouse'.
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+Traceback (most recent call last):
+  File "/home/jovyan/work/scripts/part6_graphframes.py", line 32, in <module>
+    df_stations = spark.read.json("s3a://lake/bronze/ref/stations.json")
+  File "/usr/local/spark/python/lib/pyspark.zip/pyspark/sql/readwriter.py", line 490, in json
+    return self._df(self._jreader.json(self._spark._sc._jvm.PythonUtils.toSeq(path)))
+                    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/java_gateway.py", line 1362, in __call__
+    return_value = get_return_value(
+        answer, self.gateway_client, self.target_id, self.name)
+  File "/usr/local/spark/python/lib/pyspark.zip/pyspark/errors/exceptions/captured.py", line 256, in deco
+    return f(*a, **kw)
+  File "/usr/local/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/protocol.py", line 327, in get_return_value
+    raise Py4JJavaError(
+        "An error occurred while calling {0}{1}{2}.\n".
+        format(target_id, ".", name), value)
+py4j.protocol.Py4JJavaError: An error occurred while calling o47.json.
+: java.lang.NoClassDefFoundError: software/amazon/s3/analyticsaccelerator/request/ObjectClient
+        at org.apache.hadoop.fs.s3a.impl.streams.InputStreamType.lambda$static$2(InputStreamType.java:52)
+        at org.apache.hadoop.fs.s3a.impl.streams.StreamIntegration.factoryFromConfig(StreamIntegration.java:119)
+        at org.apache.hadoop.fs.s3a.impl.S3AStoreImpl.serviceInit(S3AStoreImpl.java:239)
+        at org.apache.hadoop.service.AbstractService.init(AbstractService.java:165)
+        at org.apache.hadoop.fs.s3a.S3AFileSystem.createS3AStore(S3AFileSystem.java:897)
+        at org.apache.hadoop.fs.s3a.S3AFileSystem.initialize(S3AFileSystem.java:810)
+        at org.apache.hadoop.fs.FileSystem.createFileSystem(FileSystem.java:3620)
+        at org.apache.hadoop.fs.FileSystem$Cache.getInternal(FileSystem.java:3721)
+        at org.apache.hadoop.fs.FileSystem$Cache.get(FileSystem.java:3672)
+        at org.apache.hadoop.fs.FileSystem.get(FileSystem.java:558)
+        at org.apache.hadoop.fs.Path.getFileSystem(Path.java:373)
+        at org.apache.spark.sql.execution.streaming.sinks.FileStreamSink$.hasMetadata(FileStreamSink.scala:57)
+        at org.apache.spark.sql.execution.datasources.DataSource.resolveRelation(DataSource.scala:401)
+        at org.apache.spark.sql.catalyst.analysis.ResolveDataSource.org$apache$spark$sql$catalyst$analysis$ResolveDataS
+ource$$loadV1BatchSource(ResolveDataSource.scala:209)
+        at org.apache.spark.sql.catalyst.analysis.ResolveDataSource$$anonfun$apply$1.$anonfun$applyOrElse$2(ResolveData
+Source.scala:61)
+        at scala.Option.getOrElse(Option.scala:201)
+        at org.apache.spark.sql.catalyst.analysis.ResolveDataSource$$anonfun$apply$1.applyOrElse(ResolveDataSource.scal
+a:61)
+        at org.apache.spark.sql.catalyst.analysis.ResolveDataSource$$anonfun$apply$1.applyOrElse(ResolveDataSource.scal
+a:45)
+        at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.$anonfun$resolveOperatorsUpWithPruning$3(Analysis
+Helper.scala:139)
+        at org.apache.spark.sql.catalyst.trees.CurrentOrigin$.withOrigin(origin.scala:107)
+        at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.$anonfun$resolveOperatorsUpWithPruning$1(Analysis
+Helper.scala:139)
+        at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper$.allowInvokingTransformsInAnalyzer(AnalysisHelper
+.scala:416)
+        at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.resolveOperatorsUpWithPruning(AnalysisHelper.scal
+a:135)
+        at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.resolveOperatorsUpWithPruning$(AnalysisHelper.sca
+la:131)
+        at org.apache.spark.sql.catalyst.plans.logical.LogicalPlan.resolveOperatorsUpWithPruning(LogicalPlan.scala:38)
+        at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.resolveOperatorsUp(AnalysisHelper.scala:112)
+        at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.resolveOperatorsUp$(AnalysisHelper.scala:111)
+        at org.apache.spark.sql.catalyst.plans.logical.LogicalPlan.resolveOperatorsUp(LogicalPlan.scala:38)
+        at org.apache.spark.sql.catalyst.analysis.ResolveDataSource.apply(ResolveDataSource.scala:45)
+        at org.apache.spark.sql.catalyst.analysis.ResolveDataSource.apply(ResolveDataSource.scala:43)
+        at org.apache.spark.sql.catalyst.rules.RuleExecutor.$anonfun$execute$2(RuleExecutor.scala:248)
+        at scala.collection.LinearSeqOps.foldLeft(LinearSeq.scala:183)
+        at scala.collection.LinearSeqOps.foldLeft$(LinearSeq.scala:179)
+        at scala.collection.immutable.List.foldLeft(List.scala:79)
+        at org.apache.spark.sql.catalyst.rules.RuleExecutor.$anonfun$execute$1(RuleExecutor.scala:245)
+        at org.apache.spark.sql.catalyst.rules.RuleExecutor.$anonfun$execute$1$adapted(RuleExecutor.scala:237)
+        at scala.collection.immutable.List.foreach(List.scala:323)
+        at org.apache.spark.sql.catalyst.rules.RuleExecutor.execute(RuleExecutor.scala:237)
+        at org.apache.spark.sql.catalyst.analysis.Analyzer.super$execute(Analyzer.scala:504)
+        at org.apache.spark.sql.catalyst.analysis.Analyzer.$anonfun$executeSameContext$1(Analyzer.scala:504)
+        at org.apache.spark.sql.internal.SQLConf$.withExistingConf(SQLConf.scala:211)
+        at org.apache.spark.sql.catalyst.analysis.Analyzer.runWithSessionConf(Analyzer.scala:466)
+        at org.apache.spark.sql.catalyst.analysis.Analyzer.org$apache$spark$sql$catalyst$analysis$Analyzer$$executeSame
+Context(Analyzer.scala:504)
+        at org.apache.spark.sql.catalyst.analysis.Analyzer.$anonfun$execute$1(Analyzer.scala:499)
+        at org.apache.spark.sql.catalyst.analysis.AnalysisContext$.withNewAnalysisContext(Analyzer.scala:286)
+        at org.apache.spark.sql.catalyst.analysis.Analyzer.execute(Analyzer.scala:499)
+        at org.apache.spark.sql.catalyst.analysis.Analyzer.execute(Analyzer.scala:372)
+        at org.apache.spark.sql.catalyst.rules.RuleExecutor.$anonfun$executeAndTrack$1(RuleExecutor.scala:207)
+        at org.apache.spark.sql.catalyst.QueryPlanningTracker$.withTracker(QueryPlanningTracker.scala:92)
+        at org.apache.spark.sql.catalyst.rules.RuleExecutor.executeAndTrack(RuleExecutor.scala:207)
+        at org.apache.spark.sql.catalyst.analysis.resolver.HybridAnalyzer.resolveInFixedPoint(HybridAnalyzer.scala:281)
+        at org.apache.spark.sql.catalyst.analysis.resolver.HybridAnalyzer.$anonfun$apply$1(HybridAnalyzer.scala:90)
+        at org.apache.spark.sql.catalyst.analysis.resolver.HybridAnalyzer.withTrackedAnalyzerBridgeState(HybridAnalyzer
+.scala:125)
+        at org.apache.spark.sql.catalyst.analysis.resolver.HybridAnalyzer.apply(HybridAnalyzer.scala:82)
+        at org.apache.spark.sql.catalyst.analysis.Analyzer.runAnalysis$1(Analyzer.scala:434)
+        at org.apache.spark.sql.catalyst.analysis.Analyzer.$anonfun$executeAndCheck$2(Analyzer.scala:439)
+        at org.apache.spark.sql.internal.SQLConf$.withExistingConf(SQLConf.scala:211)
+        at org.apache.spark.sql.catalyst.analysis.Analyzer.runWithSessionConf(Analyzer.scala:466)
+        at org.apache.spark.sql.catalyst.analysis.Analyzer.$anonfun$executeAndCheck$1(Analyzer.scala:439)
+        at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper$.markInAnalyzer(AnalysisHelper.scala:423)
+        at org.apache.spark.sql.catalyst.analysis.Analyzer.executeAndCheck(Analyzer.scala:439)
+        at org.apache.spark.sql.execution.QueryExecution.$anonfun$lazyAnalyzed$2(QueryExecution.scala:216)
+        at org.apache.spark.sql.catalyst.QueryPlanningTracker.measurePhase(QueryPlanningTracker.scala:151)
+        at org.apache.spark.sql.execution.QueryExecution.$anonfun$executePhase$3(QueryExecution.scala:431)
+        at org.apache.spark.sql.execution.QueryExecution.withQueryExecutionId(QueryExecution.scala:450)
+        at org.apache.spark.sql.execution.QueryExecution.$anonfun$executePhase$2(QueryExecution.scala:431)
+        at org.apache.spark.sql.execution.QueryExecution$.withInternalError(QueryExecution.scala:927)
+        at org.apache.spark.sql.execution.QueryExecution.$anonfun$executePhase$1(QueryExecution.scala:430)
+        at org.apache.spark.sql.SparkSession.withActive(SparkSession.scala:810)
+        at org.apache.spark.sql.execution.QueryExecution.executePhase(QueryExecution.scala:429)
+        at org.apache.spark.sql.execution.QueryExecution.$anonfun$lazyAnalyzed$1(QueryExecution.scala:216)
+        at scala.util.Try$.apply(Try.scala:217)
+        at org.apache.spark.util.Utils$.doTryWithCallerStacktrace(Utils.scala:1407)
+        at org.apache.spark.util.LazyTry.tryT$lzycompute(LazyTry.scala:46)
+        at org.apache.spark.util.LazyTry.tryT(LazyTry.scala:46)
+        at org.apache.spark.util.LazyTry.get(LazyTry.scala:61)
+        at org.apache.spark.sql.execution.QueryExecution.$anonfun$analyzed$1(QueryExecution.scala:228)
+        at org.apache.spark.sql.execution.QueryExecution.withAbortTransactionOnFailure(QueryExecution.scala:653)
+        at org.apache.spark.sql.execution.QueryExecution.analyzed(QueryExecution.scala:228)
+        at org.apache.spark.sql.execution.QueryExecution.assertAnalyzed(QueryExecution.scala:167)
+        at org.apache.spark.sql.classic.Dataset$.$anonfun$ofRows$1(Dataset.scala:113)
+        at org.apache.spark.sql.SparkSession.withActive(SparkSession.scala:810)
+        at org.apache.spark.sql.classic.Dataset$.ofRows(Dataset.scala:111)
+        at org.apache.spark.sql.classic.DataFrameReader.load(DataFrameReader.scala:110)
+        at org.apache.spark.sql.classic.DataFrameReader.load(DataFrameReader.scala:59)
+        at org.apache.spark.sql.DataFrameReader.json(DataFrameReader.scala:296)
+        at org.apache.spark.sql.classic.DataFrameReader.json(DataFrameReader.scala:151)
+        at org.apache.spark.sql.classic.DataFrameReader.json(DataFrameReader.scala:59)
+        at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+        at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+        at py4j.reflection.MethodInvoker.invoke(MethodInvoker.java:244)
+        at py4j.reflection.ReflectionEngine.invoke(ReflectionEngine.java:374)
+        at py4j.Gateway.invoke(Gateway.java:282)
+        at py4j.commands.AbstractCommand.invokeMethod(AbstractCommand.java:132)
+        at py4j.commands.CallCommand.execute(CallCommand.java:79)
+        at py4j.ClientServerConnection.waitForCommands(ClientServerConnection.java:184)
+        at py4j.ClientServerConnection.run(ClientServerConnection.java:108)
+        at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: java.lang.ClassNotFoundException: software.amazon.s3.analyticsaccelerator.request.ObjectClient
+        at java.base/java.net.URLClassLoader.findClass(URLClassLoader.java:445)
+        at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:593)
+        at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:526)
+        ... 98 more
+
+26/12/19 23:19:59 INFO SparkContext: Invoking stop() from shutdown hook
+26/12/19 23:19:59 INFO SparkContext: SparkContext is stopping with exitCode 0 from run at Executors.java:572.
+26/12/19 23:19:59 INFO SparkUI: Stopped Spark web UI at http://78973f0cc4e0:4040
+26/12/19 23:19:59 INFO MapOutputTrackerMasterEndpoint: MapOutputTrackerMasterEndpoint stopped!
+26/12/19 23:19:59 INFO StreamingShuffleOutputTrackerMasterEndpoint: StreamingShuffleOutputTrackerMasterEndpoint
+stopped!
+26/12/19 23:19:59 INFO MemoryStore: MemoryStore started with capacity 434.4 MiB
+26/12/19 23:19:59 INFO MemoryStore: MemoryStore cleared
+26/12/19 23:19:59 INFO OutputCommitCoordinator$OutputCommitCoordinatorEndpoint: OutputCommitCoordinator stopped!
+26/12/19 23:19:59 INFO SparkContext: Successfully stopped SparkContext (Uptime: 4820 ms)
+
+
+PS C:\users\asus\Downloads\pedali_bigdata_complete_v3> docker exec -it -e HOME=/root pedali-jupyter spark-submit `
+>>   --jars /root/.ivy2.5.2/jars/io.delta_delta-spark_4.3_2.13-4.5.0.jar,/root/.ivy2.5.2/jars/org.apache.hadoop_hadoop-aws-3.4.0.jar,/root/.ivy2.5.2/jars/software.amazon.awssdk_bundle-2.23.19.jar,/root/.ivy2.5.2/jars/io.graphframes_graphframes-spark4_2.13-0.10.0.jar,/root/.ivy2.5.2/jars/io.graphframes_graphframes-graphx-spark4_2.13-0.10.0.jar `
+>>   --conf spark.sql.shuffle.partitions=8 `
+>>   --conf spark.default.parallelism=8 `
+>>   --conf spark.ui.showConsoleProgress=false `
+>>   /home/jovyan/work/scripts/part6_graphframes.py 2>&1 | Select-String -NotMatch "BlockManager|ShuffleBlockFetcherIterator|NativeMethodAccessorImpl"
+
+WARNING: Using incubator modules: jdk.incubator.vector
+26/12/19 23:20:34 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using
+builtin-java classes where applicable
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+26/12/19 23:20:35 INFO SparkContext: Running Spark version 4.3.0
+26/12/19 23:20:35 INFO SparkContext: OS info Linux, 6.18.33.2-microsoft-standard-WSL2, amd64
+26/12/19 23:20:35 INFO SparkContext: Java version 21.0.13.1+2-1-26.04.1-Ubuntu
+26/12/19 23:20:35 INFO ResourceUtils: ==============================================================
+26/12/19 23:20:35 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/12/19 23:20:35 INFO ResourceUtils: ==============================================================
+26/12/19 23:20:35 INFO SparkContext: Submitted application: Part6-GraphFrames
+26/12/19 23:20:35 INFO SecurityManager: Changing view acls to: root
+26/12/19 23:20:35 INFO SecurityManager: Changing modify acls to: root
+26/12/19 23:20:35 INFO SecurityManager: Changing view acls groups to: root
+26/12/19 23:20:35 INFO SecurityManager: Changing modify acls groups to: root
+26/12/19 23:20:35 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with
+view permissions: root groups with view permissions: EMPTY; users with modify permissions: root; groups with
+modify permissions: EMPTY; RPC SSL disabled
+26/12/19 23:20:36 INFO Utils: Successfully started service 'sparkDriver' on port 45379.
+26/12/19 23:20:36 INFO SparkEnv: Registering MapOutputTracker
+26/12/19 23:20:36 INFO SparkEnv: Registering OutputCommitCoordinator
+26/12/19 23:20:36 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
+26/12/19 23:20:36 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+26/12/19 23:20:36 INFO SparkContext: Added JAR
+file:///root/.ivy2.5.2/jars/io.delta_delta-spark_4.3_2.13-4.5.0.jar at
+spark://78973f0cc4e0:45379/jars/io.delta_delta-spark_4.3_2.13-4.5.0.jar with timestamp 1797722435813
+26/12/19 23:20:36 INFO SparkContext: Added JAR
+file:///root/.ivy2.5.2/jars/org.apache.hadoop_hadoop-aws-3.4.0.jar at
+spark://78973f0cc4e0:45379/jars/org.apache.hadoop_hadoop-aws-3.4.0.jar with timestamp 1797722435813
+26/12/19 23:20:36 INFO SparkContext: Added JAR
+file:///root/.ivy2.5.2/jars/software.amazon.awssdk_bundle-2.23.19.jar at
+spark://78973f0cc4e0:45379/jars/software.amazon.awssdk_bundle-2.23.19.jar with timestamp 1797722435813
+26/12/19 23:20:36 INFO SparkContext: Added JAR
+file:///root/.ivy2.5.2/jars/io.graphframes_graphframes-spark4_2.13-0.10.0.jar at
+spark://78973f0cc4e0:45379/jars/io.graphframes_graphframes-spark4_2.13-0.10.0.jar with timestamp 1797722435813
+26/12/19 23:20:36 INFO SparkContext: Added JAR
+file:///root/.ivy2.5.2/jars/io.graphframes_graphframes-graphx-spark4_2.13-0.10.0.jar at
+spark://78973f0cc4e0:45379/jars/io.graphframes_graphframes-graphx-spark4_2.13-0.10.0.jar with timestamp
+1797722435813
+26/12/19 23:20:36 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name:
+cores, amount: 1, script: , vendor: , memory -> name: memory, amount: 1024, script: , vendor: , offHeap ->
+name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/12/19 23:20:36 INFO ResourceProfile: Limiting resource is cpu
+26/12/19 23:20:36 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/12/19 23:20:36 INFO SecurityManager: Changing view acls to: root
+26/12/19 23:20:36 INFO SecurityManager: Changing modify acls to: root
+26/12/19 23:20:36 INFO SecurityManager: Changing view acls groups to: root
+26/12/19 23:20:36 INFO SecurityManager: Changing modify acls groups to: root
+26/12/19 23:20:36 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with
+view permissions: root groups with view permissions: EMPTY; users with modify permissions: root; groups with
+modify permissions: EMPTY; RPC SSL disabled
+26/12/19 23:20:36 INFO StreamingShuffleManager: Using StreamingShuffleManager
+26/12/19 23:20:36 INFO Executor: Starting executor ID driver on host 78973f0cc4e0
+26/12/19 23:20:36 INFO Executor: Running Spark version 4.3.0
+26/12/19 23:20:36 INFO Executor: OS info Linux, 6.18.33.2-microsoft-standard-WSL2, amd64
+26/12/19 23:20:36 INFO Executor: Java version 21.0.13.1+2-1-26.04.1-Ubuntu
+26/12/19 23:20:36 INFO Executor: Starting executor with user classpath (userClassPathFirst = false): ''
+26/12/19 23:20:36 INFO Executor: Created or updated repl class loader
+org.apache.spark.util.MutableURLClassLoader@693ef95 for default.
+26/12/19 23:20:36 INFO Executor: Fetching
+spark://78973f0cc4e0:45379/jars/io.delta_delta-spark_4.3_2.13-4.5.0.jar with timestamp 1797722435813
+26/12/19 23:20:36 INFO TransportClientFactory: Successfully created connection to 78973f0cc4e0/172.18.0.8:45379
+after 13 ms (0 ms spent in bootstraps)
+26/12/19 23:20:36 INFO Utils: Fetching spark://78973f0cc4e0:45379/jars/io.delta_delta-spark_4.3_2.13-4.5.0.jar
+to /tmp/spark-d6d7150e-3122-4eb5-9c22-a521892ae1ee/userFiles-ab9d66fd-ce6f-4701-9457-9383ccf8e4bc/fetchFileTemp5
+760620797889647234.tmp
+26/12/19 23:20:36 INFO Executor: Adding file:/tmp/spark-d6d7150e-3122-4eb5-9c22-a521892ae1ee/userFiles-ab9d66fd-
+ce6f-4701-9457-9383ccf8e4bc/io.delta_delta-spark_4.3_2.13-4.5.0.jar to class loader default
+26/12/19 23:20:36 INFO Executor: Fetching
+spark://78973f0cc4e0:45379/jars/org.apache.hadoop_hadoop-aws-3.4.0.jar with timestamp 1797722435813
+26/12/19 23:20:36 INFO Utils: Fetching spark://78973f0cc4e0:45379/jars/org.apache.hadoop_hadoop-aws-3.4.0.jar
+to /tmp/spark-d6d7150e-3122-4eb5-9c22-a521892ae1ee/userFiles-ab9d66fd-ce6f-4701-9457-9383ccf8e4bc/fetchFileTemp7
+489491692043239967.tmp
+26/12/19 23:20:36 INFO Executor: Adding file:/tmp/spark-d6d7150e-3122-4eb5-9c22-a521892ae1ee/userFiles-ab9d66fd-
+ce6f-4701-9457-9383ccf8e4bc/org.apache.hadoop_hadoop-aws-3.4.0.jar to class loader default
+26/12/19 23:20:36 INFO Executor: Fetching
+spark://78973f0cc4e0:45379/jars/software.amazon.awssdk_bundle-2.23.19.jar with timestamp 1797722435813
+26/12/19 23:20:36 INFO Utils: Fetching
+spark://78973f0cc4e0:45379/jars/software.amazon.awssdk_bundle-2.23.19.jar to /tmp/spark-d6d7150e-3122-4eb5-9c22-
+a521892ae1ee/userFiles-ab9d66fd-ce6f-4701-9457-9383ccf8e4bc/fetchFileTemp1501105942800825525.tmp
+26/12/19 23:20:37 INFO Executor: Adding file:/tmp/spark-d6d7150e-3122-4eb5-9c22-a521892ae1ee/userFiles-ab9d66fd-
+ce6f-4701-9457-9383ccf8e4bc/software.amazon.awssdk_bundle-2.23.19.jar to class loader default
+26/12/19 23:20:37 INFO Executor: Fetching
+spark://78973f0cc4e0:45379/jars/io.graphframes_graphframes-spark4_2.13-0.10.0.jar with timestamp 1797722435813
+26/12/19 23:20:37 INFO Utils: Fetching
+spark://78973f0cc4e0:45379/jars/io.graphframes_graphframes-spark4_2.13-0.10.0.jar to /tmp/spark-d6d7150e-3122-4e
+b5-9c22-a521892ae1ee/userFiles-ab9d66fd-ce6f-4701-9457-9383ccf8e4bc/fetchFileTemp3991825621251535478.tmp
+26/12/19 23:20:37 INFO Executor: Adding file:/tmp/spark-d6d7150e-3122-4eb5-9c22-a521892ae1ee/userFiles-ab9d66fd-
+ce6f-4701-9457-9383ccf8e4bc/io.graphframes_graphframes-spark4_2.13-0.10.0.jar to class loader default
+26/12/19 23:20:37 INFO Executor: Fetching
+spark://78973f0cc4e0:45379/jars/io.graphframes_graphframes-graphx-spark4_2.13-0.10.0.jar with timestamp
+1797722435813
+26/12/19 23:20:37 INFO Utils: Fetching
+spark://78973f0cc4e0:45379/jars/io.graphframes_graphframes-graphx-spark4_2.13-0.10.0.jar to /tmp/spark-d6d7150e-
+3122-4eb5-9c22-a521892ae1ee/userFiles-ab9d66fd-ce6f-4701-9457-9383ccf8e4bc/fetchFileTemp5290052175727832627.tmp
+26/12/19 23:20:37 INFO Executor: Adding file:/tmp/spark-d6d7150e-3122-4eb5-9c22-a521892ae1ee/userFiles-ab9d66fd-
+ce6f-4701-9457-9383ccf8e4bc/io.graphframes_graphframes-graphx-spark4_2.13-0.10.0.jar to class loader default
+26/12/19 23:20:37 INFO Utils: Successfully started service
+'org.apache.spark.network.netty.NettyBlockTransferService' on port 45287.
+26/12/19 23:20:37 INFO NettyBlockTransferService: Server created on 78973f0cc4e0:45287
+26/12/19 23:20:39 INFO SharedState: Setting hive.metastore.warehouse.dir ('null') to the value of
+spark.sql.warehouse.dir.
+26/12/19 23:20:39 INFO SharedState: Warehouse path is 'file:/home/jovyan/spark-warehouse'.
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+26/12/19 23:20:40 INFO HadoopFSUtils: Listing s3a://lake/bronze/ref/stations.json with listFiles API
+26/12/19 23:20:40 INFO InMemoryFileIndex: It took 58 ms to list leaf files for 1 paths.
+26/12/19 23:20:40 INFO HadoopFSUtils: Listing s3a://lake/bronze/ref/stations.json with listFiles API
+26/12/19 23:20:40 INFO InMemoryFileIndex: It took 12 ms to list leaf files for 1 paths.
+26/12/19 23:20:40 INFO FileSourceStrategy: Pushed Filters:
+26/12/19 23:20:40 INFO FileSourceStrategy: Post-Scan Filters: Set()
+26/12/19 23:20:40 INFO MemoryStore: MemoryStore started with capacity 434.4 MiB
+26/12/19 23:20:40 INFO MemoryStore: Block broadcast_0 stored as values in memory (estimated size 218.0 KiB,
+free 434.2 MiB)
+26/12/19 23:20:40 INFO MemoryStore: Block broadcast_0_piece0 stored as bytes in memory (estimated size 40.5
+KiB, free 434.1 MiB)
+26/12/19 23:20:40 INFO SparkContext: Created broadcast 0 from json at DirectMethodHandleAccessor.java:103
+26/12/19 23:20:40 INFO FileSourceScanExec: Planning scan with bin packing, max size: 4194304 bytes, open cost
+is considered as scanning 4194304 bytes.
+26/12/19 23:20:41 INFO SparkContext: Starting job: json at DirectMethodHandleAccessor.java:103
+26/12/19 23:20:41 INFO DAGScheduler: Got job 0 (json at DirectMethodHandleAccessor.java:103) with 1 output
+partitions
+26/12/19 23:20:41 INFO DAGScheduler: Final stage: ResultStage 0 (json at DirectMethodHandleAccessor.java:103)
+26/12/19 23:20:41 INFO DAGScheduler: Parents of final stage: List()
+26/12/19 23:20:41 INFO DAGScheduler: Missing parents: List()
+26/12/19 23:20:41 INFO DAGScheduler: Missing parents found for ResultStage 0: List()
+26/12/19 23:20:41 INFO DAGScheduler: Submitting ResultStage 0 (MapPartitionsRDD[3] at json at
+DirectMethodHandleAccessor.java:103), which has no missing parents
+26/12/19 23:20:41 INFO MemoryStore: Block broadcast_1 stored as values in memory (estimated size 20.4 KiB, free
+434.1 MiB)
+26/12/19 23:20:41 INFO MemoryStore: Block broadcast_1_piece0 stored as bytes in memory (estimated size 9.0 KiB,
+free 434.1 MiB)
+26/12/19 23:20:41 INFO SparkContext: Created broadcast 1 from broadcast at DAGScheduler.scala:2796
+26/12/19 23:20:41 INFO DAGScheduler: Submitting 1 missing tasks from ResultStage 0 (MapPartitionsRDD[3] at json
+at DirectMethodHandleAccessor.java:103) (first 15 tasks are for partitions Vector(0))
+26/12/19 23:20:41 INFO TaskSchedulerImpl: Adding task set 0.0 with 1 tasks resource profile 0
+26/12/19 23:20:41 INFO TaskSetManager: Starting task 0.0 in stage 0.0 (TID 0) (78973f0cc4e0,executor driver,
+partition 0, PROCESS_LOCAL, 11069 bytes)
+26/12/19 23:20:41 INFO Executor: Running task 0.0 in stage 0.0 (TID 0)
+26/12/19 23:20:41 INFO FileScanRDD: Reading File path: s3a://lake/bronze/ref/stations.json, range: 0-80644,
+partition values: [empty row]
+26/12/19 23:20:41 INFO CodeGenerator: Code generated in 155.558459 ms
+26/12/19 23:20:41 INFO Executor: Finished task 0.0 in stage 0.0 (TID 0). 2798 bytes result sent to driver
+26/12/19 23:20:41 INFO TaskSetManager: Finished task 0.0 in stage 0.0 (TID 0) in 372 ms on 78973f0cc4e0
+(executor driver) (1/1)
+26/12/19 23:20:41 INFO TaskSchedulerImpl: Removed TaskSet 0.0 whose tasks have all completed, from pool
+26/12/19 23:20:41 INFO DAGScheduler: ResultStage 0 (json at DirectMethodHandleAccessor.java:103) finished in
+444 ms
+26/12/19 23:20:41 INFO DAGScheduler: Job 0 is finished. Cancelling potential speculative or zombie tasks for
+this job
+26/12/19 23:20:41 INFO TaskSchedulerImpl: Canceling stage 0
+26/12/19 23:20:41 INFO TaskSchedulerImpl: Killing all running tasks in stage 0: Stage finished
+26/12/19 23:20:41 INFO DAGScheduler: Job 0 finished: json at DirectMethodHandleAccessor.java:103, took
+467.132282 ms
+26/12/19 23:20:41 INFO HadoopFSUtils: Listing s3a://lake/silver/trips_history with listFiles API
+26/12/19 23:20:41 INFO InMemoryFileIndex: It took 8 ms to list leaf files for 1 paths.
+26/12/19 23:20:41 INFO SparkContext: Starting job: parquet at DirectMethodHandleAccessor.java:103
+26/12/19 23:20:41 INFO DAGScheduler: Got job 1 (parquet at DirectMethodHandleAccessor.java:103) with 1 output
+partitions
+26/12/19 23:20:41 INFO DAGScheduler: Final stage: ResultStage 1 (parquet at DirectMethodHandleAccessor.java:103)
+26/12/19 23:20:41 INFO DAGScheduler: Parents of final stage: List()
+26/12/19 23:20:41 INFO DAGScheduler: Missing parents: List()
+26/12/19 23:20:41 INFO DAGScheduler: Missing parents found for ResultStage 1: List()
+26/12/19 23:20:41 INFO DAGScheduler: Submitting ResultStage 1 (MapPartitionsRDD[5] at parquet at
+DirectMethodHandleAccessor.java:103), which has no missing parents
+26/12/19 23:20:41 INFO MemoryStore: Block broadcast_2 stored as values in memory (estimated size 120.0 KiB,
+free 434.0 MiB)
+26/12/19 23:20:41 INFO MemoryStore: Block broadcast_2_piece0 stored as bytes in memory (estimated size 43.4
+KiB, free 434.0 MiB)
+26/12/19 23:20:41 INFO SparkContext: Created broadcast 2 from broadcast at DAGScheduler.scala:2796
+26/12/19 23:20:41 INFO DAGScheduler: Submitting 1 missing tasks from ResultStage 1 (MapPartitionsRDD[5] at
+parquet at DirectMethodHandleAccessor.java:103) (first 15 tasks are for partitions Vector(0))
+26/12/19 23:20:41 INFO TaskSchedulerImpl: Adding task set 1.0 with 1 tasks resource profile 0
+26/12/19 23:20:41 INFO TaskSetManager: Starting task 0.0 in stage 1.0 (TID 1) (78973f0cc4e0,executor driver,
+partition 0, PROCESS_LOCAL, 10664 bytes)
+26/12/19 23:20:41 INFO Executor: Running task 0.0 in stage 1.0 (TID 1)
+26/12/19 23:20:41 INFO Executor: Finished task 0.0 in stage 1.0 (TID 1). 2851 bytes result sent to driver
+26/12/19 23:20:41 INFO TaskSetManager: Finished task 0.0 in stage 1.0 (TID 1) in 208 ms on 78973f0cc4e0
+(executor driver) (1/1)
+26/12/19 23:20:41 INFO TaskSchedulerImpl: Removed TaskSet 1.0 whose tasks have all completed, from pool
+26/12/19 23:20:41 INFO DAGScheduler: ResultStage 1 (parquet at DirectMethodHandleAccessor.java:103) finished in
+220 ms
+26/12/19 23:20:41 INFO DAGScheduler: Job 1 is finished. Cancelling potential speculative or zombie tasks for
+this job
+26/12/19 23:20:41 INFO TaskSchedulerImpl: Canceling stage 1
+26/12/19 23:20:41 INFO TaskSchedulerImpl: Killing all running tasks in stage 1: Stage finished
+26/12/19 23:20:41 INFO DAGScheduler: Job 1 finished: parquet at DirectMethodHandleAccessor.java:103, took
+223.286858 ms
+26/12/19 23:20:42 INFO FileSourceStrategy: Pushed Filters:
+26/12/19 23:20:42 INFO FileSourceStrategy: Post-Scan Filters: Set(atleastnnonnulls(2, station_id#12, city#7))
+26/12/19 23:20:42 INFO DataSourceStrategy: Pruning directories with: Set()
+26/12/19 23:20:42 INFO FileSourceStrategy: Pushed Filters: IsNotNull(start_station),IsNotNull(end_station)
+26/12/19 23:20:42 INFO FileSourceStrategy: Post-Scan Filters: Set(isnotnull(start_station#18),
+isnotnull(end_station#19), (start_station#18 = end_station#19))
+26/12/19 23:20:42 INFO CodeGenerator: Code generated in 35.34247 ms
+26/12/19 23:20:42 INFO MemoryStore: Block broadcast_3 stored as values in memory (estimated size 220.1 KiB,
+free 434.0 MiB)
+26/12/19 23:20:42 INFO MemoryStore: Block broadcast_3_piece0 stored as bytes in memory (estimated size 41.1
+KiB, free 434.0 MiB)
+26/12/19 23:20:42 INFO SparkContext: Created broadcast 3 from $anonfun$withThreadLocalCaptured$1 at
+CompletableFuture.java:1768
+26/12/19 23:20:42 INFO FileSourceScanExec: Planning scan with bin packing, max size: 4194304 bytes, open cost
+is considered as scanning 4194304 bytes.
+26/12/19 23:20:42 INFO DAGScheduler: Registering RDD 9 ($anonfun$withThreadLocalCaptured$1 at
+CompletableFuture.java:1768) as input to shuffle 0
+26/12/19 23:20:42 INFO DAGScheduler: Got map stage job 2 ($anonfun$withThreadLocalCaptured$1 at
+CompletableFuture.java:1768) with 3 output partitions
+26/12/19 23:20:42 INFO DAGScheduler: Final stage: ShuffleMapStage 2 ($anonfun$withThreadLocalCaptured$1 at
+CompletableFuture.java:1768)
+26/12/19 23:20:42 INFO DAGScheduler: Parents of final stage: List()
+26/12/19 23:20:42 INFO DAGScheduler: Missing parents: List()
+26/12/19 23:20:42 INFO DAGScheduler: Missing parents found for ShuffleMapStage 2: List()
+26/12/19 23:20:42 INFO DAGScheduler: Submitting ShuffleMapStage 2 (MapPartitionsRDD[9] at
+$anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768), which has no missing parents
+26/12/19 23:20:42 INFO MemoryStore: Block broadcast_4 stored as values in memory (estimated size 22.7 KiB, free
+434.0 MiB)
+26/12/19 23:20:42 INFO MemoryStore: Block broadcast_4_piece0 stored as bytes in memory (estimated size 9.9 KiB,
+free 434.0 MiB)
+26/12/19 23:20:42 INFO SparkContext: Created broadcast 4 from broadcast at DAGScheduler.scala:2796
+26/12/19 23:20:42 INFO DAGScheduler: Submitting 3 missing tasks from ShuffleMapStage 2 (MapPartitionsRDD[9] at
+$anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) (first 15 tasks are for partitions Vector(0,
+1, 2))
+26/12/19 23:20:42 INFO TaskSchedulerImpl: Adding task set 2.0 with 3 tasks resource profile 0
+26/12/19 23:20:42 INFO TaskSetManager: Starting task 0.0 in stage 2.0 (TID 2) (78973f0cc4e0,executor driver,
+partition 0, PROCESS_LOCAL, 11204 bytes)
+26/12/19 23:20:42 INFO TaskSetManager: Starting task 1.0 in stage 2.0 (TID 3) (78973f0cc4e0,executor driver,
+partition 1, PROCESS_LOCAL, 11202 bytes)
+26/12/19 23:20:42 INFO TaskSetManager: Starting task 2.0 in stage 2.0 (TID 4) (78973f0cc4e0,executor driver,
+partition 2, PROCESS_LOCAL, 11210 bytes)
+26/12/19 23:20:42 INFO Executor: Running task 0.0 in stage 2.0 (TID 2)
+26/12/19 23:20:42 INFO Executor: Running task 1.0 in stage 2.0 (TID 3)
+26/12/19 23:20:42 INFO Executor: Running task 2.0 in stage 2.0 (TID 4)
+26/12/19 23:20:42 INFO CodeGenerator: Code generated in 18.0871 ms
+26/12/19 23:20:42 INFO SecurityManager: Changing view acls to: root
+26/12/19 23:20:42 INFO SecurityManager: Changing modify acls to: root
+26/12/19 23:20:42 INFO SecurityManager: Changing view acls groups to: root
+26/12/19 23:20:42 INFO SecurityManager: Changing modify acls groups to: root
+26/12/19 23:20:42 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with
+view permissions: root groups with view permissions: EMPTY; users with modify permissions: root; groups with
+modify permissions: EMPTY; RPC SSL disabled
+26/12/19 23:20:42 INFO FileScanRDD: Reading File path: s3a://lake/silver/trips_history/city=Marrakech/part-00000
+-313de524-eb7c-45be-982a-0e5fede48e38.c000.snappy.parquet, range: 0-4748, partition values: [Marrakech]
+26/12/19 23:20:42 INFO FileScanRDD: Reading File path:
+s3a://lake/silver/trips_history/city=Rabat/part-00000-313de524-eb7c-45be-982a-0e5fede48e38.c000.snappy.parquet,
+range: 0-4892, partition values: [Rabat]
+26/12/19 23:20:42 INFO FileScanRDD: Reading File path: s3a://lake/silver/trips_history/city=Tanger/part-00000-31
+3de524-eb7c-45be-982a-0e5fede48e38.c000.snappy.parquet, range: 0-5030, partition values: [Tanger]
+26/12/19 23:20:42 INFO FilterCompat: Filtering using predicate: and(noteq(start_station, null),
+noteq(end_station, null))
+26/12/19 23:20:42 INFO FilterCompat: Filtering using predicate: and(noteq(start_station, null),
+noteq(end_station, null))
+26/12/19 23:20:42 INFO FilterCompat: Filtering using predicate: and(noteq(start_station, null),
+noteq(end_station, null))
+26/12/19 23:20:42 ERROR Executor: Exception in task 1.0 in stage 2.0 (TID 3)
+org.apache.spark.SparkException: [FAILED_READ_FILE.NO_HINT] Encountered error while reading file
+s3a://lake/silver/trips_history/city=Rabat/part-00000-313de524-eb7c-45be-982a-0e5fede48e38.c000.snappy.parquet.
+ SQLSTATE: KD001
+        at org.apache.spark.sql.errors.QueryExecutionErrors$.cannotReadFilesError(QueryExecutionErrors.scala:920)
+        at org.apache.spark.sql.execution.datasources.v2.FileDataSourceV2$.attachFilePath(FileDataSourceV2.scala:142)
+        at org.apache.spark.sql.execution.datasources.FileScanRDD$$anon$1.hasNext(FileScanRDD.scala:153)
+        at org.apache.spark.sql.execution.FileSourceScanExec$$anon$1.hasNext(DataSourceScanExec.scala:826)
+        at org.apache.spark.sql.execution.ColumnarToRowExec$.advanceBatch(Columnar.scala:232)
+        at org.apache.spark.sql.execution.ColumnarToRowExec.advanceBatch(Columnar.scala)
+        at org.apache.spark.sql.catalyst.expressions.GeneratedClass$GeneratedIteratorForCodegenStage1.columnartorow_nex
+tBatch_0$(Unknown Source)
+        at org.apache.spark.sql.catalyst.expressions.GeneratedClass$GeneratedIteratorForCodegenStage1.hashAgg_doAggrega
+teWithoutKey_0$(Unknown Source)
+        at
+org.apache.spark.sql.catalyst.expressions.GeneratedClass$GeneratedIteratorForCodegenStage1.processNext(Unknown
+Source)
+        at org.apache.spark.sql.execution.BufferedRowIterator.hasNext(BufferedRowIterator.java:44)
+        at org.apache.spark.sql.execution.WholeStageCodegenEvaluatorFactory$WholeStageCodegenPartitionEvaluator$$anon$1
+.hasNext(WholeStageCodegenEvaluatorFactory.scala:50)
+        at scala.collection.Iterator$$anon$9.hasNext(Iterator.scala:593)
+        at org.apache.spark.shuffle.sort.BypassMergeSortShuffleWriter.write(BypassMergeSortShuffleWriter.java:153)
+        at org.apache.spark.shuffle.ShuffleWriteProcessor.write(ShuffleWriteProcessor.scala:58)
+        at org.apache.spark.scheduler.ShuffleMapTask.runTask(ShuffleMapTask.scala:111)
+        at org.apache.spark.scheduler.ShuffleMapTask.runTask(ShuffleMapTask.scala:54)
+        at org.apache.spark.TaskContext.runTaskWithListeners(TaskContext.scala:240)
+        at org.apache.spark.scheduler.Task.run(Task.scala:147)
+        at org.apache.spark.executor.Executor$TaskRunner.$anonfun$run$4(Executor.scala:903)
+        at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally(SparkErrorUtils.scala:86)
+        at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally$(SparkErrorUtils.scala:83)
+        at org.apache.spark.util.Utils$.tryWithSafeFinally(Utils.scala:97)
+        at org.apache.spark.executor.Executor$TaskRunner.run(Executor.scala:906)
+        at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+        at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+        at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: java.lang.RuntimeException: java.lang.NoSuchMethodError: 'java.util.List
+org.apache.hadoop.fs.VectoredReadUtils.validateNonOverlappingAndReturnSortedRanges(java.util.List)'
+        at org.apache.parquet.util.DynMethods$UnboundMethod.invokeChecked(DynMethods.java:67)
+        at org.apache.parquet.hadoop.util.wrapped.io.VectorIoBridge.readWrappedRanges(VectorIoBridge.java:244)
+        at org.apache.parquet.hadoop.util.wrapped.io.VectorIoBridge.readVectoredRanges(VectorIoBridge.java:201)
+        at org.apache.parquet.hadoop.util.H1SeekableInputStream.readVectored(H1SeekableInputStream.java:75)
+        at org.apache.parquet.hadoop.ParquetFileReader.readVectored(ParquetFileReader.java:1357)
+        at org.apache.parquet.hadoop.ParquetFileReader.readAllPartsVectoredOrNormal(ParquetFileReader.java:1274)
+        at org.apache.parquet.hadoop.ParquetFileReader.internalReadRowGroup(ParquetFileReader.java:1185)
+        at org.apache.parquet.hadoop.ParquetFileReader.readNextRowGroup(ParquetFileReader.java:1135)
+        at org.apache.parquet.hadoop.ParquetFileReader.readNextFilteredRowGroup(ParquetFileReader.java:1398)
+        at org.apache.spark.sql.execution.datasources.parquet.SpecificParquetRecordReaderBase$ParquetRowGroupReaderImpl
+.readNextRowGroup(SpecificParquetRecordReaderBase.java:292)
+        at org.apache.spark.sql.execution.datasources.parquet.VectorizedParquetRecordReader.checkEndOfRowGroup(Vectoriz
+edParquetRecordReader.java:481)
+        at org.apache.spark.sql.execution.datasources.parquet.VectorizedParquetRecordReader.nextBatch(VectorizedParquet
+RecordReader.java:399)
+        at org.apache.spark.sql.execution.datasources.parquet.VectorizedParquetRecordReader.nextKeyValue(VectorizedParq
+uetRecordReader.java:238)
+        at org.apache.spark.sql.execution.datasources.RecordReaderIterator.hasNext(RecordReaderIterator.scala:39)
+        at org.apache.spark.sql.execution.datasources.FileScanRDD$$anon$1.hasNext0(FileScanRDD.scala:142)
+        at org.apache.spark.sql.execution.datasources.FileScanRDD$$anon$1.nextIterator(FileScanRDD.scala:305)
+        at org.apache.spark.sql.execution.datasources.FileScanRDD$$anon$1.hasNext0(FileScanRDD.scala:142)
+        at org.apache.spark.sql.execution.datasources.FileScanRDD$$anon$1.hasNext(FileScanRDD.scala:151)
+        ... 23 more
+Caused by: java.lang.NoSuchMethodError: 'java.util.List
+org.apache.hadoop.fs.VectoredReadUtils.validateNonOverlappingAndReturnSortedRanges(java.util.List)'
+        at org.apache.hadoop.fs.s3a.S3AInputStream.readVectored(S3AInputStream.java:895)
+        at org.apache.hadoop.fs.FSDataInputStream.readVectored(FSDataInputStream.java:308)
+        at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+        at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+        at org.apache.parquet.util.DynMethods$UnboundMethod.invokeChecked(DynMethods.java:62)
+        ... 40 more
+26/12/19 23:20:42 ERROR Executor: Exception in task 2.0 in stage 2.0 (TID 4)
+org.apache.spark.SparkException: [FAILED_READ_FILE.NO_HINT] Encountered error while reading file s3a://lake/silv
+er/trips_history/city=Marrakech/part-00000-313de524-eb7c-45be-982a-0e5fede48e38.c000.snappy.parquet.  SQLSTATE:
+KD001
+        at org.apache.spark.sql.errors.QueryExecutionErrors$.cannotReadFilesError(QueryExecutionErrors.scala:920)
+        at org.apache.spark.sql.execution.datasources.v2.FileDataSourceV2$.attachFilePath(FileDataSourceV2.scala:142)
+        at org.apache.spark.sql.execution.datasources.FileScanRDD$$anon$1.hasNext(FileScanRDD.scala:153)
+        at org.apache.spark.sql.execution.FileSourceScanExec$$anon$1.hasNext(DataSourceScanExec.scala:826)
+        at org.apache.spark.sql.execution.ColumnarToRowExec$.advanceBatch(Columnar.scala:232)
+        at org.apache.spark.sql.execution.ColumnarToRowExec.advanceBatch(Columnar.scala)
+        at org.apache.spark.sql.catalyst.expressions.GeneratedClass$GeneratedIteratorForCodegenStage1.columnartorow_nex
+tBatch_0$(Unknown Source)
+        at org.apache.spark.sql.catalyst.expressions.GeneratedClass$GeneratedIteratorForCodegenStage1.hashAgg_doAggrega
+teWithoutKey_0$(Unknown Source)
+        at
+org.apache.spark.sql.catalyst.expressions.GeneratedClass$GeneratedIteratorForCodegenStage1.processNext(Unknown
+Source)
+        at org.apache.spark.sql.execution.BufferedRowIterator.hasNext(BufferedRowIterator.java:44)
+        at org.apache.spark.sql.execution.WholeStageCodegenEvaluatorFactory$WholeStageCodegenPartitionEvaluator$$anon$1
+.hasNext(WholeStageCodegenEvaluatorFactory.scala:50)
+        at scala.collection.Iterator$$anon$9.hasNext(Iterator.scala:593)
+        at org.apache.spark.shuffle.sort.BypassMergeSortShuffleWriter.write(BypassMergeSortShuffleWriter.java:153)
+        at org.apache.spark.shuffle.ShuffleWriteProcessor.write(ShuffleWriteProcessor.scala:58)
+        at org.apache.spark.scheduler.ShuffleMapTask.runTask(ShuffleMapTask.scala:111)
+        at org.apache.spark.scheduler.ShuffleMapTask.runTask(ShuffleMapTask.scala:54)
+        at org.apache.spark.TaskContext.runTaskWithListeners(TaskContext.scala:240)
+        at org.apache.spark.scheduler.Task.run(Task.scala:147)
+        at org.apache.spark.executor.Executor$TaskRunner.$anonfun$run$4(Executor.scala:903)
+        at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally(SparkErrorUtils.scala:86)
+        at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally$(SparkErrorUtils.scala:83)
+        at org.apache.spark.util.Utils$.tryWithSafeFinally(Utils.scala:97)
+        at org.apache.spark.executor.Executor$TaskRunner.run(Executor.scala:906)
+        at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+        at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+        at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: java.lang.RuntimeException: java.lang.NoSuchMethodError: 'java.util.List
+org.apache.hadoop.fs.VectoredReadUtils.validateNonOverlappingAndReturnSortedRanges(java.util.List)'
+        at org.apache.parquet.util.DynMethods$UnboundMethod.invokeChecked(DynMethods.java:67)
+        at org.apache.parquet.hadoop.util.wrapped.io.VectorIoBridge.readWrappedRanges(VectorIoBridge.java:244)
+        at org.apache.parquet.hadoop.util.wrapped.io.VectorIoBridge.readVectoredRanges(VectorIoBridge.java:201)
+        at org.apache.parquet.hadoop.util.H1SeekableInputStream.readVectored(H1SeekableInputStream.java:75)
+        at org.apache.parquet.hadoop.ParquetFileReader.readVectored(ParquetFileReader.java:1357)
+        at org.apache.parquet.hadoop.ParquetFileReader.readAllPartsVectoredOrNormal(ParquetFileReader.java:1274)
+        at org.apache.parquet.hadoop.ParquetFileReader.internalReadRowGroup(ParquetFileReader.java:1185)
+        at org.apache.parquet.hadoop.ParquetFileReader.readNextRowGroup(ParquetFileReader.java:1135)
+        at org.apache.parquet.hadoop.ParquetFileReader.readNextFilteredRowGroup(ParquetFileReader.java:1398)
+        at org.apache.spark.sql.execution.datasources.parquet.SpecificParquetRecordReaderBase$ParquetRowGroupReaderImpl
+.readNextRowGroup(SpecificParquetRecordReaderBase.java:292)
+        at org.apache.spark.sql.execution.datasources.parquet.VectorizedParquetRecordReader.checkEndOfRowGroup(Vectoriz
+edParquetRecordReader.java:481)
+        at org.apache.spark.sql.execution.datasources.parquet.VectorizedParquetRecordReader.nextBatch(VectorizedParquet
+RecordReader.java:399)
+        at org.apache.spark.sql.execution.datasources.parquet.VectorizedParquetRecordReader.nextKeyValue(VectorizedParq
+uetRecordReader.java:238)
+        at org.apache.spark.sql.execution.datasources.RecordReaderIterator.hasNext(RecordReaderIterator.scala:39)
+        at org.apache.spark.sql.execution.datasources.FileScanRDD$$anon$1.hasNext0(FileScanRDD.scala:142)
+        at org.apache.spark.sql.execution.datasources.FileScanRDD$$anon$1.nextIterator(FileScanRDD.scala:305)
+        at org.apache.spark.sql.execution.datasources.FileScanRDD$$anon$1.hasNext0(FileScanRDD.scala:142)
+        at org.apache.spark.sql.execution.datasources.FileScanRDD$$anon$1.hasNext(FileScanRDD.scala:151)
+        ... 23 more
+Caused by: java.lang.NoSuchMethodError: 'java.util.List
+org.apache.hadoop.fs.VectoredReadUtils.validateNonOverlappingAndReturnSortedRanges(java.util.List)'
+        at org.apache.hadoop.fs.s3a.S3AInputStream.readVectored(S3AInputStream.java:895)
+        at org.apache.hadoop.fs.FSDataInputStream.readVectored(FSDataInputStream.java:308)
+        at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+        at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+        at org.apache.parquet.util.DynMethods$UnboundMethod.invokeChecked(DynMethods.java:62)
+        ... 40 more
+26/12/19 23:20:42 ERROR Executor: Exception in task 0.0 in stage 2.0 (TID 2)
+org.apache.spark.SparkException: [FAILED_READ_FILE.NO_HINT] Encountered error while reading file s3a://lake/silv
+er/trips_history/city=Tanger/part-00000-313de524-eb7c-45be-982a-0e5fede48e38.c000.snappy.parquet.  SQLSTATE:
+KD001
+        at org.apache.spark.sql.errors.QueryExecutionErrors$.cannotReadFilesError(QueryExecutionErrors.scala:920)
+        at org.apache.spark.sql.execution.datasources.v2.FileDataSourceV2$.attachFilePath(FileDataSourceV2.scala:142)
+        at org.apache.spark.sql.execution.datasources.FileScanRDD$$anon$1.hasNext(FileScanRDD.scala:153)
+        at org.apache.spark.sql.execution.FileSourceScanExec$$anon$1.hasNext(DataSourceScanExec.scala:826)
+        at org.apache.spark.sql.execution.ColumnarToRowExec$.advanceBatch(Columnar.scala:232)
+        at org.apache.spark.sql.execution.ColumnarToRowExec.advanceBatch(Columnar.scala)
+        at org.apache.spark.sql.catalyst.expressions.GeneratedClass$GeneratedIteratorForCodegenStage1.columnartorow_nex
+tBatch_0$(Unknown Source)
+        at org.apache.spark.sql.catalyst.expressions.GeneratedClass$GeneratedIteratorForCodegenStage1.hashAgg_doAggrega
+teWithoutKey_0$(Unknown Source)
+        at
+org.apache.spark.sql.catalyst.expressions.GeneratedClass$GeneratedIteratorForCodegenStage1.processNext(Unknown
+Source)
+        at org.apache.spark.sql.execution.BufferedRowIterator.hasNext(BufferedRowIterator.java:44)
+        at org.apache.spark.sql.execution.WholeStageCodegenEvaluatorFactory$WholeStageCodegenPartitionEvaluator$$anon$1
+.hasNext(WholeStageCodegenEvaluatorFactory.scala:50)
+        at scala.collection.Iterator$$anon$9.hasNext(Iterator.scala:593)
+        at org.apache.spark.shuffle.sort.BypassMergeSortShuffleWriter.write(BypassMergeSortShuffleWriter.java:153)
+        at org.apache.spark.shuffle.ShuffleWriteProcessor.write(ShuffleWriteProcessor.scala:58)
+        at org.apache.spark.scheduler.ShuffleMapTask.runTask(ShuffleMapTask.scala:111)
+        at org.apache.spark.scheduler.ShuffleMapTask.runTask(ShuffleMapTask.scala:54)
+        at org.apache.spark.TaskContext.runTaskWithListeners(TaskContext.scala:240)
+        at org.apache.spark.scheduler.Task.run(Task.scala:147)
+        at org.apache.spark.executor.Executor$TaskRunner.$anonfun$run$4(Executor.scala:903)
+        at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally(SparkErrorUtils.scala:86)
+        at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally$(SparkErrorUtils.scala:83)
+        at org.apache.spark.util.Utils$.tryWithSafeFinally(Utils.scala:97)
+        at org.apache.spark.executor.Executor$TaskRunner.run(Executor.scala:906)
+        at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+        at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+        at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: java.lang.RuntimeException: java.lang.NoSuchMethodError: 'java.util.List
+org.apache.hadoop.fs.VectoredReadUtils.validateNonOverlappingAndReturnSortedRanges(java.util.List)'
+        at org.apache.parquet.util.DynMethods$UnboundMethod.invokeChecked(DynMethods.java:67)
+        at org.apache.parquet.hadoop.util.wrapped.io.VectorIoBridge.readWrappedRanges(VectorIoBridge.java:244)
+        at org.apache.parquet.hadoop.util.wrapped.io.VectorIoBridge.readVectoredRanges(VectorIoBridge.java:201)
+        at org.apache.parquet.hadoop.util.H1SeekableInputStream.readVectored(H1SeekableInputStream.java:75)
+        at org.apache.parquet.hadoop.ParquetFileReader.readVectored(ParquetFileReader.java:1357)
+        at org.apache.parquet.hadoop.ParquetFileReader.readAllPartsVectoredOrNormal(ParquetFileReader.java:1274)
+        at org.apache.parquet.hadoop.ParquetFileReader.internalReadRowGroup(ParquetFileReader.java:1185)
+        at org.apache.parquet.hadoop.ParquetFileReader.readNextRowGroup(ParquetFileReader.java:1135)
+        at org.apache.parquet.hadoop.ParquetFileReader.readNextFilteredRowGroup(ParquetFileReader.java:1398)
+        at org.apache.spark.sql.execution.datasources.parquet.SpecificParquetRecordReaderBase$ParquetRowGroupReaderImpl
+.readNextRowGroup(SpecificParquetRecordReaderBase.java:292)
+        at org.apache.spark.sql.execution.datasources.parquet.VectorizedParquetRecordReader.checkEndOfRowGroup(Vectoriz
+edParquetRecordReader.java:481)
+        at org.apache.spark.sql.execution.datasources.parquet.VectorizedParquetRecordReader.nextBatch(VectorizedParquet
+RecordReader.java:399)
+        at org.apache.spark.sql.execution.datasources.parquet.VectorizedParquetRecordReader.nextKeyValue(VectorizedParq
+uetRecordReader.java:238)
+        at org.apache.spark.sql.execution.datasources.RecordReaderIterator.hasNext(RecordReaderIterator.scala:39)
+        at org.apache.spark.sql.execution.datasources.FileScanRDD$$anon$1.hasNext0(FileScanRDD.scala:142)
+        at org.apache.spark.sql.execution.datasources.FileScanRDD$$anon$1.nextIterator(FileScanRDD.scala:305)
+        at org.apache.spark.sql.execution.datasources.FileScanRDD$$anon$1.hasNext0(FileScanRDD.scala:142)
+        at org.apache.spark.sql.execution.datasources.FileScanRDD$$anon$1.hasNext(FileScanRDD.scala:151)
+        ... 23 more
+Caused by: java.lang.NoSuchMethodError: 'java.util.List
+org.apache.hadoop.fs.VectoredReadUtils.validateNonOverlappingAndReturnSortedRanges(java.util.List)'
+        at org.apache.hadoop.fs.s3a.S3AInputStream.readVectored(S3AInputStream.java:895)
+        at org.apache.hadoop.fs.FSDataInputStream.readVectored(FSDataInputStream.java:308)
+        at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+        at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+        at org.apache.parquet.util.DynMethods$UnboundMethod.invokeChecked(DynMethods.java:62)
+        ... 40 more
+26/12/19 23:20:42 WARN TaskSetManager: Lost task 0.0 in stage 2.0 (TID 2) (78973f0cc4e0 executor driver):
+org.apache.spark.SparkException: [FAILED_READ_FILE.NO_HINT] Encountered error while reading file s3a://lake/silv
+er/trips_history/city=Tanger/part-00000-313de524-eb7c-45be-982a-0e5fede48e38.c000.snappy.parquet.  SQLSTATE:
+KD001
+        at org.apache.spark.sql.errors.QueryExecutionErrors$.cannotReadFilesError(QueryExecutionErrors.scala:920)
+        at org.apache.spark.sql.execution.datasources.v2.FileDataSourceV2$.attachFilePath(FileDataSourceV2.scala:142)
+        at org.apache.spark.sql.execution.datasources.FileScanRDD$$anon$1.hasNext(FileScanRDD.scala:153)
+        at org.apache.spark.sql.execution.FileSourceScanExec$$anon$1.hasNext(DataSourceScanExec.scala:826)
+        at org.apache.spark.sql.execution.ColumnarToRowExec$.advanceBatch(Columnar.scala:232)
+        at org.apache.spark.sql.execution.ColumnarToRowExec.advanceBatch(Columnar.scala)
+        at org.apache.spark.sql.catalyst.expressions.GeneratedClass$GeneratedIteratorForCodegenStage1.columnartorow_nex
+tBatch_0$(Unknown Source)
+        at org.apache.spark.sql.catalyst.expressions.GeneratedClass$GeneratedIteratorForCodegenStage1.hashAgg_doAggrega
+teWithoutKey_0$(Unknown Source)
+        at
+org.apache.spark.sql.catalyst.expressions.GeneratedClass$GeneratedIteratorForCodegenStage1.processNext(Unknown
+Source)
+        at org.apache.spark.sql.execution.BufferedRowIterator.hasNext(BufferedRowIterator.java:44)
+        at org.apache.spark.sql.execution.WholeStageCodegenEvaluatorFactory$WholeStageCodegenPartitionEvaluator$$anon$1
+.hasNext(WholeStageCodegenEvaluatorFactory.scala:50)
+        at scala.collection.Iterator$$anon$9.hasNext(Iterator.scala:593)
+        at org.apache.spark.shuffle.sort.BypassMergeSortShuffleWriter.write(BypassMergeSortShuffleWriter.java:153)
+        at org.apache.spark.shuffle.ShuffleWriteProcessor.write(ShuffleWriteProcessor.scala:58)
+        at org.apache.spark.scheduler.ShuffleMapTask.runTask(ShuffleMapTask.scala:111)
+        at org.apache.spark.scheduler.ShuffleMapTask.runTask(ShuffleMapTask.scala:54)
+        at org.apache.spark.TaskContext.runTaskWithListeners(TaskContext.scala:240)
+        at org.apache.spark.scheduler.Task.run(Task.scala:147)
+        at org.apache.spark.executor.Executor$TaskRunner.$anonfun$run$4(Executor.scala:903)
+        at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally(SparkErrorUtils.scala:86)
+        at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally$(SparkErrorUtils.scala:83)
+        at org.apache.spark.util.Utils$.tryWithSafeFinally(Utils.scala:97)
+        at org.apache.spark.executor.Executor$TaskRunner.run(Executor.scala:906)
+        at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+        at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+        at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: java.lang.RuntimeException: java.lang.NoSuchMethodError: 'java.util.List
+org.apache.hadoop.fs.VectoredReadUtils.validateNonOverlappingAndReturnSortedRanges(java.util.List)'
+        at org.apache.parquet.util.DynMethods$UnboundMethod.invokeChecked(DynMethods.java:67)
+        at org.apache.parquet.hadoop.util.wrapped.io.VectorIoBridge.readWrappedRanges(VectorIoBridge.java:244)
+        at org.apache.parquet.hadoop.util.wrapped.io.VectorIoBridge.readVectoredRanges(VectorIoBridge.java:201)
+        at org.apache.parquet.hadoop.util.H1SeekableInputStream.readVectored(H1SeekableInputStream.java:75)
+        at org.apache.parquet.hadoop.ParquetFileReader.readVectored(ParquetFileReader.java:1357)
+        at org.apache.parquet.hadoop.ParquetFileReader.readAllPartsVectoredOrNormal(ParquetFileReader.java:1274)
+        at org.apache.parquet.hadoop.ParquetFileReader.internalReadRowGroup(ParquetFileReader.java:1185)
+        at org.apache.parquet.hadoop.ParquetFileReader.readNextRowGroup(ParquetFileReader.java:1135)
+        at org.apache.parquet.hadoop.ParquetFileReader.readNextFilteredRowGroup(ParquetFileReader.java:1398)
+        at org.apache.spark.sql.execution.datasources.parquet.SpecificParquetRecordReaderBase$ParquetRowGroupReaderImpl
+.readNextRowGroup(SpecificParquetRecordReaderBase.java:292)
+        at org.apache.spark.sql.execution.datasources.parquet.VectorizedParquetRecordReader.checkEndOfRowGroup(Vectoriz
+edParquetRecordReader.java:481)
+        at org.apache.spark.sql.execution.datasources.parquet.VectorizedParquetRecordReader.nextBatch(VectorizedParquet
+RecordReader.java:399)
+        at org.apache.spark.sql.execution.datasources.parquet.VectorizedParquetRecordReader.nextKeyValue(VectorizedParq
+uetRecordReader.java:238)
+        at org.apache.spark.sql.execution.datasources.RecordReaderIterator.hasNext(RecordReaderIterator.scala:39)
+        at org.apache.spark.sql.execution.datasources.FileScanRDD$$anon$1.hasNext0(FileScanRDD.scala:142)
+        at org.apache.spark.sql.execution.datasources.FileScanRDD$$anon$1.nextIterator(FileScanRDD.scala:305)
+        at org.apache.spark.sql.execution.datasources.FileScanRDD$$anon$1.hasNext0(FileScanRDD.scala:142)
+        at org.apache.spark.sql.execution.datasources.FileScanRDD$$anon$1.hasNext(FileScanRDD.scala:151)
+        ... 23 more
+Caused by: java.lang.NoSuchMethodError: 'java.util.List
+org.apache.hadoop.fs.VectoredReadUtils.validateNonOverlappingAndReturnSortedRanges(java.util.List)'
+        at org.apache.hadoop.fs.s3a.S3AInputStream.readVectored(S3AInputStream.java:895)
+        at org.apache.hadoop.fs.FSDataInputStream.readVectored(FSDataInputStream.java:308)
+        at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+        at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+        at org.apache.parquet.util.DynMethods$UnboundMethod.invokeChecked(DynMethods.java:62)
+        ... 40 more
+
+26/12/19 23:20:42 ERROR TaskSetManager: Task 0 in stage 2.0 failed 1 times; aborting job
+26/12/19 23:20:42 INFO TaskSchedulerImpl: Removed TaskSet 2.0 whose tasks have all completed, from pool
+26/12/19 23:20:42 WARN TaskSetManager: Lost task 2.0 in stage 2.0 (TID 4) (78973f0cc4e0 executor driver):
+org.apache.spark.SparkException: [FAILED_READ_FILE.NO_HINT] Encountered error while reading file s3a://lake/silv
+er/trips_history/city=Marrakech/part-00000-313de524-eb7c-45be-982a-0e5fede48e38.c000.snappy.parquet.  SQLSTATE:
+KD001
+        at org.apache.spark.sql.errors.QueryExecutionErrors$.cannotReadFilesError(QueryExecutionErrors.scala:920)
+        at org.apache.spark.sql.execution.datasources.v2.FileDataSourceV2$.attachFilePath(FileDataSourceV2.scala:142)
+        at org.apache.spark.sql.execution.datasources.FileScanRDD$$anon$1.hasNext(FileScanRDD.scala:153)
+        at org.apache.spark.sql.execution.FileSourceScanExec$$anon$1.hasNext(DataSourceScanExec.scala:826)
+        at org.apache.spark.sql.execution.ColumnarToRowExec$.advanceBatch(Columnar.scala:232)
+        at org.apache.spark.sql.execution.ColumnarToRowExec.advanceBatch(Columnar.scala)
+        at org.apache.spark.sql.catalyst.expressions.GeneratedClass$GeneratedIteratorForCodegenStage1.columnartorow_nex
+tBatch_0$(Unknown Source)
+        at org.apache.spark.sql.catalyst.expressions.GeneratedClass$GeneratedIteratorForCodegenStage1.hashAgg_doAggrega
+teWithoutKey_0$(Unknown Source)
+        at
+org.apache.spark.sql.catalyst.expressions.GeneratedClass$GeneratedIteratorForCodegenStage1.processNext(Unknown
+Source)
+        at org.apache.spark.sql.execution.BufferedRowIterator.hasNext(BufferedRowIterator.java:44)
+        at org.apache.spark.sql.execution.WholeStageCodegenEvaluatorFactory$WholeStageCodegenPartitionEvaluator$$anon$1
+.hasNext(WholeStageCodegenEvaluatorFactory.scala:50)
+        at scala.collection.Iterator$$anon$9.hasNext(Iterator.scala:593)
+        at org.apache.spark.shuffle.sort.BypassMergeSortShuffleWriter.write(BypassMergeSortShuffleWriter.java:153)
+        at org.apache.spark.shuffle.ShuffleWriteProcessor.write(ShuffleWriteProcessor.scala:58)
+        at org.apache.spark.scheduler.ShuffleMapTask.runTask(ShuffleMapTask.scala:111)
+        at org.apache.spark.scheduler.ShuffleMapTask.runTask(ShuffleMapTask.scala:54)
+        at org.apache.spark.TaskContext.runTaskWithListeners(TaskContext.scala:240)
+        at org.apache.spark.scheduler.Task.run(Task.scala:147)
+        at org.apache.spark.executor.Executor$TaskRunner.$anonfun$run$4(Executor.scala:903)
+        at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally(SparkErrorUtils.scala:86)
+        at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally$(SparkErrorUtils.scala:83)
+        at org.apache.spark.util.Utils$.tryWithSafeFinally(Utils.scala:97)
+        at org.apache.spark.executor.Executor$TaskRunner.run(Executor.scala:906)
+        at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+        at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+        at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: java.lang.RuntimeException: java.lang.NoSuchMethodError: 'java.util.List
+org.apache.hadoop.fs.VectoredReadUtils.validateNonOverlappingAndReturnSortedRanges(java.util.List)'
+        at org.apache.parquet.util.DynMethods$UnboundMethod.invokeChecked(DynMethods.java:67)
+        at org.apache.parquet.hadoop.util.wrapped.io.VectorIoBridge.readWrappedRanges(VectorIoBridge.java:244)
+        at org.apache.parquet.hadoop.util.wrapped.io.VectorIoBridge.readVectoredRanges(VectorIoBridge.java:201)
+        at org.apache.parquet.hadoop.util.H1SeekableInputStream.readVectored(H1SeekableInputStream.java:75)
+        at org.apache.parquet.hadoop.ParquetFileReader.readVectored(ParquetFileReader.java:1357)
+        at org.apache.parquet.hadoop.ParquetFileReader.readAllPartsVectoredOrNormal(ParquetFileReader.java:1274)
+        at org.apache.parquet.hadoop.ParquetFileReader.internalReadRowGroup(ParquetFileReader.java:1185)
+        at org.apache.parquet.hadoop.ParquetFileReader.readNextRowGroup(ParquetFileReader.java:1135)
+        at org.apache.parquet.hadoop.ParquetFileReader.readNextFilteredRowGroup(ParquetFileReader.java:1398)
+        at org.apache.spark.sql.execution.datasources.parquet.SpecificParquetRecordReaderBase$ParquetRowGroupReaderImpl
+.readNextRowGroup(SpecificParquetRecordReaderBase.java:292)
+        at org.apache.spark.sql.execution.datasources.parquet.VectorizedParquetRecordReader.checkEndOfRowGroup(Vectoriz
+edParquetRecordReader.java:481)
+        at org.apache.spark.sql.execution.datasources.parquet.VectorizedParquetRecordReader.nextBatch(VectorizedParquet
+RecordReader.java:399)
+        at org.apache.spark.sql.execution.datasources.parquet.VectorizedParquetRecordReader.nextKeyValue(VectorizedParq
+uetRecordReader.java:238)
+        at org.apache.spark.sql.execution.datasources.RecordReaderIterator.hasNext(RecordReaderIterator.scala:39)
+        at org.apache.spark.sql.execution.datasources.FileScanRDD$$anon$1.hasNext0(FileScanRDD.scala:142)
+        at org.apache.spark.sql.execution.datasources.FileScanRDD$$anon$1.nextIterator(FileScanRDD.scala:305)
+        at org.apache.spark.sql.execution.datasources.FileScanRDD$$anon$1.hasNext0(FileScanRDD.scala:142)
+        at org.apache.spark.sql.execution.datasources.FileScanRDD$$anon$1.hasNext(FileScanRDD.scala:151)
+        ... 23 more
+Caused by: java.lang.NoSuchMethodError: 'java.util.List
+org.apache.hadoop.fs.VectoredReadUtils.validateNonOverlappingAndReturnSortedRanges(java.util.List)'
+        at org.apache.hadoop.fs.s3a.S3AInputStream.readVectored(S3AInputStream.java:895)
+        at org.apache.hadoop.fs.FSDataInputStream.readVectored(FSDataInputStream.java:308)
+        at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+        at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+        at org.apache.parquet.util.DynMethods$UnboundMethod.invokeChecked(DynMethods.java:62)
+        ... 40 more
+
+26/12/19 23:20:42 INFO TaskSchedulerImpl: Removed TaskSet 2.0 whose tasks have all completed, from pool
+26/12/19 23:20:42 WARN TaskSetManager: Lost task 1.0 in stage 2.0 (TID 3) (78973f0cc4e0 executor driver):
+org.apache.spark.SparkException: [FAILED_READ_FILE.NO_HINT] Encountered error while reading file
+s3a://lake/silver/trips_history/city=Rabat/part-00000-313de524-eb7c-45be-982a-0e5fede48e38.c000.snappy.parquet.
+ SQLSTATE: KD001
+        at org.apache.spark.sql.errors.QueryExecutionErrors$.cannotReadFilesError(QueryExecutionErrors.scala:920)
+        at org.apache.spark.sql.execution.datasources.v2.FileDataSourceV2$.attachFilePath(FileDataSourceV2.scala:142)
+        at org.apache.spark.sql.execution.datasources.FileScanRDD$$anon$1.hasNext(FileScanRDD.scala:153)
+        at org.apache.spark.sql.execution.FileSourceScanExec$$anon$1.hasNext(DataSourceScanExec.scala:826)
+        at org.apache.spark.sql.execution.ColumnarToRowExec$.advanceBatch(Columnar.scala:232)
+        at org.apache.spark.sql.execution.ColumnarToRowExec.advanceBatch(Columnar.scala)
+        at org.apache.spark.sql.catalyst.expressions.GeneratedClass$GeneratedIteratorForCodegenStage1.columnartorow_nex
+tBatch_0$(Unknown Source)
+        at org.apache.spark.sql.catalyst.expressions.GeneratedClass$GeneratedIteratorForCodegenStage1.hashAgg_doAggrega
+teWithoutKey_0$(Unknown Source)
+        at
+org.apache.spark.sql.catalyst.expressions.GeneratedClass$GeneratedIteratorForCodegenStage1.processNext(Unknown
+Source)
+        at org.apache.spark.sql.execution.BufferedRowIterator.hasNext(BufferedRowIterator.java:44)
+        at org.apache.spark.sql.execution.WholeStageCodegenEvaluatorFactory$WholeStageCodegenPartitionEvaluator$$anon$1
+.hasNext(WholeStageCodegenEvaluatorFactory.scala:50)
+        at scala.collection.Iterator$$anon$9.hasNext(Iterator.scala:593)
+        at org.apache.spark.shuffle.sort.BypassMergeSortShuffleWriter.write(BypassMergeSortShuffleWriter.java:153)
+        at org.apache.spark.shuffle.ShuffleWriteProcessor.write(ShuffleWriteProcessor.scala:58)
+        at org.apache.spark.scheduler.ShuffleMapTask.runTask(ShuffleMapTask.scala:111)
+        at org.apache.spark.scheduler.ShuffleMapTask.runTask(ShuffleMapTask.scala:54)
+        at org.apache.spark.TaskContext.runTaskWithListeners(TaskContext.scala:240)
+        at org.apache.spark.scheduler.Task.run(Task.scala:147)
+        at org.apache.spark.executor.Executor$TaskRunner.$anonfun$run$4(Executor.scala:903)
+        at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally(SparkErrorUtils.scala:86)
+        at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally$(SparkErrorUtils.scala:83)
+        at org.apache.spark.util.Utils$.tryWithSafeFinally(Utils.scala:97)
+        at org.apache.spark.executor.Executor$TaskRunner.run(Executor.scala:906)
+        at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+        at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+        at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: java.lang.RuntimeException: java.lang.NoSuchMethodError: 'java.util.List
+org.apache.hadoop.fs.VectoredReadUtils.validateNonOverlappingAndReturnSortedRanges(java.util.List)'
+        at org.apache.parquet.util.DynMethods$UnboundMethod.invokeChecked(DynMethods.java:67)
+        at org.apache.parquet.hadoop.util.wrapped.io.VectorIoBridge.readWrappedRanges(VectorIoBridge.java:244)
+        at org.apache.parquet.hadoop.util.wrapped.io.VectorIoBridge.readVectoredRanges(VectorIoBridge.java:201)
+        at org.apache.parquet.hadoop.util.H1SeekableInputStream.readVectored(H1SeekableInputStream.java:75)
+        at org.apache.parquet.hadoop.ParquetFileReader.readVectored(ParquetFileReader.java:1357)
+        at org.apache.parquet.hadoop.ParquetFileReader.readAllPartsVectoredOrNormal(ParquetFileReader.java:1274)
+        at org.apache.parquet.hadoop.ParquetFileReader.internalReadRowGroup(ParquetFileReader.java:1185)
+        at org.apache.parquet.hadoop.ParquetFileReader.readNextRowGroup(ParquetFileReader.java:1135)
+        at org.apache.parquet.hadoop.ParquetFileReader.readNextFilteredRowGroup(ParquetFileReader.java:1398)
+        at org.apache.spark.sql.execution.datasources.parquet.SpecificParquetRecordReaderBase$ParquetRowGroupReaderImpl
+.readNextRowGroup(SpecificParquetRecordReaderBase.java:292)
+        at org.apache.spark.sql.execution.datasources.parquet.VectorizedParquetRecordReader.checkEndOfRowGroup(Vectoriz
+edParquetRecordReader.java:481)
+        at org.apache.spark.sql.execution.datasources.parquet.VectorizedParquetRecordReader.nextBatch(VectorizedParquet
+RecordReader.java:399)
+        at org.apache.spark.sql.execution.datasources.parquet.VectorizedParquetRecordReader.nextKeyValue(VectorizedParq
+uetRecordReader.java:238)
+        at org.apache.spark.sql.execution.datasources.RecordReaderIterator.hasNext(RecordReaderIterator.scala:39)
+        at org.apache.spark.sql.execution.datasources.FileScanRDD$$anon$1.hasNext0(FileScanRDD.scala:142)
+        at org.apache.spark.sql.execution.datasources.FileScanRDD$$anon$1.nextIterator(FileScanRDD.scala:305)
+        at org.apache.spark.sql.execution.datasources.FileScanRDD$$anon$1.hasNext0(FileScanRDD.scala:142)
+        at org.apache.spark.sql.execution.datasources.FileScanRDD$$anon$1.hasNext(FileScanRDD.scala:151)
+        ... 23 more
+Caused by: java.lang.NoSuchMethodError: 'java.util.List
+org.apache.hadoop.fs.VectoredReadUtils.validateNonOverlappingAndReturnSortedRanges(java.util.List)'
+        at org.apache.hadoop.fs.s3a.S3AInputStream.readVectored(S3AInputStream.java:895)
+        at org.apache.hadoop.fs.FSDataInputStream.readVectored(FSDataInputStream.java:308)
+        at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+        at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+        at org.apache.parquet.util.DynMethods$UnboundMethod.invokeChecked(DynMethods.java:62)
+        ... 40 more
+
+26/12/19 23:20:42 INFO TaskSchedulerImpl: Removed TaskSet 2.0 whose tasks have all completed, from pool
+26/12/19 23:20:42 INFO TaskSchedulerImpl: Canceling stage 2
+26/12/19 23:20:42 INFO TaskSchedulerImpl: Killing all running tasks in stage 2: [FAILED_READ_FILE.NO_HINT]
+Encountered error while reading file s3a://lake/silver/trips_history/city=Tanger/part-00000-313de524-eb7c-45be-9
+82a-0e5fede48e38.c000.snappy.parquet.  SQLSTATE: KD001
+26/12/19 23:20:42 INFO DAGScheduler: ShuffleMapStage 2 ($anonfun$withThreadLocalCaptured$1 at
+CompletableFuture.java:1768) failed in 270 ms due to [FAILED_READ_FILE.NO_HINT] Encountered error while reading
+file s3a://lake/silver/trips_history/city=Tanger/part-00000-313de524-eb7c-45be-982a-0e5fede48e38.c000.snappy.par
+quet.  SQLSTATE: KD001
+26/12/19 23:20:42 INFO DAGScheduler: Asked to cancel job 2
+26/12/19 23:20:42 INFO DAGScheduler: Asked to cleanup jobs for query execution 0
+Traceback (most recent call last):
+  File "/home/jovyan/work/scripts/part6_graphframes.py", line 65, in <module>
+    print(f"Nombre de trajets en boucle (start == end) : {loops_same.count()}")
+                                                          ~~~~~~~~~~~~~~~~^^
+  File "/usr/local/spark/python/lib/pyspark.zip/pyspark/sql/classic/dataframe.py", line 500, in count
+    return int(self._jdf.count())
+               ~~~~~~~~~~~~~~~^^
+  File "/usr/local/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/java_gateway.py", line 1362, in __call__
+    return_value = get_return_value(
+        answer, self.gateway_client, self.target_id, self.name)
+  File "/usr/local/spark/python/lib/pyspark.zip/pyspark/errors/exceptions/captured.py", line 256, in deco
+    return f(*a, **kw)
+  File "/usr/local/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/protocol.py", line 327, in get_return_value
+    raise Py4JJavaError(
+        "An error occurred while calling {0}{1}{2}.\n".
+        format(target_id, ".", name), value)
+py4j.protocol.Py4JJavaError: An error occurred while calling o120.count.
+: org.apache.spark.SparkException: [FAILED_READ_FILE.NO_HINT] Encountered error while reading file s3a://lake/si
+lver/trips_history/city=Tanger/part-00000-313de524-eb7c-45be-982a-0e5fede48e38.c000.snappy.parquet.  SQLSTATE:
+KD001
+        at org.apache.spark.sql.errors.QueryExecutionErrors$.cannotReadFilesError(QueryExecutionErrors.scala:920)
+        at org.apache.spark.sql.execution.datasources.v2.FileDataSourceV2$.attachFilePath(FileDataSourceV2.scala:142)
+        at org.apache.spark.sql.execution.datasources.FileScanRDD$$anon$1.hasNext(FileScanRDD.scala:153)
+        at org.apache.spark.sql.execution.FileSourceScanExec$$anon$1.hasNext(DataSourceScanExec.scala:826)
+        at org.apache.spark.sql.execution.ColumnarToRowExec$.advanceBatch(Columnar.scala:232)
+        at org.apache.spark.sql.execution.ColumnarToRowExec.advanceBatch(Columnar.scala)
+        at org.apache.spark.sql.catalyst.expressions.GeneratedClass$GeneratedIteratorForCodegenStage1.columnartorow_nex
+tBatch_0$(Unknown Source)
+        at org.apache.spark.sql.catalyst.expressions.GeneratedClass$GeneratedIteratorForCodegenStage1.hashAgg_doAggrega
+teWithoutKey_0$(Unknown Source)
+        at
+org.apache.spark.sql.catalyst.expressions.GeneratedClass$GeneratedIteratorForCodegenStage1.processNext(Unknown
+Source)
+        at org.apache.spark.sql.execution.BufferedRowIterator.hasNext(BufferedRowIterator.java:44)
+        at org.apache.spark.sql.execution.WholeStageCodegenEvaluatorFactory$WholeStageCodegenPartitionEvaluator$$anon$1
+.hasNext(WholeStageCodegenEvaluatorFactory.scala:50)
+        at scala.collection.Iterator$$anon$9.hasNext(Iterator.scala:593)
+        at org.apache.spark.shuffle.sort.BypassMergeSortShuffleWriter.write(BypassMergeSortShuffleWriter.java:153)
+        at org.apache.spark.shuffle.ShuffleWriteProcessor.write(ShuffleWriteProcessor.scala:58)
+        at org.apache.spark.scheduler.ShuffleMapTask.runTask(ShuffleMapTask.scala:111)
+        at org.apache.spark.scheduler.ShuffleMapTask.runTask(ShuffleMapTask.scala:54)
+        at org.apache.spark.TaskContext.runTaskWithListeners(TaskContext.scala:240)
+        at org.apache.spark.scheduler.Task.run(Task.scala:147)
+        at org.apache.spark.executor.Executor$TaskRunner.$anonfun$run$4(Executor.scala:903)
+        at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally(SparkErrorUtils.scala:86)
+        at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally$(SparkErrorUtils.scala:83)
+        at org.apache.spark.util.Utils$.tryWithSafeFinally(Utils.scala:97)
+        at org.apache.spark.executor.Executor$TaskRunner.run(Executor.scala:906)
+        at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+        at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+        at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: java.lang.RuntimeException: java.lang.NoSuchMethodError: 'java.util.List
+org.apache.hadoop.fs.VectoredReadUtils.validateNonOverlappingAndReturnSortedRanges(java.util.List)'
+        at org.apache.parquet.util.DynMethods$UnboundMethod.invokeChecked(DynMethods.java:67)
+        at org.apache.parquet.hadoop.util.wrapped.io.VectorIoBridge.readWrappedRanges(VectorIoBridge.java:244)
+        at org.apache.parquet.hadoop.util.wrapped.io.VectorIoBridge.readVectoredRanges(VectorIoBridge.java:201)
+        at org.apache.parquet.hadoop.util.H1SeekableInputStream.readVectored(H1SeekableInputStream.java:75)
+        at org.apache.parquet.hadoop.ParquetFileReader.readVectored(ParquetFileReader.java:1357)
+        at org.apache.parquet.hadoop.ParquetFileReader.readAllPartsVectoredOrNormal(ParquetFileReader.java:1274)
+        at org.apache.parquet.hadoop.ParquetFileReader.internalReadRowGroup(ParquetFileReader.java:1185)
+        at org.apache.parquet.hadoop.ParquetFileReader.readNextRowGroup(ParquetFileReader.java:1135)
+        at org.apache.parquet.hadoop.ParquetFileReader.readNextFilteredRowGroup(ParquetFileReader.java:1398)
+        at org.apache.spark.sql.execution.datasources.parquet.SpecificParquetRecordReaderBase$ParquetRowGroupReaderImpl
+.readNextRowGroup(SpecificParquetRecordReaderBase.java:292)
+        at org.apache.spark.sql.execution.datasources.parquet.VectorizedParquetRecordReader.checkEndOfRowGroup(Vectoriz
+edParquetRecordReader.java:481)
+        at org.apache.spark.sql.execution.datasources.parquet.VectorizedParquetRecordReader.nextBatch(VectorizedParquet
+RecordReader.java:399)
+        at org.apache.spark.sql.execution.datasources.parquet.VectorizedParquetRecordReader.nextKeyValue(VectorizedParq
+uetRecordReader.java:238)
+        at org.apache.spark.sql.execution.datasources.RecordReaderIterator.hasNext(RecordReaderIterator.scala:39)
+        at org.apache.spark.sql.execution.datasources.FileScanRDD$$anon$1.hasNext0(FileScanRDD.scala:142)
+        at org.apache.spark.sql.execution.datasources.FileScanRDD$$anon$1.nextIterator(FileScanRDD.scala:305)
+        at org.apache.spark.sql.execution.datasources.FileScanRDD$$anon$1.hasNext0(FileScanRDD.scala:142)
+        at org.apache.spark.sql.execution.datasources.FileScanRDD$$anon$1.hasNext(FileScanRDD.scala:151)
+        ... 23 more
+Caused by: java.lang.NoSuchMethodError: 'java.util.List
+org.apache.hadoop.fs.VectoredReadUtils.validateNonOverlappingAndReturnSortedRanges(java.util.List)'
+        at org.apache.hadoop.fs.s3a.S3AInputStream.readVectored(S3AInputStream.java:895)
+        at org.apache.hadoop.fs.FSDataInputStream.readVectored(FSDataInputStream.java:308)
+        at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+        at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+        at org.apache.parquet.util.DynMethods$UnboundMethod.invokeChecked(DynMethods.java:62)
+        ... 40 more
+
+26/12/19 23:20:43 INFO SparkContext: Invoking stop() from shutdown hook
+26/12/19 23:20:43 INFO SparkContext: SparkContext is stopping with exitCode 0 from run at Executors.java:572.
+26/12/19 23:20:43 INFO SparkUI: Stopped Spark web UI at http://78973f0cc4e0:4040
+26/12/19 23:20:43 INFO MapOutputTrackerMasterEndpoint: MapOutputTrackerMasterEndpoint stopped!
+26/12/19 23:20:43 INFO StreamingShuffleOutputTrackerMasterEndpoint: StreamingShuffleOutputTrackerMasterEndpoint
+stopped!
+26/12/19 23:20:43 INFO MemoryStore: MemoryStore cleared
+26/12/19 23:20:43 INFO OutputCommitCoordinator$OutputCommitCoordinatorEndpoint: OutputCommitCoordinator stopped!
+26/12/19 23:20:43 INFO SparkContext: Successfully stopped SparkContext (Uptime: 7372 ms)
+
+
+PS C:\users\asus\Downloads\pedali_bigdata_complete_v3> docker exec pedali-jupyter sh -c "find /root/.ivy2.5.2 -name '*analytics*' -o -name '*accelerator*' 2>/dev/null"
+/root/.ivy2.5.2/cache/software.amazon.s3.analyticsaccelerator
+/root/.ivy2.5.2/cache/software.amazon.s3.analyticsaccelerator/analyticsaccelerator-s3
+/root/.ivy2.5.2/cache/software.amazon.s3.analyticsaccelerator/analyticsaccelerator-s3/jars/analyticsaccelerator-s3-1.3.1.jar
+/root/.ivy2.5.2/jars/software.amazon.s3.analyticsaccelerator_analyticsaccelerator-s3-1.3.1.jar
+PS C:\users\asus\Downloads\pedali_bigdata_complete_v3>                                                           

@@ -1,0 +1,7 @@
+﻿Generated 20 events (+ ~2% duplicates) in /home/jovyan/work/data/trips_history.jsonl
+
+    Write-Output "`n=== APERCU TRIPS_HISTORY.JSONL ==="
+    docker exec pedali-jupyter head -n 5 /home/jovyan/work/data/trips_history.jsonl
+    Write-Output "`n=== PART 2 : RDD BATCH ==="
+    docker exec pedali-jupyter spark-submit /home/jovyan/work/scripts/part2_rdd_batch.py
+

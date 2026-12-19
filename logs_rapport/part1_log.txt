@@ -1,0 +1,8 @@
+﻿
+    Write-Output "=== DOCKER COMPOSE PS ==="
+    docker compose ps
+    Write-Output "`n=== LOGS PEDALI-INIT ==="
+    docker logs pedali-init --tail 50
+    Write-Output "`n=== PART 1 : CLUSTER CHECK ==="
+    docker exec pedali-jupyter spark-submit /home/jovyan/work/scripts/part1_cluster_check.py
+
