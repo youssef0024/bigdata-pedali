@@ -1,0 +1,1638 @@
+﻿docker : WARNING: Using incubator modules: jdk.incubator.vector
+Au caractère Ligne:1 : 1
++ docker exec pedali-jupyter spark-submit `
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (WARNING: Using ...ncubator.vector:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+:: loading settings :: url = 
+jar:file:/usr/local/spark-4.3.0-bin-hadoop3/jars/ivy-2.5.3.jar!/org/apache/ivy/core/settings/ivysettings.xml
+Ivy Default Cache set to: /root/.ivy2.5.2/cache
+The jars for the packages stored in: /root/.ivy2.5.2/jars
+org.apache.hadoop#hadoop-aws added as a dependency
+software.amazon.awssdk#bundle added as a dependency
+io.delta#delta-spark_4.3_2.13 added as a dependency
+:: resolving dependencies :: org.apache.spark#spark-submit-parent-b2a8be07-87e2-47ea-b466-5f662dccfd9e;1.0
+	confs: [default]
+	found org.apache.hadoop#hadoop-aws;3.4.0 in central
+	found org.wildfly.openssl#wildfly-openssl;1.1.3.Final in central
+	found software.amazon.awssdk#bundle;2.24.6 in central
+	found io.delta#delta-spark_4.3_2.13;4.5.0 in central
+	found io.delta#delta-storage;4.5.0 in central
+	found io.unitycatalog#unitycatalog-client;0.8.0 in central
+	found org.slf4j#slf4j-api;2.0.13 in central
+	found com.google.code.findbugs#jsr305;3.0.2 in central
+	found io.unitycatalog#unitycatalog-hadoop;0.8.0 in central
+	found io.delta#delta-kernel-api;4.5.0 in central
+	found org.roaringbitmap#RoaringBitmap;0.9.25 in central
+	found com.fasterxml.jackson.core#jackson-databind;2.13.5 in central
+	found com.fasterxml.jackson.core#jackson-annotations;2.13.5 in central
+	found com.fasterxml.jackson.core#jackson-core;2.13.5 in central
+	found com.fasterxml.jackson.datatype#jackson-datatype-jdk8;2.13.5 in central
+	found org.roaringbitmap#shims;0.9.25 in central
+	found io.delta#delta-kernel-defaults;4.5.0 in central
+	found org.apache.hadoop#hadoop-client-runtime;3.4.2 in central
+	found com.fasterxml.jackson.core#jackson-databind;2.15.4 in central
+	found com.fasterxml.jackson.core#jackson-annotations;2.15.4 in central
+	found com.fasterxml.jackson.core#jackson-core;2.15.4 in central
+	found com.fasterxml.jackson.datatype#jackson-datatype-jdk8;2.15.4 in central
+	found org.apache.parquet#parquet-hadoop;1.16.0 in central
+	found org.apache.parquet#parquet-column;1.16.0 in central
+	found org.apache.parquet#parquet-common;1.16.0 in central
+	found org.apache.parquet#parquet-format-structures;1.16.0 in central
+	found javax.annotation#javax.annotation-api;1.3.2 in central
+	found org.apache.parquet#parquet-encoding;1.16.0 in central
+	found org.locationtech.jts#jts-core;1.20.0 in central
+	found org.xerial.snappy#snappy-java;1.1.10.7 in central
+	found io.airlift#aircompressor;2.0.2 in central
+	found commons-pool#commons-pool;1.6 in central
+	found com.github.luben#zstd-jni;1.5.7-3 in central
+	found org.apache.hadoop#hadoop-client-api;3.4.2 in central
+	found commons-logging#commons-logging;1.3.0 in central
+	found org.apache.parquet#parquet-jackson;1.16.0 in central
+	found io.delta#delta-kernel-unitycatalog;4.5.0 in central
+:: resolution report :: resolve 471ms :: artifacts dl 10ms
+	:: modules in use:
+	com.fasterxml.jackson.core#jackson-annotations;2.15.4 from central in [default]
+	com.fasterxml.jackson.core#jackson-core;2.15.4 from central in [default]
+	com.fasterxml.jackson.core#jackson-databind;2.15.4 from central in [default]
+	com.fasterxml.jackson.datatype#jackson-datatype-jdk8;2.15.4 from central in [default]
+	com.github.luben#zstd-jni;1.5.7-3 from central in [default]
+	com.google.code.findbugs#jsr305;3.0.2 from central in [default]
+	commons-logging#commons-logging;1.3.0 from central in [default]
+	commons-pool#commons-pool;1.6 from central in [default]
+	io.airlift#aircompressor;2.0.2 from central in [default]
+	io.delta#delta-kernel-api;4.5.0 from central in [default]
+	io.delta#delta-kernel-defaults;4.5.0 from central in [default]
+	io.delta#delta-kernel-unitycatalog;4.5.0 from central in [default]
+	io.delta#delta-spark_4.3_2.13;4.5.0 from central in [default]
+	io.delta#delta-storage;4.5.0 from central in [default]
+	io.unitycatalog#unitycatalog-client;0.8.0 from central in [default]
+	io.unitycatalog#unitycatalog-hadoop;0.8.0 from central in [default]
+	javax.annotation#javax.annotation-api;1.3.2 from central in [default]
+	org.apache.hadoop#hadoop-aws;3.4.0 from central in [default]
+	org.apache.hadoop#hadoop-client-api;3.4.2 from central in [default]
+	org.apache.hadoop#hadoop-client-runtime;3.4.2 from central in [default]
+	org.apache.parquet#parquet-column;1.16.0 from central in [default]
+	org.apache.parquet#parquet-common;1.16.0 from central in [default]
+	org.apache.parquet#parquet-encoding;1.16.0 from central in [default]
+	org.apache.parquet#parquet-format-structures;1.16.0 from central in [default]
+	org.apache.parquet#parquet-hadoop;1.16.0 from central in [default]
+	org.apache.parquet#parquet-jackson;1.16.0 from central in [default]
+	org.locationtech.jts#jts-core;1.20.0 from central in [default]
+	org.roaringbitmap#RoaringBitmap;0.9.25 from central in [default]
+	org.roaringbitmap#shims;0.9.25 from central in [default]
+	org.slf4j#slf4j-api;2.0.13 from central in [default]
+	org.wildfly.openssl#wildfly-openssl;1.1.3.Final from central in [default]
+	org.xerial.snappy#snappy-java;1.1.10.7 from central in [default]
+	software.amazon.awssdk#bundle;2.24.6 from central in [default]
+	:: evicted modules:
+	software.amazon.awssdk#bundle;2.23.19 by [software.amazon.awssdk#bundle;2.24.6] in [default]
+	org.slf4j#slf4j-api;1.7.36 by [org.slf4j#slf4j-api;2.0.13] in [default]
+	com.fasterxml.jackson.core#jackson-databind;2.13.5 by [com.fasterxml.jackson.core#jackson-databind;2.15.4] in 
+[default]
+	com.fasterxml.jackson.core#jackson-annotations;2.13.5 by [com.fasterxml.jackson.core#jackson-annotations;2.15.4] in 
+[default]
+	com.fasterxml.jackson.core#jackson-core;2.13.5 by [com.fasterxml.jackson.core#jackson-core;2.15.4] in [default]
+	com.fasterxml.jackson.datatype#jackson-datatype-jdk8;2.13.5 by 
+[com.fasterxml.jackson.datatype#jackson-datatype-jdk8;2.15.4] in [default]
+	org.slf4j#slf4j-api;1.7.33 by [org.slf4j#slf4j-api;2.0.13] in [default]
+	org.xerial.snappy#snappy-java;1.1.10.4 by [org.xerial.snappy#snappy-java;1.1.10.7] in [default]
+	---------------------------------------------------------------------
+	|                  |            modules            ||   artifacts   |
+	|       conf       | number| search|dwnlded|evicted|| number|dwnlded|
+	---------------------------------------------------------------------
+	|      default     |   41  |   0   |   0   |   8   ||   33  |   0   |
+	---------------------------------------------------------------------
+:: retrieving :: org.apache.spark#spark-submit-parent-b2a8be07-87e2-47ea-b466-5f662dccfd9e
+	confs: [default]
+	0 artifacts copied, 33 already retrieved (0kB/8ms)
+26/12/18 22:06:26 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java 
+classes where applicable
+============================================================
+CONTENU DU BUCKET S3 (BRONZE / SILVER / GOLD)
+ - bronze/history/trips_history.jsonl (15946185 bytes)
+ - bronze/ref/stations.json (80644 bytes)
+ - bronze/trips_raw/_spark_metadata/ (0 bytes)
+ - bronze/trips_raw/_spark_metadata/309.compact (197050 bytes)
+ - bronze/trips_raw/_spark_metadata/310 (639 bytes)
+ - bronze/trips_raw/_spark_metadata/311 (642 bytes)
+ - bronze/trips_raw/_spark_metadata/312 (639 bytes)
+ - bronze/trips_raw/_spark_metadata/313 (641 bytes)
+ - bronze/trips_raw/_spark_metadata/314 (639 bytes)
+ - bronze/trips_raw/_spark_metadata/315 (641 bytes)
+ - bronze/trips_raw/_spark_metadata/316 (639 bytes)
+ - bronze/trips_raw/_spark_metadata/317 (641 bytes)
+ - bronze/trips_raw/_spark_metadata/318 (641 bytes)
+ - bronze/trips_raw/_spark_metadata/319.compact (203431 bytes)
+ - bronze/trips_raw/_spark_metadata/320 (641 bytes)
+ - bronze/trips_raw/_spark_metadata/321 (641 bytes)
+ - bronze/trips_raw/_spark_metadata/322 (638 bytes)
+ - bronze/trips_raw/_spark_metadata/323 (641 bytes)
+ - bronze/trips_raw/_spark_metadata/324 (639 bytes)
+ - bronze/trips_raw/_spark_metadata/325 (641 bytes)
+ - bronze/trips_raw/_spark_metadata/326 (640 bytes)
+ - bronze/trips_raw/_spark_metadata/327 (641 bytes)
+ - bronze/trips_raw/_spark_metadata/328 (640 bytes)
+ - bronze/trips_raw/_spark_metadata/329.compact (209814 bytes)
+ - bronze/trips_raw/_spark_metadata/330 (641 bytes)
+ - bronze/trips_raw/_spark_metadata/331 (641 bytes)
+ - bronze/trips_raw/_spark_metadata/332 (640 bytes)
+ - bronze/trips_raw/_spark_metadata/333 (641 bytes)
+ - bronze/trips_raw/_spark_metadata/334 (640 bytes)
+ - bronze/trips_raw/_spark_metadata/335 (641 bytes)
+ - bronze/trips_raw/_spark_metadata/336 (641 bytes)
+ - bronze/trips_raw/_spark_metadata/337 (641 bytes)
+ - bronze/trips_raw/_spark_metadata/338 (641 bytes)
+ - bronze/trips_raw/_spark_metadata/339.compact (216200 bytes)
+ - bronze/trips_raw/_spark_metadata/340 (641 bytes)
+ - bronze/trips_raw/_spark_metadata/341 (638 bytes)
+ - bronze/trips_raw/_spark_metadata/342 (641 bytes)
+ - bronze/trips_raw/_spark_metadata/343 (639 bytes)
+ - bronze/trips_raw/_spark_metadata/344 (641 bytes)
+ - bronze/trips_raw/_spark_metadata/345 (640 bytes)
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+26/12/18 22:06:27 INFO SparkContext: Running Spark version 4.3.0
+26/12/18 22:06:27 INFO SparkContext: OS info Linux, 6.18.33.2-microsoft-standard-WSL2, amd64
+26/12/18 22:06:27 INFO SparkContext: Java version 21.0.13.1+2-1-26.04.1-Ubuntu
+26/12/18 22:06:27 INFO ResourceUtils: ==============================================================
+26/12/18 22:06:27 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/12/18 22:06:27 INFO ResourceUtils: ==============================================================
+26/12/18 22:06:27 INFO SparkContext: Submitted application: Part5-DeltaHistory
+26/12/18 22:06:27 INFO SecurityManager: Changing view acls to: root
+26/12/18 22:06:27 INFO SecurityManager: Changing modify acls to: root
+26/12/18 22:06:27 INFO SecurityManager: Changing view acls groups to: root
+26/12/18 22:06:27 INFO SecurityManager: Changing modify acls groups to: root
+26/12/18 22:06:27 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view 
+permissions: root groups with view permissions: EMPTY; users with modify permissions: root; groups with modify 
+permissions: EMPTY; RPC SSL disabled
+26/12/18 22:06:28 INFO Utils: Successfully started service 'sparkDriver' on port 38451.
+26/12/18 22:06:28 INFO SparkEnv: Registering MapOutputTracker
+26/12/18 22:06:28 INFO SparkEnv: Registering BlockManagerMaster
+26/12/18 22:06:28 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting 
+topology information
+26/12/18 22:06:28 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/12/18 22:06:28 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/12/18 22:06:28 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-8e6d98bc-f921-422c-8dff-ce732f6dbc3c
+26/12/18 22:06:28 INFO SparkEnv: Registering OutputCommitCoordinator
+26/12/18 22:06:28 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
+26/12/18 22:06:28 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+26/12/18 22:06:28 INFO SparkContext: Added JAR file:///root/.ivy2.5.2/jars/org.apache.hadoop_hadoop-aws-3.4.0.jar at 
+spark://6bf2ea1bda70:38451/jars/org.apache.hadoop_hadoop-aws-3.4.0.jar with timestamp 1797631587932
+26/12/18 22:06:28 INFO SparkContext: Added JAR file:///root/.ivy2.5.2/jars/software.amazon.awssdk_bundle-2.24.6.jar at 
+spark://6bf2ea1bda70:38451/jars/software.amazon.awssdk_bundle-2.24.6.jar with timestamp 1797631587932
+26/12/18 22:06:28 INFO SparkContext: Added JAR file:///root/.ivy2.5.2/jars/io.delta_delta-spark_4.3_2.13-4.5.0.jar at 
+spark://6bf2ea1bda70:38451/jars/io.delta_delta-spark_4.3_2.13-4.5.0.jar with timestamp 1797631587932
+26/12/18 22:06:28 INFO SparkContext: Added JAR 
+file:///root/.ivy2.5.2/jars/org.wildfly.openssl_wildfly-openssl-1.1.3.Final.jar at 
+spark://6bf2ea1bda70:38451/jars/org.wildfly.openssl_wildfly-openssl-1.1.3.Final.jar with timestamp 1797631587932
+26/12/18 22:06:28 INFO SparkContext: Added JAR file:///root/.ivy2.5.2/jars/io.delta_delta-storage-4.5.0.jar at 
+spark://6bf2ea1bda70:38451/jars/io.delta_delta-storage-4.5.0.jar with timestamp 1797631587932
+26/12/18 22:06:28 INFO SparkContext: Added JAR file:///root/.ivy2.5.2/jars/io.delta_delta-kernel-api-4.5.0.jar at 
+spark://6bf2ea1bda70:38451/jars/io.delta_delta-kernel-api-4.5.0.jar with timestamp 1797631587932
+26/12/18 22:06:28 INFO SparkContext: Added JAR file:///root/.ivy2.5.2/jars/io.delta_delta-kernel-defaults-4.5.0.jar at 
+spark://6bf2ea1bda70:38451/jars/io.delta_delta-kernel-defaults-4.5.0.jar with timestamp 1797631587932
+26/12/18 22:06:28 INFO SparkContext: Added JAR 
+file:///root/.ivy2.5.2/jars/io.delta_delta-kernel-unitycatalog-4.5.0.jar at 
+spark://6bf2ea1bda70:38451/jars/io.delta_delta-kernel-unitycatalog-4.5.0.jar with timestamp 1797631587932
+26/12/18 22:06:28 INFO SparkContext: Added JAR 
+file:///root/.ivy2.5.2/jars/io.unitycatalog_unitycatalog-client-0.8.0.jar at 
+spark://6bf2ea1bda70:38451/jars/io.unitycatalog_unitycatalog-client-0.8.0.jar with timestamp 1797631587932
+26/12/18 22:06:28 INFO SparkContext: Added JAR 
+file:///root/.ivy2.5.2/jars/io.unitycatalog_unitycatalog-hadoop-0.8.0.jar at 
+spark://6bf2ea1bda70:38451/jars/io.unitycatalog_unitycatalog-hadoop-0.8.0.jar with timestamp 1797631587932
+26/12/18 22:06:28 INFO SparkContext: Added JAR file:///root/.ivy2.5.2/jars/org.slf4j_slf4j-api-2.0.13.jar at 
+spark://6bf2ea1bda70:38451/jars/org.slf4j_slf4j-api-2.0.13.jar with timestamp 1797631587932
+26/12/18 22:06:28 INFO SparkContext: Added JAR file:///root/.ivy2.5.2/jars/com.google.code.findbugs_jsr305-3.0.2.jar 
+at spark://6bf2ea1bda70:38451/jars/com.google.code.findbugs_jsr305-3.0.2.jar with timestamp 1797631587932
+26/12/18 22:06:28 INFO SparkContext: Added JAR file:///root/.ivy2.5.2/jars/org.roaringbitmap_RoaringBitmap-0.9.25.jar 
+at spark://6bf2ea1bda70:38451/jars/org.roaringbitmap_RoaringBitmap-0.9.25.jar with timestamp 1797631587932
+26/12/18 22:06:28 INFO SparkContext: Added JAR file:///root/.ivy2.5.2/jars/org.roaringbitmap_shims-0.9.25.jar at 
+spark://6bf2ea1bda70:38451/jars/org.roaringbitmap_shims-0.9.25.jar with timestamp 1797631587932
+26/12/18 22:06:28 INFO SparkContext: Added JAR 
+file:///root/.ivy2.5.2/jars/org.apache.hadoop_hadoop-client-runtime-3.4.2.jar at 
+spark://6bf2ea1bda70:38451/jars/org.apache.hadoop_hadoop-client-runtime-3.4.2.jar with timestamp 1797631587932
+26/12/18 22:06:28 INFO SparkContext: Added JAR 
+file:///root/.ivy2.5.2/jars/com.fasterxml.jackson.core_jackson-databind-2.15.4.jar at 
+spark://6bf2ea1bda70:38451/jars/com.fasterxml.jackson.core_jackson-databind-2.15.4.jar with timestamp 1797631587932
+26/12/18 22:06:28 INFO SparkContext: Added JAR 
+file:///root/.ivy2.5.2/jars/com.fasterxml.jackson.core_jackson-core-2.15.4.jar at 
+spark://6bf2ea1bda70:38451/jars/com.fasterxml.jackson.core_jackson-core-2.15.4.jar with timestamp 1797631587932
+26/12/18 22:06:28 INFO SparkContext: Added JAR 
+file:///root/.ivy2.5.2/jars/com.fasterxml.jackson.datatype_jackson-datatype-jdk8-2.15.4.jar at 
+spark://6bf2ea1bda70:38451/jars/com.fasterxml.jackson.datatype_jackson-datatype-jdk8-2.15.4.jar with timestamp 
+1797631587932
+26/12/18 22:06:28 INFO SparkContext: Added JAR 
+file:///root/.ivy2.5.2/jars/org.apache.parquet_parquet-hadoop-1.16.0.jar at 
+spark://6bf2ea1bda70:38451/jars/org.apache.parquet_parquet-hadoop-1.16.0.jar with timestamp 1797631587932
+26/12/18 22:06:28 INFO SparkContext: Added JAR 
+file:///root/.ivy2.5.2/jars/com.fasterxml.jackson.core_jackson-annotations-2.15.4.jar at 
+spark://6bf2ea1bda70:38451/jars/com.fasterxml.jackson.core_jackson-annotations-2.15.4.jar with timestamp 1797631587932
+26/12/18 22:06:28 INFO SparkContext: Added JAR 
+file:///root/.ivy2.5.2/jars/org.apache.parquet_parquet-column-1.16.0.jar at 
+spark://6bf2ea1bda70:38451/jars/org.apache.parquet_parquet-column-1.16.0.jar with timestamp 1797631587932
+26/12/18 22:06:28 INFO SparkContext: Added JAR 
+file:///root/.ivy2.5.2/jars/org.apache.parquet_parquet-format-structures-1.16.0.jar at 
+spark://6bf2ea1bda70:38451/jars/org.apache.parquet_parquet-format-structures-1.16.0.jar with timestamp 1797631587932
+26/12/18 22:06:28 INFO SparkContext: Added JAR 
+file:///root/.ivy2.5.2/jars/org.apache.parquet_parquet-common-1.16.0.jar at 
+spark://6bf2ea1bda70:38451/jars/org.apache.parquet_parquet-common-1.16.0.jar with timestamp 1797631587932
+26/12/18 22:06:28 INFO SparkContext: Added JAR file:///root/.ivy2.5.2/jars/org.xerial.snappy_snappy-java-1.1.10.7.jar 
+at spark://6bf2ea1bda70:38451/jars/org.xerial.snappy_snappy-java-1.1.10.7.jar with timestamp 1797631587932
+26/12/18 22:06:28 INFO SparkContext: Added JAR file:///root/.ivy2.5.2/jars/io.airlift_aircompressor-2.0.2.jar at 
+spark://6bf2ea1bda70:38451/jars/io.airlift_aircompressor-2.0.2.jar with timestamp 1797631587932
+26/12/18 22:06:28 INFO SparkContext: Added JAR file:///root/.ivy2.5.2/jars/commons-pool_commons-pool-1.6.jar at 
+spark://6bf2ea1bda70:38451/jars/commons-pool_commons-pool-1.6.jar with timestamp 1797631587932
+26/12/18 22:06:28 INFO SparkContext: Added JAR file:///root/.ivy2.5.2/jars/com.github.luben_zstd-jni-1.5.7-3.jar at 
+spark://6bf2ea1bda70:38451/jars/com.github.luben_zstd-jni-1.5.7-3.jar with timestamp 1797631587932
+26/12/18 22:06:28 INFO SparkContext: Added JAR 
+file:///root/.ivy2.5.2/jars/org.apache.parquet_parquet-encoding-1.16.0.jar at 
+spark://6bf2ea1bda70:38451/jars/org.apache.parquet_parquet-encoding-1.16.0.jar with timestamp 1797631587932
+26/12/18 22:06:28 INFO SparkContext: Added JAR file:///root/.ivy2.5.2/jars/org.locationtech.jts_jts-core-1.20.0.jar at 
+spark://6bf2ea1bda70:38451/jars/org.locationtech.jts_jts-core-1.20.0.jar with timestamp 1797631587932
+26/12/18 22:06:28 INFO SparkContext: Added JAR 
+file:///root/.ivy2.5.2/jars/javax.annotation_javax.annotation-api-1.3.2.jar at 
+spark://6bf2ea1bda70:38451/jars/javax.annotation_javax.annotation-api-1.3.2.jar with timestamp 1797631587932
+26/12/18 22:06:28 INFO SparkContext: Added JAR 
+file:///root/.ivy2.5.2/jars/org.apache.hadoop_hadoop-client-api-3.4.2.jar at 
+spark://6bf2ea1bda70:38451/jars/org.apache.hadoop_hadoop-client-api-3.4.2.jar with timestamp 1797631587932
+26/12/18 22:06:28 INFO SparkContext: Added JAR file:///root/.ivy2.5.2/jars/commons-logging_commons-logging-1.3.0.jar 
+at spark://6bf2ea1bda70:38451/jars/commons-logging_commons-logging-1.3.0.jar with timestamp 1797631587932
+26/12/18 22:06:28 INFO SparkContext: Added JAR 
+file:///root/.ivy2.5.2/jars/org.apache.parquet_parquet-jackson-1.16.0.jar at 
+spark://6bf2ea1bda70:38451/jars/org.apache.parquet_parquet-jackson-1.16.0.jar with timestamp 1797631587932
+26/12/18 22:06:28 INFO SparkContext: Added file file:///root/.ivy2.5.2/jars/org.apache.hadoop_hadoop-aws-3.4.0.jar at 
+spark://6bf2ea1bda70:38451/files/org.apache.hadoop_hadoop-aws-3.4.0.jar with timestamp 1797631587932
+26/12/18 22:06:28 INFO Utils: Copying /root/.ivy2.5.2/jars/org.apache.hadoop_hadoop-aws-3.4.0.jar to /tmp/spark-2a90aaa
+0-ef31-4f5c-8058-9bcf81d30faf/userFiles-17d5631d-e156-432b-ac3f-b3ecbe8d3075/org.apache.hadoop_hadoop-aws-3.4.0.jar
+26/12/18 22:06:28 INFO SparkContext: Added file file:///root/.ivy2.5.2/jars/software.amazon.awssdk_bundle-2.24.6.jar 
+at spark://6bf2ea1bda70:38451/files/software.amazon.awssdk_bundle-2.24.6.jar with timestamp 1797631587932
+26/12/18 22:06:28 INFO Utils: Copying /root/.ivy2.5.2/jars/software.amazon.awssdk_bundle-2.24.6.jar to /tmp/spark-2a90a
+aa0-ef31-4f5c-8058-9bcf81d30faf/userFiles-17d5631d-e156-432b-ac3f-b3ecbe8d3075/software.amazon.awssdk_bundle-2.24.6.jar
+26/12/18 22:06:28 INFO SparkContext: Added file file:///root/.ivy2.5.2/jars/io.delta_delta-spark_4.3_2.13-4.5.0.jar at 
+spark://6bf2ea1bda70:38451/files/io.delta_delta-spark_4.3_2.13-4.5.0.jar with timestamp 1797631587932
+26/12/18 22:06:28 INFO Utils: Copying /root/.ivy2.5.2/jars/io.delta_delta-spark_4.3_2.13-4.5.0.jar to /tmp/spark-2a90aa
+a0-ef31-4f5c-8058-9bcf81d30faf/userFiles-17d5631d-e156-432b-ac3f-b3ecbe8d3075/io.delta_delta-spark_4.3_2.13-4.5.0.jar
+26/12/18 22:06:28 INFO SparkContext: Added file 
+file:///root/.ivy2.5.2/jars/org.wildfly.openssl_wildfly-openssl-1.1.3.Final.jar at 
+spark://6bf2ea1bda70:38451/files/org.wildfly.openssl_wildfly-openssl-1.1.3.Final.jar with timestamp 1797631587932
+26/12/18 22:06:28 INFO Utils: Copying /root/.ivy2.5.2/jars/org.wildfly.openssl_wildfly-openssl-1.1.3.Final.jar to /tmp/
+spark-2a90aaa0-ef31-4f5c-8058-9bcf81d30faf/userFiles-17d5631d-e156-432b-ac3f-b3ecbe8d3075/org.wildfly.openssl_wildfly-o
+penssl-1.1.3.Final.jar
+26/12/18 22:06:28 INFO SparkContext: Added file file:///root/.ivy2.5.2/jars/io.delta_delta-storage-4.5.0.jar at 
+spark://6bf2ea1bda70:38451/files/io.delta_delta-storage-4.5.0.jar with timestamp 1797631587932
+26/12/18 22:06:28 INFO Utils: Copying /root/.ivy2.5.2/jars/io.delta_delta-storage-4.5.0.jar to /tmp/spark-2a90aaa0-ef31
+-4f5c-8058-9bcf81d30faf/userFiles-17d5631d-e156-432b-ac3f-b3ecbe8d3075/io.delta_delta-storage-4.5.0.jar
+26/12/18 22:06:28 INFO SparkContext: Added file file:///root/.ivy2.5.2/jars/io.delta_delta-kernel-api-4.5.0.jar at 
+spark://6bf2ea1bda70:38451/files/io.delta_delta-kernel-api-4.5.0.jar with timestamp 1797631587932
+26/12/18 22:06:28 INFO Utils: Copying /root/.ivy2.5.2/jars/io.delta_delta-kernel-api-4.5.0.jar to /tmp/spark-2a90aaa0-e
+f31-4f5c-8058-9bcf81d30faf/userFiles-17d5631d-e156-432b-ac3f-b3ecbe8d3075/io.delta_delta-kernel-api-4.5.0.jar
+26/12/18 22:06:28 INFO SparkContext: Added file file:///root/.ivy2.5.2/jars/io.delta_delta-kernel-defaults-4.5.0.jar 
+at spark://6bf2ea1bda70:38451/files/io.delta_delta-kernel-defaults-4.5.0.jar with timestamp 1797631587932
+26/12/18 22:06:28 INFO Utils: Copying /root/.ivy2.5.2/jars/io.delta_delta-kernel-defaults-4.5.0.jar to /tmp/spark-2a90a
+aa0-ef31-4f5c-8058-9bcf81d30faf/userFiles-17d5631d-e156-432b-ac3f-b3ecbe8d3075/io.delta_delta-kernel-defaults-4.5.0.jar
+26/12/18 22:06:28 INFO SparkContext: Added file 
+file:///root/.ivy2.5.2/jars/io.delta_delta-kernel-unitycatalog-4.5.0.jar at 
+spark://6bf2ea1bda70:38451/files/io.delta_delta-kernel-unitycatalog-4.5.0.jar with timestamp 1797631587932
+26/12/18 22:06:28 INFO Utils: Copying /root/.ivy2.5.2/jars/io.delta_delta-kernel-unitycatalog-4.5.0.jar to /tmp/spark-2
+a90aaa0-ef31-4f5c-8058-9bcf81d30faf/userFiles-17d5631d-e156-432b-ac3f-b3ecbe8d3075/io.delta_delta-kernel-unitycatalog-4
+.5.0.jar
+26/12/18 22:06:28 INFO SparkContext: Added file 
+file:///root/.ivy2.5.2/jars/io.unitycatalog_unitycatalog-client-0.8.0.jar at 
+spark://6bf2ea1bda70:38451/files/io.unitycatalog_unitycatalog-client-0.8.0.jar with timestamp 1797631587932
+26/12/18 22:06:28 INFO Utils: Copying /root/.ivy2.5.2/jars/io.unitycatalog_unitycatalog-client-0.8.0.jar to /tmp/spark-
+2a90aaa0-ef31-4f5c-8058-9bcf81d30faf/userFiles-17d5631d-e156-432b-ac3f-b3ecbe8d3075/io.unitycatalog_unitycatalog-client
+-0.8.0.jar
+26/12/18 22:06:28 INFO SparkContext: Added file 
+file:///root/.ivy2.5.2/jars/io.unitycatalog_unitycatalog-hadoop-0.8.0.jar at 
+spark://6bf2ea1bda70:38451/files/io.unitycatalog_unitycatalog-hadoop-0.8.0.jar with timestamp 1797631587932
+26/12/18 22:06:28 INFO Utils: Copying /root/.ivy2.5.2/jars/io.unitycatalog_unitycatalog-hadoop-0.8.0.jar to /tmp/spark-
+2a90aaa0-ef31-4f5c-8058-9bcf81d30faf/userFiles-17d5631d-e156-432b-ac3f-b3ecbe8d3075/io.unitycatalog_unitycatalog-hadoop
+-0.8.0.jar
+26/12/18 22:06:28 INFO SparkContext: Added file file:///root/.ivy2.5.2/jars/org.slf4j_slf4j-api-2.0.13.jar at 
+spark://6bf2ea1bda70:38451/files/org.slf4j_slf4j-api-2.0.13.jar with timestamp 1797631587932
+26/12/18 22:06:28 INFO Utils: Copying /root/.ivy2.5.2/jars/org.slf4j_slf4j-api-2.0.13.jar to /tmp/spark-2a90aaa0-ef31-4
+f5c-8058-9bcf81d30faf/userFiles-17d5631d-e156-432b-ac3f-b3ecbe8d3075/org.slf4j_slf4j-api-2.0.13.jar
+26/12/18 22:06:28 INFO SparkContext: Added file file:///root/.ivy2.5.2/jars/com.google.code.findbugs_jsr305-3.0.2.jar 
+at spark://6bf2ea1bda70:38451/files/com.google.code.findbugs_jsr305-3.0.2.jar with timestamp 1797631587932
+26/12/18 22:06:28 INFO Utils: Copying /root/.ivy2.5.2/jars/com.google.code.findbugs_jsr305-3.0.2.jar to /tmp/spark-2a90
+aaa0-ef31-4f5c-8058-9bcf81d30faf/userFiles-17d5631d-e156-432b-ac3f-b3ecbe8d3075/com.google.code.findbugs_jsr305-3.0.2.j
+ar
+26/12/18 22:06:28 INFO SparkContext: Added file file:///root/.ivy2.5.2/jars/org.roaringbitmap_RoaringBitmap-0.9.25.jar 
+at spark://6bf2ea1bda70:38451/files/org.roaringbitmap_RoaringBitmap-0.9.25.jar with timestamp 1797631587932
+26/12/18 22:06:28 INFO Utils: Copying /root/.ivy2.5.2/jars/org.roaringbitmap_RoaringBitmap-0.9.25.jar to /tmp/spark-2a9
+0aaa0-ef31-4f5c-8058-9bcf81d30faf/userFiles-17d5631d-e156-432b-ac3f-b3ecbe8d3075/org.roaringbitmap_RoaringBitmap-0.9.25
+.jar
+26/12/18 22:06:28 INFO SparkContext: Added file file:///root/.ivy2.5.2/jars/org.roaringbitmap_shims-0.9.25.jar at 
+spark://6bf2ea1bda70:38451/files/org.roaringbitmap_shims-0.9.25.jar with timestamp 1797631587932
+26/12/18 22:06:28 INFO Utils: Copying /root/.ivy2.5.2/jars/org.roaringbitmap_shims-0.9.25.jar to /tmp/spark-2a90aaa0-ef
+31-4f5c-8058-9bcf81d30faf/userFiles-17d5631d-e156-432b-ac3f-b3ecbe8d3075/org.roaringbitmap_shims-0.9.25.jar
+26/12/18 22:06:28 INFO SparkContext: Added file 
+file:///root/.ivy2.5.2/jars/org.apache.hadoop_hadoop-client-runtime-3.4.2.jar at 
+spark://6bf2ea1bda70:38451/files/org.apache.hadoop_hadoop-client-runtime-3.4.2.jar with timestamp 1797631587932
+26/12/18 22:06:28 INFO Utils: Copying /root/.ivy2.5.2/jars/org.apache.hadoop_hadoop-client-runtime-3.4.2.jar to /tmp/sp
+ark-2a90aaa0-ef31-4f5c-8058-9bcf81d30faf/userFiles-17d5631d-e156-432b-ac3f-b3ecbe8d3075/org.apache.hadoop_hadoop-client
+-runtime-3.4.2.jar
+26/12/18 22:06:28 INFO SparkContext: Added file 
+file:///root/.ivy2.5.2/jars/com.fasterxml.jackson.core_jackson-databind-2.15.4.jar at 
+spark://6bf2ea1bda70:38451/files/com.fasterxml.jackson.core_jackson-databind-2.15.4.jar with timestamp 1797631587932
+26/12/18 22:06:28 INFO Utils: Copying /root/.ivy2.5.2/jars/com.fasterxml.jackson.core_jackson-databind-2.15.4.jar to /t
+mp/spark-2a90aaa0-ef31-4f5c-8058-9bcf81d30faf/userFiles-17d5631d-e156-432b-ac3f-b3ecbe8d3075/com.fasterxml.jackson.core
+_jackson-databind-2.15.4.jar
+26/12/18 22:06:28 INFO SparkContext: Added file 
+file:///root/.ivy2.5.2/jars/com.fasterxml.jackson.core_jackson-core-2.15.4.jar at 
+spark://6bf2ea1bda70:38451/files/com.fasterxml.jackson.core_jackson-core-2.15.4.jar with timestamp 1797631587932
+26/12/18 22:06:28 INFO Utils: Copying /root/.ivy2.5.2/jars/com.fasterxml.jackson.core_jackson-core-2.15.4.jar to /tmp/s
+park-2a90aaa0-ef31-4f5c-8058-9bcf81d30faf/userFiles-17d5631d-e156-432b-ac3f-b3ecbe8d3075/com.fasterxml.jackson.core_jac
+kson-core-2.15.4.jar
+26/12/18 22:06:28 INFO SparkContext: Added file 
+file:///root/.ivy2.5.2/jars/com.fasterxml.jackson.datatype_jackson-datatype-jdk8-2.15.4.jar at 
+spark://6bf2ea1bda70:38451/files/com.fasterxml.jackson.datatype_jackson-datatype-jdk8-2.15.4.jar with timestamp 
+1797631587932
+26/12/18 22:06:28 INFO Utils: Copying 
+/root/.ivy2.5.2/jars/com.fasterxml.jackson.datatype_jackson-datatype-jdk8-2.15.4.jar to /tmp/spark-2a90aaa0-ef31-4f5c-8
+058-9bcf81d30faf/userFiles-17d5631d-e156-432b-ac3f-b3ecbe8d3075/com.fasterxml.jackson.datatype_jackson-datatype-jdk8-2.
+15.4.jar
+26/12/18 22:06:28 INFO SparkContext: Added file 
+file:///root/.ivy2.5.2/jars/org.apache.parquet_parquet-hadoop-1.16.0.jar at 
+spark://6bf2ea1bda70:38451/files/org.apache.parquet_parquet-hadoop-1.16.0.jar with timestamp 1797631587932
+26/12/18 22:06:28 INFO Utils: Copying /root/.ivy2.5.2/jars/org.apache.parquet_parquet-hadoop-1.16.0.jar to /tmp/spark-2
+a90aaa0-ef31-4f5c-8058-9bcf81d30faf/userFiles-17d5631d-e156-432b-ac3f-b3ecbe8d3075/org.apache.parquet_parquet-hadoop-1.
+16.0.jar
+26/12/18 22:06:28 INFO SparkContext: Added file 
+file:///root/.ivy2.5.2/jars/com.fasterxml.jackson.core_jackson-annotations-2.15.4.jar at 
+spark://6bf2ea1bda70:38451/files/com.fasterxml.jackson.core_jackson-annotations-2.15.4.jar with timestamp 1797631587932
+26/12/18 22:06:28 INFO Utils: Copying /root/.ivy2.5.2/jars/com.fasterxml.jackson.core_jackson-annotations-2.15.4.jar 
+to /tmp/spark-2a90aaa0-ef31-4f5c-8058-9bcf81d30faf/userFiles-17d5631d-e156-432b-ac3f-b3ecbe8d3075/com.fasterxml.jackson
+.core_jackson-annotations-2.15.4.jar
+26/12/18 22:06:28 INFO SparkContext: Added file 
+file:///root/.ivy2.5.2/jars/org.apache.parquet_parquet-column-1.16.0.jar at 
+spark://6bf2ea1bda70:38451/files/org.apache.parquet_parquet-column-1.16.0.jar with timestamp 1797631587932
+26/12/18 22:06:28 INFO Utils: Copying /root/.ivy2.5.2/jars/org.apache.parquet_parquet-column-1.16.0.jar to /tmp/spark-2
+a90aaa0-ef31-4f5c-8058-9bcf81d30faf/userFiles-17d5631d-e156-432b-ac3f-b3ecbe8d3075/org.apache.parquet_parquet-column-1.
+16.0.jar
+26/12/18 22:06:28 INFO SparkContext: Added file 
+file:///root/.ivy2.5.2/jars/org.apache.parquet_parquet-format-structures-1.16.0.jar at 
+spark://6bf2ea1bda70:38451/files/org.apache.parquet_parquet-format-structures-1.16.0.jar with timestamp 1797631587932
+26/12/18 22:06:28 INFO Utils: Copying /root/.ivy2.5.2/jars/org.apache.parquet_parquet-format-structures-1.16.0.jar to /
+tmp/spark-2a90aaa0-ef31-4f5c-8058-9bcf81d30faf/userFiles-17d5631d-e156-432b-ac3f-b3ecbe8d3075/org.apache.parquet_parque
+t-format-structures-1.16.0.jar
+26/12/18 22:06:28 INFO SparkContext: Added file 
+file:///root/.ivy2.5.2/jars/org.apache.parquet_parquet-common-1.16.0.jar at 
+spark://6bf2ea1bda70:38451/files/org.apache.parquet_parquet-common-1.16.0.jar with timestamp 1797631587932
+26/12/18 22:06:28 INFO Utils: Copying /root/.ivy2.5.2/jars/org.apache.parquet_parquet-common-1.16.0.jar to /tmp/spark-2
+a90aaa0-ef31-4f5c-8058-9bcf81d30faf/userFiles-17d5631d-e156-432b-ac3f-b3ecbe8d3075/org.apache.parquet_parquet-common-1.
+16.0.jar
+26/12/18 22:06:28 INFO SparkContext: Added file file:///root/.ivy2.5.2/jars/org.xerial.snappy_snappy-java-1.1.10.7.jar 
+at spark://6bf2ea1bda70:38451/files/org.xerial.snappy_snappy-java-1.1.10.7.jar with timestamp 1797631587932
+26/12/18 22:06:28 INFO Utils: Copying /root/.ivy2.5.2/jars/org.xerial.snappy_snappy-java-1.1.10.7.jar to /tmp/spark-2a9
+0aaa0-ef31-4f5c-8058-9bcf81d30faf/userFiles-17d5631d-e156-432b-ac3f-b3ecbe8d3075/org.xerial.snappy_snappy-java-1.1.10.7
+.jar
+26/12/18 22:06:28 INFO SparkContext: Added file file:///root/.ivy2.5.2/jars/io.airlift_aircompressor-2.0.2.jar at 
+spark://6bf2ea1bda70:38451/files/io.airlift_aircompressor-2.0.2.jar with timestamp 1797631587932
+26/12/18 22:06:28 INFO Utils: Copying /root/.ivy2.5.2/jars/io.airlift_aircompressor-2.0.2.jar to /tmp/spark-2a90aaa0-ef
+31-4f5c-8058-9bcf81d30faf/userFiles-17d5631d-e156-432b-ac3f-b3ecbe8d3075/io.airlift_aircompressor-2.0.2.jar
+26/12/18 22:06:28 INFO SparkContext: Added file file:///root/.ivy2.5.2/jars/commons-pool_commons-pool-1.6.jar at 
+spark://6bf2ea1bda70:38451/files/commons-pool_commons-pool-1.6.jar with timestamp 1797631587932
+26/12/18 22:06:28 INFO Utils: Copying /root/.ivy2.5.2/jars/commons-pool_commons-pool-1.6.jar to /tmp/spark-2a90aaa0-ef3
+1-4f5c-8058-9bcf81d30faf/userFiles-17d5631d-e156-432b-ac3f-b3ecbe8d3075/commons-pool_commons-pool-1.6.jar
+26/12/18 22:06:28 INFO SparkContext: Added file file:///root/.ivy2.5.2/jars/com.github.luben_zstd-jni-1.5.7-3.jar at 
+spark://6bf2ea1bda70:38451/files/com.github.luben_zstd-jni-1.5.7-3.jar with timestamp 1797631587932
+26/12/18 22:06:28 INFO Utils: Copying /root/.ivy2.5.2/jars/com.github.luben_zstd-jni-1.5.7-3.jar to /tmp/spark-2a90aaa0
+-ef31-4f5c-8058-9bcf81d30faf/userFiles-17d5631d-e156-432b-ac3f-b3ecbe8d3075/com.github.luben_zstd-jni-1.5.7-3.jar
+26/12/18 22:06:28 INFO SparkContext: Added file 
+file:///root/.ivy2.5.2/jars/org.apache.parquet_parquet-encoding-1.16.0.jar at 
+spark://6bf2ea1bda70:38451/files/org.apache.parquet_parquet-encoding-1.16.0.jar with timestamp 1797631587932
+26/12/18 22:06:28 INFO Utils: Copying /root/.ivy2.5.2/jars/org.apache.parquet_parquet-encoding-1.16.0.jar to /tmp/spark
+-2a90aaa0-ef31-4f5c-8058-9bcf81d30faf/userFiles-17d5631d-e156-432b-ac3f-b3ecbe8d3075/org.apache.parquet_parquet-encodin
+g-1.16.0.jar
+26/12/18 22:06:28 INFO SparkContext: Added file file:///root/.ivy2.5.2/jars/org.locationtech.jts_jts-core-1.20.0.jar 
+at spark://6bf2ea1bda70:38451/files/org.locationtech.jts_jts-core-1.20.0.jar with timestamp 1797631587932
+26/12/18 22:06:28 INFO Utils: Copying /root/.ivy2.5.2/jars/org.locationtech.jts_jts-core-1.20.0.jar to /tmp/spark-2a90a
+aa0-ef31-4f5c-8058-9bcf81d30faf/userFiles-17d5631d-e156-432b-ac3f-b3ecbe8d3075/org.locationtech.jts_jts-core-1.20.0.jar
+26/12/18 22:06:28 INFO SparkContext: Added file 
+file:///root/.ivy2.5.2/jars/javax.annotation_javax.annotation-api-1.3.2.jar at 
+spark://6bf2ea1bda70:38451/files/javax.annotation_javax.annotation-api-1.3.2.jar with timestamp 1797631587932
+26/12/18 22:06:28 INFO Utils: Copying /root/.ivy2.5.2/jars/javax.annotation_javax.annotation-api-1.3.2.jar to /tmp/spar
+k-2a90aaa0-ef31-4f5c-8058-9bcf81d30faf/userFiles-17d5631d-e156-432b-ac3f-b3ecbe8d3075/javax.annotation_javax.annotation
+-api-1.3.2.jar
+26/12/18 22:06:28 INFO SparkContext: Added file 
+file:///root/.ivy2.5.2/jars/org.apache.hadoop_hadoop-client-api-3.4.2.jar at 
+spark://6bf2ea1bda70:38451/files/org.apache.hadoop_hadoop-client-api-3.4.2.jar with timestamp 1797631587932
+26/12/18 22:06:28 INFO Utils: Copying /root/.ivy2.5.2/jars/org.apache.hadoop_hadoop-client-api-3.4.2.jar to /tmp/spark-
+2a90aaa0-ef31-4f5c-8058-9bcf81d30faf/userFiles-17d5631d-e156-432b-ac3f-b3ecbe8d3075/org.apache.hadoop_hadoop-client-api
+-3.4.2.jar
+26/12/18 22:06:28 INFO SparkContext: Added file file:///root/.ivy2.5.2/jars/commons-logging_commons-logging-1.3.0.jar 
+at spark://6bf2ea1bda70:38451/files/commons-logging_commons-logging-1.3.0.jar with timestamp 1797631587932
+26/12/18 22:06:28 INFO Utils: Copying /root/.ivy2.5.2/jars/commons-logging_commons-logging-1.3.0.jar to /tmp/spark-2a90
+aaa0-ef31-4f5c-8058-9bcf81d30faf/userFiles-17d5631d-e156-432b-ac3f-b3ecbe8d3075/commons-logging_commons-logging-1.3.0.j
+ar
+26/12/18 22:06:28 INFO SparkContext: Added file 
+file:///root/.ivy2.5.2/jars/org.apache.parquet_parquet-jackson-1.16.0.jar at 
+spark://6bf2ea1bda70:38451/files/org.apache.parquet_parquet-jackson-1.16.0.jar with timestamp 1797631587932
+26/12/18 22:06:28 INFO Utils: Copying /root/.ivy2.5.2/jars/org.apache.parquet_parquet-jackson-1.16.0.jar to /tmp/spark-
+2a90aaa0-ef31-4f5c-8058-9bcf81d30faf/userFiles-17d5631d-e156-432b-ac3f-b3ecbe8d3075/org.apache.parquet_parquet-jackson-
+1.16.0.jar
+26/12/18 22:06:28 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(memory -> name: 
+memory, amount: 1024, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: 
+Map(cpus -> name: cpus, amount: 1.0)
+26/12/18 22:06:28 INFO ResourceProfile: Limiting resource is cpu
+26/12/18 22:06:28 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/12/18 22:06:28 INFO SecurityManager: Changing view acls to: root
+26/12/18 22:06:28 INFO SecurityManager: Changing modify acls to: root
+26/12/18 22:06:28 INFO SecurityManager: Changing view acls groups to: root
+26/12/18 22:06:28 INFO SecurityManager: Changing modify acls groups to: root
+26/12/18 22:06:28 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view 
+permissions: root groups with view permissions: EMPTY; users with modify permissions: root; groups with modify 
+permissions: EMPTY; RPC SSL disabled
+26/12/18 22:06:28 INFO StreamingShuffleManager: Using StreamingShuffleManager
+26/12/18 22:06:29 INFO StandaloneAppClient$ClientEndpoint: Connecting to master spark://spark-master:7077...
+26/12/18 22:06:29 INFO TransportClientFactory: Successfully created connection to spark-master/172.18.0.4:7077 after 
+12 ms (0 ms spent in bootstraps)
+26/12/18 22:06:29 INFO StandaloneSchedulerBackend: Connected to Spark cluster with app ID app-20261218220629-0004
+26/12/18 22:06:29 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261218220629-0004/0 on 
+worker-20261218182612-172.18.0.7-40499 (172.18.0.7:40499) with 2 core(s)
+26/12/18 22:06:29 INFO StandaloneSchedulerBackend: Granted executor ID app-20261218220629-0004/0 on hostPort 
+172.18.0.7:40499 with 2 core(s), 1024.0 MiB RAM
+26/12/18 22:06:29 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261218220629-0004/1 on 
+worker-20261218182612-172.18.0.6-37797 (172.18.0.6:37797) with 2 core(s)
+26/12/18 22:06:29 INFO StandaloneSchedulerBackend: Granted executor ID app-20261218220629-0004/1 on hostPort 
+172.18.0.6:37797 with 2 core(s), 1024.0 MiB RAM
+26/12/18 22:06:29 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' 
+on port 46811.
+26/12/18 22:06:29 INFO NettyBlockTransferService: Server created on 6bf2ea1bda70:46811
+26/12/18 22:06:29 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication 
+policy
+26/12/18 22:06:29 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, 6bf2ea1bda70, 46811, None)
+26/12/18 22:06:29 INFO BlockManagerMasterEndpoint: Registering block manager 6bf2ea1bda70:46811 with 434.4 MiB RAM, 
+BlockManagerId(driver, 6bf2ea1bda70, 46811, None)
+26/12/18 22:06:29 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, 6bf2ea1bda70, 46811, None)
+26/12/18 22:06:29 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261218220629-0004/0 is now RUNNING
+26/12/18 22:06:29 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261218220629-0004/1 is now RUNNING
+26/12/18 22:06:29 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, 6bf2ea1bda70, 46811, None)
+26/12/18 22:06:29 INFO StandaloneSchedulerBackend: SchedulerBackend is ready for scheduling beginning after reached 
+minRegisteredResourcesRatio: 0.0
+26/12/18 22:06:30 INFO StandaloneSchedulerBackend$StandaloneDriverEndpoint: Registered executor 
+NettyRpcEndpointRef(spark-client://Executor) (172.18.0.6:58686) with ID 1, ResourceProfileId 0
+26/12/18 22:06:30 INFO StandaloneSchedulerBackend$StandaloneDriverEndpoint: Registered executor 
+NettyRpcEndpointRef(spark-client://Executor) (172.18.0.7:42928) with ID 0, ResourceProfileId 0
+26/12/18 22:06:30 INFO BlockManagerMasterEndpoint: Registering block manager 172.18.0.6:41327 with 434.4 MiB RAM, 
+BlockManagerId(1, 172.18.0.6, 41327, None)
+26/12/18 22:06:30 INFO BlockManagerMasterEndpoint: Registering block manager 172.18.0.7:40451 with 434.4 MiB RAM, 
+BlockManagerId(0, 172.18.0.7, 40451, None)
+
+============================================================
+DESCRIBE HISTORY SUR LA TABLE DELTA GOLD (kpi_city_10min) :
+26/12/18 22:06:30 INFO SharedState: Setting hive.metastore.warehouse.dir ('null') to the value of 
+spark.sql.warehouse.dir.
+26/12/18 22:06:30 INFO SharedState: Warehouse path is 'file:/home/jovyan/spark-warehouse'.
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+26/12/18 22:06:32 WARN DelegatingLogStore: Native S3 conditional writes are unavailable for scheme s3a; using 
+S3SingleDriverLogStore, which cannot coordinate concurrent drivers. Use a supported Hadoop S3A filesystem with 
+conditional creation enabled.
+26/12/18 22:06:32 INFO DelegatingLogStore: LogStore LogStoreAdapter(io.delta.storage.S3SingleDriverLogStore) is used 
+for scheme s3a
+26/12/18 22:06:32 INFO DeltaLog: [tableId=aad03556] Loading version 9.
+26/12/18 22:06:33 INFO Snapshot: [tableId=c2e8f78d-f03c-4cc0-bb29-aed172d6199b] Created snapshot 
+Snapshot(path=s3a://lake/gold/kpi_city_10min/_delta_log, version=9, metadata=Metadata(42a57471-cf02-44b0-92f4-26490fd52
+3d5,null,null,Format(parquet,Map()),{"type":"struct","fields":[{"name":"window","type":{"type":"struct","fields":[{"nam
+e":"start","type":"timestamp","nullable":true,"metadata":{}},{"name":"end","type":"timestamp","nullable":true,"metadata
+":{}}]},"nullable":true,"metadata":{"spark.timeWindow":true,"spark.watermarkDelayMs":600000}},{"name":"city","type":"st
+ring","nullable":true,"metadata":{}},{"name":"nb_trips","type":"long","nullable":true,"metadata":{}},{"name":"ca_mad","
+type":"double","nullable":true,"metadata":{}},{"name":"avg_duration_s","type":"double","nullable":true,"metadata":{}}]}
+,List(),Map(),Some(1797593566962)), logSegment=LogSegment(s3a://lake/gold/kpi_city_10min/_delta_log, 9, 
+[S3AFileStatus{path=s3a://lake/gold/kpi_city_10min/_delta_log/00000000000000000000.json; isDirectory=false; 
+length=1461; replication=1; blocksize=33554432; modification_time=1797593591000; access_time=0; owner=root; 
+group=root; permission=rw-rw-rw-; isSymlink=false; hasAcl=false; isEncrypted=true; isErasureCoded=false} 
+isEmptyDirectory=FALSE eTag="edf7c05defbc8891a22795e7d40f22ef" versionId=null, 
+S3AFileStatus{path=s3a://lake/gold/kpi_city_10min/_delta_log/00000000000000000001.json; isDirectory=false; 
+length=2609; replication=1; blocksize=33554432; modification_time=1797593608000; access_time=0; owner=root; 
+group=root; permission=rw-rw-rw-; isSymlink=false; hasAcl=false; isEncrypted=true; isErasureCoded=false} 
+isEmptyDirectory=FALSE eTag="078347d9c2853a965cf0f059965a476c" versionId=null, 
+S3AFileStatus{path=s3a://lake/gold/kpi_city_10min/_delta_log/00000000000000000002.json; isDirectory=false; length=572; 
+replication=1; blocksize=33554432; modification_time=1797593628000; access_time=0; owner=root; group=root; 
+permission=rw-rw-rw-; isSymlink=false; hasAcl=false; isEncrypted=true; isErasureCoded=false} isEmptyDirectory=FALSE 
+eTag="8db850d7a640741b4bfa81c2390b59a6" versionId=null, 
+S3AFileStatus{path=s3a://lake/gold/kpi_city_10min/_delta_log/00000000000000000003.json; isDirectory=false; length=572; 
+replication=1; blocksize=33554432; modification_time=1797593646000; access_time=0; owner=root; group=root; 
+permission=rw-rw-rw-; isSymlink=false; hasAcl=false; isEncrypted=true; isErasureCoded=false} isEmptyDirectory=FALSE 
+eTag="061ccaeba23e6fdf846d7a6c04909d81" versionId=null, 
+S3AFileStatus{path=s3a://lake/gold/kpi_city_10min/_delta_log/00000000000000000004.json; isDirectory=false; length=572; 
+replication=1; blocksize=33554432; modification_time=1797593662000; access_time=0; owner=root; group=root; 
+permission=rw-rw-rw-; isSymlink=false; hasAcl=false; isEncrypted=true; isErasureCoded=false} isEmptyDirectory=FALSE 
+eTag="9698d7392389738867263e78af461d72" versionId=null, 
+S3AFileStatus{path=s3a://lake/gold/kpi_city_10min/_delta_log/00000000000000000005.json; isDirectory=false; length=572; 
+replication=1; blocksize=33554432; modification_time=1797593679000; access_time=0; owner=root; group=root; 
+permission=rw-rw-rw-; isSymlink=false; hasAcl=false; isEncrypted=true; isErasureCoded=false} isEmptyDirectory=FALSE 
+eTag="9d4e199845bd15eec67c884b1f6e43f7" versionId=null, 
+S3AFileStatus{path=s3a://lake/gold/kpi_city_10min/_delta_log/00000000000000000006.json; isDirectory=false; length=572; 
+replication=1; blocksize=33554432; modification_time=1797593697000; access_time=0; owner=root; group=root; 
+permission=rw-rw-rw-; isSymlink=false; hasAcl=false; isEncrypted=true; isErasureCoded=false} isEmptyDirectory=FALSE 
+eTag="93d4ad40ed5c1163f98f343bd1c82e17" versionId=null, 
+S3AFileStatus{path=s3a://lake/gold/kpi_city_10min/_delta_log/00000000000000000007.json; isDirectory=false; length=572; 
+replication=1; blocksize=33554432; modification_time=1797593715000; access_time=0; owner=root; group=root; 
+permission=rw-rw-rw-; isSymlink=false; hasAcl=false; isEncrypted=true; isErasureCoded=false} isEmptyDirectory=FALSE 
+eTag="9422a424b871e17ec8ecd46672283883" versionId=null, 
+S3AFileStatus{path=s3a://lake/gold/kpi_city_10min/_delta_log/00000000000000000008.json; isDirectory=false; length=572; 
+replication=1; blocksize=33554432; modification_time=1797593732000; access_time=0; owner=root; group=root; 
+permission=rw-rw-rw-; isSymlink=false; hasAcl=false; isEncrypted=true; isErasureCoded=false} isEmptyDirectory=FALSE 
+eTag="494a9a728f9f325e2f4e24edf0657e20" versionId=null, 
+S3AFileStatus{path=s3a://lake/gold/kpi_city_10min/_delta_log/00000000000000000009.json; isDirectory=false; length=572; 
+replication=1; blocksize=33554432; modification_time=1797593750000; access_time=0; owner=root; group=root; 
+permission=rw-rw-rw-; isSymlink=false; hasAcl=false; isEncrypted=true; isErasureCoded=false} isEmptyDirectory=FALSE 
+eTag="96208ed3eeb531a4ca635fe9d3edcde3" versionId=null], 
+Some([S3AFileStatus{path=s3a://lake/gold/kpi_city_10min/_delta_log/00000000000000000000.json; isDirectory=false; 
+length=1461; replication=1; blocksize=33554432; modification_time=1797593591000; access_time=0; owner=root; 
+group=root; permission=rw-rw-rw-; isSymlink=false; hasAcl=false; isEncrypted=true; isErasureCoded=false} 
+isEmptyDirectory=FALSE eTag="edf7c05defbc8891a22795e7d40f22ef" versionId=null, 
+S3AFileStatus{path=s3a://lake/gold/kpi_city_10min/_delta_log/00000000000000000001.json; isDirectory=false; 
+length=2609; replication=1; blocksize=33554432; modification_time=1797593608000; access_time=0; owner=root; 
+group=root; permission=rw-rw-rw-; isSymlink=false; hasAcl=false; isEncrypted=true; isErasureCoded=false} 
+isEmptyDirectory=FALSE eTag="078347d9c2853a965cf0f059965a476c" versionId=null, 
+S3AFileStatus{path=s3a://lake/gold/kpi_city_10min/_delta_log/00000000000000000002.json; isDirectory=false; length=572; 
+replication=1; blocksize=33554432; modification_time=1797593628000; access_time=0; owner=root; group=root; 
+permission=rw-rw-rw-; isSymlink=false; hasAcl=false; isEncrypted=true; isErasureCoded=false} isEmptyDirectory=FALSE 
+eTag="8db850d7a640741b4bfa81c2390b59a6" versionId=null, 
+S3AFileStatus{path=s3a://lake/gold/kpi_city_10min/_delta_log/00000000000000000003.json; isDirectory=false; length=572; 
+replication=1; blocksize=33554432; modification_time=1797593646000; access_time=0; owner=root; group=root; 
+permission=rw-rw-rw-; isSymlink=false; hasAcl=false; isEncrypted=true; isErasureCoded=false} isEmptyDirectory=FALSE 
+eTag="061ccaeba23e6fdf846d7a6c04909d81" versionId=null, 
+S3AFileStatus{path=s3a://lake/gold/kpi_city_10min/_delta_log/00000000000000000004.json; isDirectory=false; length=572; 
+replication=1; blocksize=33554432; modification_time=1797593662000; access_time=0; owner=root; group=root; 
+permission=rw-rw-rw-; isSymlink=false; hasAcl=false; isEncrypted=true; isErasureCoded=false} isEmptyDirectory=FALSE 
+eTag="9698d7392389738867263e78af461d72" versionId=null, 
+S3AFileStatus{path=s3a://lake/gold/kpi_city_10min/_delta_log/00000000000000000005.json; isDirectory=false; length=572; 
+replication=1; blocksize=33554432; modification_time=1797593679000; access_time=0; owner=root; group=root; 
+permission=rw-rw-rw-; isSymlink=false; hasAcl=false; isEncrypted=true; isErasureCoded=false} isEmptyDirectory=FALSE 
+eTag="9d4e199845bd15eec67c884b1f6e43f7" versionId=null, 
+S3AFileStatus{path=s3a://lake/gold/kpi_city_10min/_delta_log/00000000000000000006.json; isDirectory=false; length=572; 
+replication=1; blocksize=33554432; modification_time=1797593697000; access_time=0; owner=root; group=root; 
+permission=rw-rw-rw-; isSymlink=false; hasAcl=false; isEncrypted=true; isErasureCoded=false} isEmptyDirectory=FALSE 
+eTag="93d4ad40ed5c1163f98f343bd1c82e17" versionId=null, 
+S3AFileStatus{path=s3a://lake/gold/kpi_city_10min/_delta_log/00000000000000000007.json; isDirectory=false; length=572; 
+replication=1; blocksize=33554432; modification_time=1797593715000; access_time=0; owner=root; group=root; 
+permission=rw-rw-rw-; isSymlink=false; hasAcl=false; isEncrypted=true; isErasureCoded=false} isEmptyDirectory=FALSE 
+eTag="9422a424b871e17ec8ecd46672283883" versionId=null, 
+S3AFileStatus{path=s3a://lake/gold/kpi_city_10min/_delta_log/00000000000000000008.json; isDirectory=false; length=572; 
+replication=1; blocksize=33554432; modification_time=1797593732000; access_time=0; owner=root; group=root; 
+permission=rw-rw-rw-; isSymlink=false; hasAcl=false; isEncrypted=true; isErasureCoded=false} isEmptyDirectory=FALSE 
+eTag="494a9a728f9f325e2f4e24edf0657e20" versionId=null, 
+S3AFileStatus{path=s3a://lake/gold/kpi_city_10min/_delta_log/00000000000000000009.json; isDirectory=false; length=572; 
+replication=1; blocksize=33554432; modification_time=1797593750000; access_time=0; owner=root; group=root; 
+permission=rw-rw-rw-; isSymlink=false; hasAcl=false; isEncrypted=true; isErasureCoded=false} isEmptyDirectory=FALSE 
+eTag="96208ed3eeb531a4ca635fe9d3edcde3" versionId=null]), None, 
+org.apache.spark.sql.delta.EmptyCheckpointProvider$@2be4682e, 1797593750000), checksumOpt=Some(VersionChecksum(Some(6d1
+5f4cb-c437-4a47-8bbd-c18b52ad5a53),6074,3,None,None,1,1,None,Some(List(SetTransaction(750431f5-bdae-4a1c-b98c-4c7f24b14
+c3e,9,Some(1797593750674)))),Some(List()),Metadata(42a57471-cf02-44b0-92f4-26490fd523d5,null,null,Format(parquet,Map())
+,{"type":"struct","fields":[{"name":"window","type":{"type":"struct","fields":[{"name":"start","type":"timestamp","null
+able":true,"metadata":{}},{"name":"end","type":"timestamp","nullable":true,"metadata":{}}]},"nullable":true,"metadata":
+{"spark.timeWindow":true,"spark.watermarkDelayMs":600000}},{"name":"city","type":"string","nullable":true,"metadata":{}
+},{"name":"nb_trips","type":"long","nullable":true,"metadata":{}},{"name":"ca_mad","type":"double","nullable":true,"met
+adata":{}},{"name":"avg_duration_s","type":"double","nullable":true,"metadata":{}}]},List(),Map(),Some(1797593566962)),
+Protocol(1,2),Some(FileSizeHistogram(Vector(0, 8192, 16384, 32768, 65536, 131072, 262144, 524288, 1048576, 2097152, 
+4194304, 8388608, 12582912, 16777216, 20971520, 25165824, 29360128, 33554432, 37748736, 41943040, 50331648, 58720256, 
+67108864, 75497472, 83886080, 92274688, 100663296, 109051904, 117440512, 125829120, 130023424, 134217728, 138412032, 
+142606336, 146800640, 150994944, 167772160, 184549376, 201326592, 218103808, 234881024, 251658240, 268435456, 
+285212672, 301989888, 318767104, 335544320, 352321536, 369098752, 385875968, 402653184, 419430400, 436207616, 
+452984832, 469762048, 486539264, 503316480, 520093696, 536870912, 553648128, 570425344, 587202560, 603979776, 
+671088640, 738197504, 805306368, 872415232, 939524096, 1006632960, 1073741824, 1140850688, 1207959552, 1275068416, 
+1342177280, 1409286144, 1476395008, 1610612736, 1744830464, 1879048192, 2013265920, 2147483648, 2415919104, 
+2684354560, 2952790016, 3221225472, 3489660928, 3758096384, 4026531840, 4294967296, 8589934592, 17179869184, 
+34359738368, 68719476736, 137438953472, 274877906944),[J@184bb615,[J@3ca825a)),None,Some(List(AddFile(part-00145-c86625
+78-a41e-400d-b8bd-859498e7a51d-c000.snappy.parquet,Map(),2018,1797593607000,false,{"numRecords":1,"minValues":{"window"
+:{"start":"2026-12-18T11:10:00.000Z","end":"2026-12-18T11:20:00.000Z"},"city":"Tanger","nb_trips":1,"ca_mad":36.19,"avg
+_duration_s":2339.0},"maxValues":{"window":{"start":"2026-12-18T11:10:00.000Z","end":"2026-12-18T11:20:00.000Z"},"city"
+:"Tanger","nb_trips":1,"ca_mad":36.19,"avg_duration_s":2339.0},"nullCount":{"window":{"start":0,"end":0},"city":0,"nb_t
+rips":0,"ca_mad":0,"avg_duration_s":0}},Map(),null,None,None,None,None,None,None,None), AddFile(part-00021-d234daeb-a24
+3-4019-b041-362d5882534b-c000.snappy.parquet,Map(),2011,1797593605000,false,{"numRecords":1,"minValues":{"window":{"sta
+rt":"2026-12-18T11:10:00.000Z","end":"2026-12-18T11:20:00.000Z"},"city":"Rabat","nb_trips":2,"ca_mad":59.41,"avg_durati
+on_s":1853.0},"maxValues":{"window":{"start":"2026-12-18T11:10:00.000Z","end":"2026-12-18T11:20:00.000Z"},"city":"Rabat
+","nb_trips":2,"ca_mad":59.41,"avg_duration_s":1853.0},"nullCount":{"window":{"start":0,"end":0},"city":0,"nb_trips":0,
+"ca_mad":0,"avg_duration_s":0}},Map(),null,None,None,None,None,None,None,None), AddFile(part-00123-a49ac4bc-4438-449f-b
+69f-d7ec3346de00-c000.snappy.parquet,Map(),2045,1797593607000,false,{"numRecords":1,"minValues":{"window":{"start":"202
+6-12-18T11:10:00.000Z","end":"2026-12-18T11:20:00.000Z"},"city":"Casablanca","nb_trips":2,"ca_mad":57.47,"avg_duration_
+s":1780.0},"maxValues":{"window":{"start":"2026-12-18T11:10:00.000Z","end":"2026-12-18T11:20:00.000Z"},"city":"Casablan
+ca","nb_trips":2,"ca_mad":57.47,"avg_duration_s":1780.0},"nullCount":{"window":{"start":0,"end":0},"city":0,"nb_trips":
+0,"ca_mad":0,"avg_duration_s":0}},Map(),null,None,None,None,None,None,None,None))),None)))
+26/12/18 22:06:33 INFO DeltaLog: Updated snapshot to Snapshot(path=s3a://lake/gold/kpi_city_10min/_delta_log, 
+version=9, metadata=Metadata(42a57471-cf02-44b0-92f4-26490fd523d5,null,null,Format(parquet,Map()),{"type":"struct","fie
+lds":[{"name":"window","type":{"type":"struct","fields":[{"name":"start","type":"timestamp","nullable":true,"metadata":
+{}},{"name":"end","type":"timestamp","nullable":true,"metadata":{}}]},"nullable":true,"metadata":{"spark.timeWindow":tr
+ue,"spark.watermarkDelayMs":600000}},{"name":"city","type":"string","nullable":true,"metadata":{}},{"name":"nb_trips","
+type":"long","nullable":true,"metadata":{}},{"name":"ca_mad","type":"double","nullable":true,"metadata":{}},{"name":"av
+g_duration_s","type":"double","nullable":true,"metadata":{}}]},List(),Map(),Some(1797593566962)), 
+logSegment=LogSegment(s3a://lake/gold/kpi_city_10min/_delta_log, 9, 
+[S3AFileStatus{path=s3a://lake/gold/kpi_city_10min/_delta_log/00000000000000000000.json; isDirectory=false; 
+length=1461; replication=1; blocksize=33554432; modification_time=1797593591000; access_time=0; owner=root; 
+group=root; permission=rw-rw-rw-; isSymlink=false; hasAcl=false; isEncrypted=true; isErasureCoded=false} 
+isEmptyDirectory=FALSE eTag="edf7c05defbc8891a22795e7d40f22ef" versionId=null, 
+S3AFileStatus{path=s3a://lake/gold/kpi_city_10min/_delta_log/00000000000000000001.json; isDirectory=false; 
+length=2609; replication=1; blocksize=33554432; modification_time=1797593608000; access_time=0; owner=root; 
+group=root; permission=rw-rw-rw-; isSymlink=false; hasAcl=false; isEncrypted=true; isErasureCoded=false} 
+isEmptyDirectory=FALSE eTag="078347d9c2853a965cf0f059965a476c" versionId=null, 
+S3AFileStatus{path=s3a://lake/gold/kpi_city_10min/_delta_log/00000000000000000002.json; isDirectory=false; length=572; 
+replication=1; blocksize=33554432; modification_time=1797593628000; access_time=0; owner=root; group=root; 
+permission=rw-rw-rw-; isSymlink=false; hasAcl=false; isEncrypted=true; isErasureCoded=false} isEmptyDirectory=FALSE 
+eTag="8db850d7a640741b4bfa81c2390b59a6" versionId=null, 
+S3AFileStatus{path=s3a://lake/gold/kpi_city_10min/_delta_log/00000000000000000003.json; isDirectory=false; length=572; 
+replication=1; blocksize=33554432; modification_time=1797593646000; access_time=0; owner=root; group=root; 
+permission=rw-rw-rw-; isSymlink=false; hasAcl=false; isEncrypted=true; isErasureCoded=false} isEmptyDirectory=FALSE 
+eTag="061ccaeba23e6fdf846d7a6c04909d81" versionId=null, 
+S3AFileStatus{path=s3a://lake/gold/kpi_city_10min/_delta_log/00000000000000000004.json; isDirectory=false; length=572; 
+replication=1; blocksize=33554432; modification_time=1797593662000; access_time=0; owner=root; group=root; 
+permission=rw-rw-rw-; isSymlink=false; hasAcl=false; isEncrypted=true; isErasureCoded=false} isEmptyDirectory=FALSE 
+eTag="9698d7392389738867263e78af461d72" versionId=null, 
+S3AFileStatus{path=s3a://lake/gold/kpi_city_10min/_delta_log/00000000000000000005.json; isDirectory=false; length=572; 
+replication=1; blocksize=33554432; modification_time=1797593679000; access_time=0; owner=root; group=root; 
+permission=rw-rw-rw-; isSymlink=false; hasAcl=false; isEncrypted=true; isErasureCoded=false} isEmptyDirectory=FALSE 
+eTag="9d4e199845bd15eec67c884b1f6e43f7" versionId=null, 
+S3AFileStatus{path=s3a://lake/gold/kpi_city_10min/_delta_log/00000000000000000006.json; isDirectory=false; length=572; 
+replication=1; blocksize=33554432; modification_time=1797593697000; access_time=0; owner=root; group=root; 
+permission=rw-rw-rw-; isSymlink=false; hasAcl=false; isEncrypted=true; isErasureCoded=false} isEmptyDirectory=FALSE 
+eTag="93d4ad40ed5c1163f98f343bd1c82e17" versionId=null, 
+S3AFileStatus{path=s3a://lake/gold/kpi_city_10min/_delta_log/00000000000000000007.json; isDirectory=false; length=572; 
+replication=1; blocksize=33554432; modification_time=1797593715000; access_time=0; owner=root; group=root; 
+permission=rw-rw-rw-; isSymlink=false; hasAcl=false; isEncrypted=true; isErasureCoded=false} isEmptyDirectory=FALSE 
+eTag="9422a424b871e17ec8ecd46672283883" versionId=null, 
+S3AFileStatus{path=s3a://lake/gold/kpi_city_10min/_delta_log/00000000000000000008.json; isDirectory=false; length=572; 
+replication=1; blocksize=33554432; modification_time=1797593732000; access_time=0; owner=root; group=root; 
+permission=rw-rw-rw-; isSymlink=false; hasAcl=false; isEncrypted=true; isErasureCoded=false} isEmptyDirectory=FALSE 
+eTag="494a9a728f9f325e2f4e24edf0657e20" versionId=null, 
+S3AFileStatus{path=s3a://lake/gold/kpi_city_10min/_delta_log/00000000000000000009.json; isDirectory=false; length=572; 
+replication=1; blocksize=33554432; modification_time=1797593750000; access_time=0; owner=root; group=root; 
+permission=rw-rw-rw-; isSymlink=false; hasAcl=false; isEncrypted=true; isErasureCoded=false} isEmptyDirectory=FALSE 
+eTag="96208ed3eeb531a4ca635fe9d3edcde3" versionId=null], 
+Some([S3AFileStatus{path=s3a://lake/gold/kpi_city_10min/_delta_log/00000000000000000000.json; isDirectory=false; 
+length=1461; replication=1; blocksize=33554432; modification_time=1797593591000; access_time=0; owner=root; 
+group=root; permission=rw-rw-rw-; isSymlink=false; hasAcl=false; isEncrypted=true; isErasureCoded=false} 
+isEmptyDirectory=FALSE eTag="edf7c05defbc8891a22795e7d40f22ef" versionId=null, 
+S3AFileStatus{path=s3a://lake/gold/kpi_city_10min/_delta_log/00000000000000000001.json; isDirectory=false; 
+length=2609; replication=1; blocksize=33554432; modification_time=1797593608000; access_time=0; owner=root; 
+group=root; permission=rw-rw-rw-; isSymlink=false; hasAcl=false; isEncrypted=true; isErasureCoded=false} 
+isEmptyDirectory=FALSE eTag="078347d9c2853a965cf0f059965a476c" versionId=null, 
+S3AFileStatus{path=s3a://lake/gold/kpi_city_10min/_delta_log/00000000000000000002.json; isDirectory=false; length=572; 
+replication=1; blocksize=33554432; modification_time=1797593628000; access_time=0; owner=root; group=root; 
+permission=rw-rw-rw-; isSymlink=false; hasAcl=false; isEncrypted=true; isErasureCoded=false} isEmptyDirectory=FALSE 
+eTag="8db850d7a640741b4bfa81c2390b59a6" versionId=null, 
+S3AFileStatus{path=s3a://lake/gold/kpi_city_10min/_delta_log/00000000000000000003.json; isDirectory=false; length=572; 
+replication=1; blocksize=33554432; modification_time=1797593646000; access_time=0; owner=root; group=root; 
+permission=rw-rw-rw-; isSymlink=false; hasAcl=false; isEncrypted=true; isErasureCoded=false} isEmptyDirectory=FALSE 
+eTag="061ccaeba23e6fdf846d7a6c04909d81" versionId=null, 
+S3AFileStatus{path=s3a://lake/gold/kpi_city_10min/_delta_log/00000000000000000004.json; isDirectory=false; length=572; 
+replication=1; blocksize=33554432; modification_time=1797593662000; access_time=0; owner=root; group=root; 
+permission=rw-rw-rw-; isSymlink=false; hasAcl=false; isEncrypted=true; isErasureCoded=false} isEmptyDirectory=FALSE 
+eTag="9698d7392389738867263e78af461d72" versionId=null, 
+S3AFileStatus{path=s3a://lake/gold/kpi_city_10min/_delta_log/00000000000000000005.json; isDirectory=false; length=572; 
+replication=1; blocksize=33554432; modification_time=1797593679000; access_time=0; owner=root; group=root; 
+permission=rw-rw-rw-; isSymlink=false; hasAcl=false; isEncrypted=true; isErasureCoded=false} isEmptyDirectory=FALSE 
+eTag="9d4e199845bd15eec67c884b1f6e43f7" versionId=null, 
+S3AFileStatus{path=s3a://lake/gold/kpi_city_10min/_delta_log/00000000000000000006.json; isDirectory=false; length=572; 
+replication=1; blocksize=33554432; modification_time=1797593697000; access_time=0; owner=root; group=root; 
+permission=rw-rw-rw-; isSymlink=false; hasAcl=false; isEncrypted=true; isErasureCoded=false} isEmptyDirectory=FALSE 
+eTag="93d4ad40ed5c1163f98f343bd1c82e17" versionId=null, 
+S3AFileStatus{path=s3a://lake/gold/kpi_city_10min/_delta_log/00000000000000000007.json; isDirectory=false; length=572; 
+replication=1; blocksize=33554432; modification_time=1797593715000; access_time=0; owner=root; group=root; 
+permission=rw-rw-rw-; isSymlink=false; hasAcl=false; isEncrypted=true; isErasureCoded=false} isEmptyDirectory=FALSE 
+eTag="9422a424b871e17ec8ecd46672283883" versionId=null, 
+S3AFileStatus{path=s3a://lake/gold/kpi_city_10min/_delta_log/00000000000000000008.json; isDirectory=false; length=572; 
+replication=1; blocksize=33554432; modification_time=1797593732000; access_time=0; owner=root; group=root; 
+permission=rw-rw-rw-; isSymlink=false; hasAcl=false; isEncrypted=true; isErasureCoded=false} isEmptyDirectory=FALSE 
+eTag="494a9a728f9f325e2f4e24edf0657e20" versionId=null, 
+S3AFileStatus{path=s3a://lake/gold/kpi_city_10min/_delta_log/00000000000000000009.json; isDirectory=false; length=572; 
+replication=1; blocksize=33554432; modification_time=1797593750000; access_time=0; owner=root; group=root; 
+permission=rw-rw-rw-; isSymlink=false; hasAcl=false; isEncrypted=true; isErasureCoded=false} isEmptyDirectory=FALSE 
+eTag="96208ed3eeb531a4ca635fe9d3edcde3" versionId=null]), None, 
+org.apache.spark.sql.delta.EmptyCheckpointProvider$@2be4682e, 1797593750000), checksumOpt=Some(VersionChecksum(Some(6d1
+5f4cb-c437-4a47-8bbd-c18b52ad5a53),6074,3,None,None,1,1,None,Some(List(SetTransaction(750431f5-bdae-4a1c-b98c-4c7f24b14
+c3e,9,Some(1797593750674)))),Some(List()),Metadata(42a57471-cf02-44b0-92f4-26490fd523d5,null,null,Format(parquet,Map())
+,{"type":"struct","fields":[{"name":"window","type":{"type":"struct","fields":[{"name":"start","type":"timestamp","null
+able":true,"metadata":{}},{"name":"end","type":"timestamp","nullable":true,"metadata":{}}]},"nullable":true,"metadata":
+{"spark.timeWindow":true,"spark.watermarkDelayMs":600000}},{"name":"city","type":"string","nullable":true,"metadata":{}
+},{"name":"nb_trips","type":"long","nullable":true,"metadata":{}},{"name":"ca_mad","type":"double","nullable":true,"met
+adata":{}},{"name":"avg_duration_s","type":"double","nullable":true,"metadata":{}}]},List(),Map(),Some(1797593566962)),
+Protocol(1,2),Some(FileSizeHistogram(Vector(0, 8192, 16384, 32768, 65536, 131072, 262144, 524288, 1048576, 2097152, 
+4194304, 8388608, 12582912, 16777216, 20971520, 25165824, 29360128, 33554432, 37748736, 41943040, 50331648, 58720256, 
+67108864, 75497472, 83886080, 92274688, 100663296, 109051904, 117440512, 125829120, 130023424, 134217728, 138412032, 
+142606336, 146800640, 150994944, 167772160, 184549376, 201326592, 218103808, 234881024, 251658240, 268435456, 
+285212672, 301989888, 318767104, 335544320, 352321536, 369098752, 385875968, 402653184, 419430400, 436207616, 
+452984832, 469762048, 486539264, 503316480, 520093696, 536870912, 553648128, 570425344, 587202560, 603979776, 
+671088640, 738197504, 805306368, 872415232, 939524096, 1006632960, 1073741824, 1140850688, 1207959552, 1275068416, 
+1342177280, 1409286144, 1476395008, 1610612736, 1744830464, 1879048192, 2013265920, 2147483648, 2415919104, 
+2684354560, 2952790016, 3221225472, 3489660928, 3758096384, 4026531840, 4294967296, 8589934592, 17179869184, 
+34359738368, 68719476736, 137438953472, 274877906944),[J@184bb615,[J@3ca825a)),None,Some(List(AddFile(part-00145-c86625
+78-a41e-400d-b8bd-859498e7a51d-c000.snappy.parquet,Map(),2018,1797593607000,false,{"numRecords":1,"minValues":{"window"
+:{"start":"2026-12-18T11:10:00.000Z","end":"2026-12-18T11:20:00.000Z"},"city":"Tanger","nb_trips":1,"ca_mad":36.19,"avg
+_duration_s":2339.0},"maxValues":{"window":{"start":"2026-12-18T11:10:00.000Z","end":"2026-12-18T11:20:00.000Z"},"city"
+:"Tanger","nb_trips":1,"ca_mad":36.19,"avg_duration_s":2339.0},"nullCount":{"window":{"start":0,"end":0},"city":0,"nb_t
+rips":0,"ca_mad":0,"avg_duration_s":0}},Map(),null,None,None,None,None,None,None,None), AddFile(part-00021-d234daeb-a24
+3-4019-b041-362d5882534b-c000.snappy.parquet,Map(),2011,1797593605000,false,{"numRecords":1,"minValues":{"window":{"sta
+rt":"2026-12-18T11:10:00.000Z","end":"2026-12-18T11:20:00.000Z"},"city":"Rabat","nb_trips":2,"ca_mad":59.41,"avg_durati
+on_s":1853.0},"maxValues":{"window":{"start":"2026-12-18T11:10:00.000Z","end":"2026-12-18T11:20:00.000Z"},"city":"Rabat
+","nb_trips":2,"ca_mad":59.41,"avg_duration_s":1853.0},"nullCount":{"window":{"start":0,"end":0},"city":0,"nb_trips":0,
+"ca_mad":0,"avg_duration_s":0}},Map(),null,None,None,None,None,None,None,None), AddFile(part-00123-a49ac4bc-4438-449f-b
+69f-d7ec3346de00-c000.snappy.parquet,Map(),2045,1797593607000,false,{"numRecords":1,"minValues":{"window":{"start":"202
+6-12-18T11:10:00.000Z","end":"2026-12-18T11:20:00.000Z"},"city":"Casablanca","nb_trips":2,"ca_mad":57.47,"avg_duration_
+s":1780.0},"maxValues":{"window":{"start":"2026-12-18T11:10:00.000Z","end":"2026-12-18T11:20:00.000Z"},"city":"Casablan
+ca","nb_trips":2,"ca_mad":57.47,"avg_duration_s":1780.0},"nullCount":{"window":{"start":0,"end":0},"city":0,"nb_trips":
+0,"ca_mad":0,"avg_duration_s":0}},Map(),null,None,None,None,None,None,None,None))),None))). Updated at: 1797631593688. 
+Number of files: 3 files. Table size: 6074 bytes. 
+26/12/18 22:06:34 INFO CodeGenerator: Code generated in 319.401567 ms
+26/12/18 22:06:34 INFO CodeGenerator: Code generated in 17.947473 ms
+26/12/18 22:06:34 INFO SparkContext: Starting job: $anonfun$recordDeltaOperationInternal$1 at 
+DatabricksLogging.scala:128
+26/12/18 22:06:34 INFO DAGScheduler: Got job 0 ($anonfun$recordDeltaOperationInternal$1 at 
+DatabricksLogging.scala:128) with 4 output partitions
+26/12/18 22:06:34 INFO DAGScheduler: Final stage: ResultStage 0 ($anonfun$recordDeltaOperationInternal$1 at 
+DatabricksLogging.scala:128)
+26/12/18 22:06:34 INFO DAGScheduler: Parents of final stage: List()
+26/12/18 22:06:34 INFO DAGScheduler: Missing parents: List()
+26/12/18 22:06:34 INFO DAGScheduler: Missing parents found for ResultStage 0: List()
+26/12/18 22:06:34 INFO DAGScheduler: Submitting ResultStage 0 (MapPartitionsRDD[6] at 
+$anonfun$recordDeltaOperationInternal$1 at DatabricksLogging.scala:128), which has no missing parents
+26/12/18 22:06:34 INFO MemoryStore: MemoryStore started with capacity 434.4 MiB
+26/12/18 22:06:34 INFO MemoryStore: Block broadcast_0 stored as values in memory (estimated size 203.9 KiB, free 434.2 
+MiB)
+26/12/18 22:06:34 INFO MemoryStore: Block broadcast_0_piece0 stored as bytes in memory (estimated size 65.5 KiB, free 
+434.1 MiB)
+26/12/18 22:06:34 INFO SparkContext: Created broadcast 0 from broadcast at DAGScheduler.scala:2796
+26/12/18 22:06:34 INFO DAGScheduler: Submitting 4 missing tasks from ResultStage 0 (MapPartitionsRDD[6] at 
+$anonfun$recordDeltaOperationInternal$1 at DatabricksLogging.scala:128) (first 15 tasks are for partitions Vector(0, 
+1, 2, 3))
+26/12/18 22:06:34 INFO TaskSchedulerImpl: Adding task set 0.0 with 4 tasks resource profile 0
+26/12/18 22:06:35 INFO TaskSetManager: Starting task 0.0 in stage 0.0 (TID 0) (172.18.0.7,executor 0, partition 0, 
+PROCESS_LOCAL, 16646 bytes) 
+26/12/18 22:06:35 INFO TaskSetManager: Starting task 1.0 in stage 0.0 (TID 1) (172.18.0.7,executor 0, partition 1, 
+PROCESS_LOCAL, 16646 bytes) 
+26/12/18 22:06:35 INFO TaskSetManager: Starting task 2.0 in stage 0.0 (TID 2) (172.18.0.6,executor 1, partition 2, 
+PROCESS_LOCAL, 16646 bytes) 
+26/12/18 22:06:35 INFO TaskSetManager: Starting task 3.0 in stage 0.0 (TID 3) (172.18.0.6,executor 1, partition 3, 
+PROCESS_LOCAL, 16646 bytes) 
+26/12/18 22:06:36 INFO TaskSetManager: Finished task 3.0 in stage 0.0 (TID 3) in 1864 ms on 172.18.0.6 (executor 1) 
+(1/4)
+26/12/18 22:06:36 INFO TaskSetManager: Finished task 2.0 in stage 0.0 (TID 2) in 1866 ms on 172.18.0.6 (executor 1) 
+(2/4)
+26/12/18 22:06:37 INFO TaskSetManager: Finished task 0.0 in stage 0.0 (TID 0) in 1976 ms on 172.18.0.7 (executor 0) 
+(3/4)
+26/12/18 22:06:37 INFO TaskSetManager: Finished task 1.0 in stage 0.0 (TID 1) in 1962 ms on 172.18.0.7 (executor 0) 
+(4/4)
+26/12/18 22:06:37 INFO TaskSchedulerImpl: Removed TaskSet 0.0 whose tasks have all completed, from pool 
+26/12/18 22:06:37 INFO DAGScheduler: ResultStage 0 ($anonfun$recordDeltaOperationInternal$1 at 
+DatabricksLogging.scala:128) finished in 2521 ms
+26/12/18 22:06:37 INFO DAGScheduler: Job 0 is finished. Cancelling potential speculative or zombie tasks for this job
+26/12/18 22:06:37 INFO TaskSchedulerImpl: Canceling stage 0
+26/12/18 22:06:37 INFO TaskSchedulerImpl: Killing all running tasks in stage 0: Stage finished
+26/12/18 22:06:37 INFO DAGScheduler: Job 0 finished: $anonfun$recordDeltaOperationInternal$1 at 
+DatabricksLogging.scala:128, took 2548.679819 ms
+26/12/18 22:06:37 INFO CodeGenerator: Code generated in 23.873325 ms
+26/12/18 22:06:37 INFO DAGScheduler: Asked to cleanup jobs for query execution 1
+26/12/18 22:06:37 INFO CodeGenerator: Code generated in 26.262603 ms
+26/12/18 22:06:37 INFO CodeGenerator: Code generated in 9.491102 ms
+26/12/18 22:06:37 INFO CodeGenerator: Code generated in 17.542861 ms
+26/12/18 22:06:37 INFO DAGScheduler: Asked to cleanup jobs for query execution 2
+26/12/18 22:06:37 INFO DAGScheduler: Asked to cleanup jobs for query execution 0
+26/12/18 22:06:37 INFO CodeGenerator: Code generated in 4.494633 ms
+26/12/18 22:06:37 INFO CodeGenerator: Code generated in 5.260377 ms
+26/12/18 22:06:37 INFO DAGScheduler: Asked to cleanup jobs for query execution 3
++-------+-------------------+------+--------+----------------+-------------------------------------------------------------------------------------+----+--------+---------+-----------+--------------+-------------+--------------------------------------------------------------------------------------+------------+-----------------------------------+
+|version|timestamp          |userId|userName|operation       |operationParameters                                                                  |job |notebook|clusterId|readVersion|isolationLevel|isBlindAppend|operationMetrics                                                                      |userMetadata|engineInfo                         |
++-------+-------------------+------+--------+----------------+-------------------------------------------------------------------------------------+----+--------+---------+-----------+--------------+-------------+--------------------------------------------------------------------------------------+------------+-----------------------------------+
+|9      |2026-12-18 11:35:50|NULL  |NULL    |STREAMING UPDATE|{outputMode -> Append, queryId -> 750431f5-bdae-4a1c-b98c-4c7f24b14c3e, epochId -> 9}|NULL|NULL    |NULL     |8          |Serializable  |true         |{numRemovedFiles -> 0, numAddedFiles -> 0, numOutputRows -> 0, numOutputBytes -> 877} |NULL        |Apache-Spark/4.3.0 Delta-Lake/4.5.0|
+|8      |2026-12-18 11:35:32|NULL  |NULL    |STREAMING UPDATE|{outputMode -> Append, queryId -> 750431f5-bdae-4a1c-b98c-4c7f24b14c3e, epochId -> 8}|NULL|NULL    |NULL     |7          |Serializable  |true         |{numRemovedFiles -> 0, numAddedFiles -> 0, numOutputRows -> 0, numOutputBytes -> 877} |NULL        |Apache-Spark/4.3.0 Delta-Lake/4.5.0|
+|7      |2026-12-18 11:35:15|NULL  |NULL    |STREAMING UPDATE|{outputMode -> Append, queryId -> 750431f5-bdae-4a1c-b98c-4c7f24b14c3e, epochId -> 7}|NULL|NULL    |NULL     |6          |Serializable  |true         |{numRemovedFiles -> 0, numAddedFiles -> 0, numOutputRows -> 0, numOutputBytes -> 877} |NULL        |Apache-Spark/4.3.0 Delta-Lake/4.5.0|
+|6      |2026-12-18 11:34:57|NULL  |NULL    |STREAMING UPDATE|{outputMode -> Append, queryId -> 750431f5-bdae-4a1c-b98c-4c7f24b14c3e, epochId -> 6}|NULL|NULL    |NULL     |5          |Serializable  |true         |{numRemovedFiles -> 0, numAddedFiles -> 0, numOutputRows -> 0, numOutputBytes -> 877} |NULL        |Apache-Spark/4.3.0 Delta-Lake/4.5.0|
+|5      |2026-12-18 11:34:39|NULL  |NULL    |STREAMING UPDATE|{outputMode -> Append, queryId -> 750431f5-bdae-4a1c-b98c-4c7f24b14c3e, epochId -> 5}|NULL|NULL    |NULL     |4          |Serializable  |true         |{numRemovedFiles -> 0, numAddedFiles -> 0, numOutputRows -> 0, numOutputBytes -> 877} |NULL        |Apache-Spark/4.3.0 Delta-Lake/4.5.0|
+|4      |2026-12-18 11:34:22|NULL  |NULL    |STREAMING UPDATE|{outputMode -> Append, queryId -> 750431f5-bdae-4a1c-b98c-4c7f24b14c3e, epochId -> 4}|NULL|NULL    |NULL     |3          |Serializable  |true         |{numRemovedFiles -> 0, numAddedFiles -> 0, numOutputRows -> 0, numOutputBytes -> 877} |NULL        |Apache-Spark/4.3.0 Delta-Lake/4.5.0|
+|3      |2026-12-18 11:34:06|NULL  |NULL    |STREAMING UPDATE|{outputMode -> Append, queryId -> 750431f5-bdae-4a1c-b98c-4c7f24b14c3e, epochId -> 3}|NULL|NULL    |NULL     |2          |Serializable  |true         |{numRemovedFiles -> 0, numAddedFiles -> 0, numOutputRows -> 0, numOutputBytes -> 877} |NULL        |Apache-Spark/4.3.0 Delta-Lake/4.5.0|
+|2      |2026-12-18 11:33:48|NULL  |NULL    |STREAMING UPDATE|{outputMode -> Append, queryId -> 750431f5-bdae-4a1c-b98c-4c7f24b14c3e, epochId -> 2}|NULL|NULL    |NULL     |1          |Serializable  |true         |{numRemovedFiles -> 0, numAddedFiles -> 0, numOutputRows -> 0, numOutputBytes -> 877} |NULL        |Apache-Spark/4.3.0 Delta-Lake/4.5.0|
+|1      |2026-12-18 11:33:28|NULL  |NULL    |STREAMING UPDATE|{outputMode -> Append, queryId -> 750431f5-bdae-4a1c-b98c-4c7f24b14c3e, epochId -> 1}|NULL|NULL    |NULL     |0          |Serializable  |true         |{numRemovedFiles -> 0, numAddedFiles -> 3, numOutputRows -> 3, numOutputBytes -> 6951}|NULL        |Apache-Spark/4.3.0 Delta-Lake/4.5.0|
+|0      |2026-12-18 11:33:11|NULL  |NULL    |STREAMING UPDATE|{outputMode -> Append, queryId -> 750431f5-bdae-4a1c-b98c-4c7f24b14c3e, epochId -> 0}|NULL|NULL    |NULL     |NULL       |Serializable  |true         |{numRemovedFiles -> 0, numAddedFiles -> 0, numOutputRows -> 0, numOutputBytes -> 877} |NULL        |Apache-Spark/4.3.0 Delta-Lake/4.5.0|
++-------+-------------------+------+--------+----------------+-------------------------------------------------------------------------------------+----+--------+---------+-----------+--------------+-------------+--------------------------------------------------------------------------------------+------------+-----------------------------------+
+
+APERCU DES DONNEES GOLD DELTA :
+26/12/18 22:06:37 INFO DeltaLog: Updated snapshot to Snapshot(path=s3a://lake/gold/kpi_city_10min/_delta_log, 
+version=9, metadata=Metadata(42a57471-cf02-44b0-92f4-26490fd523d5,null,null,Format(parquet,Map()),{"type":"struct","fie
+lds":[{"name":"window","type":{"type":"struct","fields":[{"name":"start","type":"timestamp","nullable":true,"metadata":
+{}},{"name":"end","type":"timestamp","nullable":true,"metadata":{}}]},"nullable":true,"metadata":{"spark.timeWindow":tr
+ue,"spark.watermarkDelayMs":600000}},{"name":"city","type":"string","nullable":true,"metadata":{}},{"name":"nb_trips","
+type":"long","nullable":true,"metadata":{}},{"name":"ca_mad","type":"double","nullable":true,"metadata":{}},{"name":"av
+g_duration_s","type":"double","nullable":true,"metadata":{}}]},List(),Map(),Some(1797593566962)), 
+logSegment=LogSegment(s3a://lake/gold/kpi_city_10min/_delta_log, 9, 
+[S3AFileStatus{path=s3a://lake/gold/kpi_city_10min/_delta_log/00000000000000000000.json; isDirectory=false; 
+length=1461; replication=1; blocksize=33554432; modification_time=1797593591000; access_time=0; owner=root; 
+group=root; permission=rw-rw-rw-; isSymlink=false; hasAcl=false; isEncrypted=true; isErasureCoded=false} 
+isEmptyDirectory=FALSE eTag="edf7c05defbc8891a22795e7d40f22ef" versionId=null, 
+S3AFileStatus{path=s3a://lake/gold/kpi_city_10min/_delta_log/00000000000000000001.json; isDirectory=false; 
+length=2609; replication=1; blocksize=33554432; modification_time=1797593608000; access_time=0; owner=root; 
+group=root; permission=rw-rw-rw-; isSymlink=false; hasAcl=false; isEncrypted=true; isErasureCoded=false} 
+isEmptyDirectory=FALSE eTag="078347d9c2853a965cf0f059965a476c" versionId=null, 
+S3AFileStatus{path=s3a://lake/gold/kpi_city_10min/_delta_log/00000000000000000002.json; isDirectory=false; length=572; 
+replication=1; blocksize=33554432; modification_time=1797593628000; access_time=0; owner=root; group=root; 
+permission=rw-rw-rw-; isSymlink=false; hasAcl=false; isEncrypted=true; isErasureCoded=false} isEmptyDirectory=FALSE 
+eTag="8db850d7a640741b4bfa81c2390b59a6" versionId=null, 
+S3AFileStatus{path=s3a://lake/gold/kpi_city_10min/_delta_log/00000000000000000003.json; isDirectory=false; length=572; 
+replication=1; blocksize=33554432; modification_time=1797593646000; access_time=0; owner=root; group=root; 
+permission=rw-rw-rw-; isSymlink=false; hasAcl=false; isEncrypted=true; isErasureCoded=false} isEmptyDirectory=FALSE 
+eTag="061ccaeba23e6fdf846d7a6c04909d81" versionId=null, 
+S3AFileStatus{path=s3a://lake/gold/kpi_city_10min/_delta_log/00000000000000000004.json; isDirectory=false; length=572; 
+replication=1; blocksize=33554432; modification_time=1797593662000; access_time=0; owner=root; group=root; 
+permission=rw-rw-rw-; isSymlink=false; hasAcl=false; isEncrypted=true; isErasureCoded=false} isEmptyDirectory=FALSE 
+eTag="9698d7392389738867263e78af461d72" versionId=null, 
+S3AFileStatus{path=s3a://lake/gold/kpi_city_10min/_delta_log/00000000000000000005.json; isDirectory=false; length=572; 
+replication=1; blocksize=33554432; modification_time=1797593679000; access_time=0; owner=root; group=root; 
+permission=rw-rw-rw-; isSymlink=false; hasAcl=false; isEncrypted=true; isErasureCoded=false} isEmptyDirectory=FALSE 
+eTag="9d4e199845bd15eec67c884b1f6e43f7" versionId=null, 
+S3AFileStatus{path=s3a://lake/gold/kpi_city_10min/_delta_log/00000000000000000006.json; isDirectory=false; length=572; 
+replication=1; blocksize=33554432; modification_time=1797593697000; access_time=0; owner=root; group=root; 
+permission=rw-rw-rw-; isSymlink=false; hasAcl=false; isEncrypted=true; isErasureCoded=false} isEmptyDirectory=FALSE 
+eTag="93d4ad40ed5c1163f98f343bd1c82e17" versionId=null, 
+S3AFileStatus{path=s3a://lake/gold/kpi_city_10min/_delta_log/00000000000000000007.json; isDirectory=false; length=572; 
+replication=1; blocksize=33554432; modification_time=1797593715000; access_time=0; owner=root; group=root; 
+permission=rw-rw-rw-; isSymlink=false; hasAcl=false; isEncrypted=true; isErasureCoded=false} isEmptyDirectory=FALSE 
+eTag="9422a424b871e17ec8ecd46672283883" versionId=null, 
+S3AFileStatus{path=s3a://lake/gold/kpi_city_10min/_delta_log/00000000000000000008.json; isDirectory=false; length=572; 
+replication=1; blocksize=33554432; modification_time=1797593732000; access_time=0; owner=root; group=root; 
+permission=rw-rw-rw-; isSymlink=false; hasAcl=false; isEncrypted=true; isErasureCoded=false} isEmptyDirectory=FALSE 
+eTag="494a9a728f9f325e2f4e24edf0657e20" versionId=null, 
+S3AFileStatus{path=s3a://lake/gold/kpi_city_10min/_delta_log/00000000000000000009.json; isDirectory=false; length=572; 
+replication=1; blocksize=33554432; modification_time=1797593750000; access_time=0; owner=root; group=root; 
+permission=rw-rw-rw-; isSymlink=false; hasAcl=false; isEncrypted=true; isErasureCoded=false} isEmptyDirectory=FALSE 
+eTag="96208ed3eeb531a4ca635fe9d3edcde3" versionId=null], 
+Some([S3AFileStatus{path=s3a://lake/gold/kpi_city_10min/_delta_log/00000000000000000000.json; isDirectory=false; 
+length=1461; replication=1; blocksize=33554432; modification_time=1797593591000; access_time=0; owner=root; 
+group=root; permission=rw-rw-rw-; isSymlink=false; hasAcl=false; isEncrypted=true; isErasureCoded=false} 
+isEmptyDirectory=FALSE eTag="edf7c05defbc8891a22795e7d40f22ef" versionId=null, 
+S3AFileStatus{path=s3a://lake/gold/kpi_city_10min/_delta_log/00000000000000000001.json; isDirectory=false; 
+length=2609; replication=1; blocksize=33554432; modification_time=1797593608000; access_time=0; owner=root; 
+group=root; permission=rw-rw-rw-; isSymlink=false; hasAcl=false; isEncrypted=true; isErasureCoded=false} 
+isEmptyDirectory=FALSE eTag="078347d9c2853a965cf0f059965a476c" versionId=null, 
+S3AFileStatus{path=s3a://lake/gold/kpi_city_10min/_delta_log/00000000000000000002.json; isDirectory=false; length=572; 
+replication=1; blocksize=33554432; modification_time=1797593628000; access_time=0; owner=root; group=root; 
+permission=rw-rw-rw-; isSymlink=false; hasAcl=false; isEncrypted=true; isErasureCoded=false} isEmptyDirectory=FALSE 
+eTag="8db850d7a640741b4bfa81c2390b59a6" versionId=null, 
+S3AFileStatus{path=s3a://lake/gold/kpi_city_10min/_delta_log/00000000000000000003.json; isDirectory=false; length=572; 
+replication=1; blocksize=33554432; modification_time=1797593646000; access_time=0; owner=root; group=root; 
+permission=rw-rw-rw-; isSymlink=false; hasAcl=false; isEncrypted=true; isErasureCoded=false} isEmptyDirectory=FALSE 
+eTag="061ccaeba23e6fdf846d7a6c04909d81" versionId=null, 
+S3AFileStatus{path=s3a://lake/gold/kpi_city_10min/_delta_log/00000000000000000004.json; isDirectory=false; length=572; 
+replication=1; blocksize=33554432; modification_time=1797593662000; access_time=0; owner=root; group=root; 
+permission=rw-rw-rw-; isSymlink=false; hasAcl=false; isEncrypted=true; isErasureCoded=false} isEmptyDirectory=FALSE 
+eTag="9698d7392389738867263e78af461d72" versionId=null, 
+S3AFileStatus{path=s3a://lake/gold/kpi_city_10min/_delta_log/00000000000000000005.json; isDirectory=false; length=572; 
+replication=1; blocksize=33554432; modification_time=1797593679000; access_time=0; owner=root; group=root; 
+permission=rw-rw-rw-; isSymlink=false; hasAcl=false; isEncrypted=true; isErasureCoded=false} isEmptyDirectory=FALSE 
+eTag="9d4e199845bd15eec67c884b1f6e43f7" versionId=null, 
+S3AFileStatus{path=s3a://lake/gold/kpi_city_10min/_delta_log/00000000000000000006.json; isDirectory=false; length=572; 
+replication=1; blocksize=33554432; modification_time=1797593697000; access_time=0; owner=root; group=root; 
+permission=rw-rw-rw-; isSymlink=false; hasAcl=false; isEncrypted=true; isErasureCoded=false} isEmptyDirectory=FALSE 
+eTag="93d4ad40ed5c1163f98f343bd1c82e17" versionId=null, 
+S3AFileStatus{path=s3a://lake/gold/kpi_city_10min/_delta_log/00000000000000000007.json; isDirectory=false; length=572; 
+replication=1; blocksize=33554432; modification_time=1797593715000; access_time=0; owner=root; group=root; 
+permission=rw-rw-rw-; isSymlink=false; hasAcl=false; isEncrypted=true; isErasureCoded=false} isEmptyDirectory=FALSE 
+eTag="9422a424b871e17ec8ecd46672283883" versionId=null, 
+S3AFileStatus{path=s3a://lake/gold/kpi_city_10min/_delta_log/00000000000000000008.json; isDirectory=false; length=572; 
+replication=1; blocksize=33554432; modification_time=1797593732000; access_time=0; owner=root; group=root; 
+permission=rw-rw-rw-; isSymlink=false; hasAcl=false; isEncrypted=true; isErasureCoded=false} isEmptyDirectory=FALSE 
+eTag="494a9a728f9f325e2f4e24edf0657e20" versionId=null, 
+S3AFileStatus{path=s3a://lake/gold/kpi_city_10min/_delta_log/00000000000000000009.json; isDirectory=false; length=572; 
+replication=1; blocksize=33554432; modification_time=1797593750000; access_time=0; owner=root; group=root; 
+permission=rw-rw-rw-; isSymlink=false; hasAcl=false; isEncrypted=true; isErasureCoded=false} isEmptyDirectory=FALSE 
+eTag="96208ed3eeb531a4ca635fe9d3edcde3" versionId=null]), None, 
+org.apache.spark.sql.delta.EmptyCheckpointProvider$@2be4682e, 1797593750000), checksumOpt=Some(VersionChecksum(Some(6d1
+5f4cb-c437-4a47-8bbd-c18b52ad5a53),6074,3,None,None,1,1,None,Some(List(SetTransaction(750431f5-bdae-4a1c-b98c-4c7f24b14
+c3e,9,Some(1797593750674)))),Some(List()),Metadata(42a57471-cf02-44b0-92f4-26490fd523d5,null,null,Format(parquet,Map())
+,{"type":"struct","fields":[{"name":"window","type":{"type":"struct","fields":[{"name":"start","type":"timestamp","null
+able":true,"metadata":{}},{"name":"end","type":"timestamp","nullable":true,"metadata":{}}]},"nullable":true,"metadata":
+{"spark.timeWindow":true,"spark.watermarkDelayMs":600000}},{"name":"city","type":"string","nullable":true,"metadata":{}
+},{"name":"nb_trips","type":"long","nullable":true,"metadata":{}},{"name":"ca_mad","type":"double","nullable":true,"met
+adata":{}},{"name":"avg_duration_s","type":"double","nullable":true,"metadata":{}}]},List(),Map(),Some(1797593566962)),
+Protocol(1,2),Some(FileSizeHistogram(Vector(0, 8192, 16384, 32768, 65536, 131072, 262144, 524288, 1048576, 2097152, 
+4194304, 8388608, 12582912, 16777216, 20971520, 25165824, 29360128, 33554432, 37748736, 41943040, 50331648, 58720256, 
+67108864, 75497472, 83886080, 92274688, 100663296, 109051904, 117440512, 125829120, 130023424, 134217728, 138412032, 
+142606336, 146800640, 150994944, 167772160, 184549376, 201326592, 218103808, 234881024, 251658240, 268435456, 
+285212672, 301989888, 318767104, 335544320, 352321536, 369098752, 385875968, 402653184, 419430400, 436207616, 
+452984832, 469762048, 486539264, 503316480, 520093696, 536870912, 553648128, 570425344, 587202560, 603979776, 
+671088640, 738197504, 805306368, 872415232, 939524096, 1006632960, 1073741824, 1140850688, 1207959552, 1275068416, 
+1342177280, 1409286144, 1476395008, 1610612736, 1744830464, 1879048192, 2013265920, 2147483648, 2415919104, 
+2684354560, 2952790016, 3221225472, 3489660928, 3758096384, 4026531840, 4294967296, 8589934592, 17179869184, 
+34359738368, 68719476736, 137438953472, 274877906944),[J@184bb615,[J@3ca825a)),None,Some(List(AddFile(part-00145-c86625
+78-a41e-400d-b8bd-859498e7a51d-c000.snappy.parquet,Map(),2018,1797593607000,false,{"numRecords":1,"minValues":{"window"
+:{"start":"2026-12-18T11:10:00.000Z","end":"2026-12-18T11:20:00.000Z"},"city":"Tanger","nb_trips":1,"ca_mad":36.19,"avg
+_duration_s":2339.0},"maxValues":{"window":{"start":"2026-12-18T11:10:00.000Z","end":"2026-12-18T11:20:00.000Z"},"city"
+:"Tanger","nb_trips":1,"ca_mad":36.19,"avg_duration_s":2339.0},"nullCount":{"window":{"start":0,"end":0},"city":0,"nb_t
+rips":0,"ca_mad":0,"avg_duration_s":0}},Map(),null,None,None,None,None,None,None,None), AddFile(part-00021-d234daeb-a24
+3-4019-b041-362d5882534b-c000.snappy.parquet,Map(),2011,1797593605000,false,{"numRecords":1,"minValues":{"window":{"sta
+rt":"2026-12-18T11:10:00.000Z","end":"2026-12-18T11:20:00.000Z"},"city":"Rabat","nb_trips":2,"ca_mad":59.41,"avg_durati
+on_s":1853.0},"maxValues":{"window":{"start":"2026-12-18T11:10:00.000Z","end":"2026-12-18T11:20:00.000Z"},"city":"Rabat
+","nb_trips":2,"ca_mad":59.41,"avg_duration_s":1853.0},"nullCount":{"window":{"start":0,"end":0},"city":0,"nb_trips":0,
+"ca_mad":0,"avg_duration_s":0}},Map(),null,None,None,None,None,None,None,None), AddFile(part-00123-a49ac4bc-4438-449f-b
+69f-d7ec3346de00-c000.snappy.parquet,Map(),2045,1797593607000,false,{"numRecords":1,"minValues":{"window":{"start":"202
+6-12-18T11:10:00.000Z","end":"2026-12-18T11:20:00.000Z"},"city":"Casablanca","nb_trips":2,"ca_mad":57.47,"avg_duration_
+s":1780.0},"maxValues":{"window":{"start":"2026-12-18T11:10:00.000Z","end":"2026-12-18T11:20:00.000Z"},"city":"Casablan
+ca","nb_trips":2,"ca_mad":57.47,"avg_duration_s":1780.0},"nullCount":{"window":{"start":0,"end":0},"city":0,"nb_trips":
+0,"ca_mad":0,"avg_duration_s":0}},Map(),null,None,None,None,None,None,None,None))),None))). Updated at: 1797631597445. 
+Number of files: 3 files. Table size: 6074 bytes. 
+26/12/18 22:06:37 INFO DeltaLog: Updated snapshot to Snapshot(path=s3a://lake/gold/kpi_city_10min/_delta_log, 
+version=9, metadata=Metadata(42a57471-cf02-44b0-92f4-26490fd523d5,null,null,Format(parquet,Map()),{"type":"struct","fie
+lds":[{"name":"window","type":{"type":"struct","fields":[{"name":"start","type":"timestamp","nullable":true,"metadata":
+{}},{"name":"end","type":"timestamp","nullable":true,"metadata":{}}]},"nullable":true,"metadata":{"spark.timeWindow":tr
+ue,"spark.watermarkDelayMs":600000}},{"name":"city","type":"string","nullable":true,"metadata":{}},{"name":"nb_trips","
+type":"long","nullable":true,"metadata":{}},{"name":"ca_mad","type":"double","nullable":true,"metadata":{}},{"name":"av
+g_duration_s","type":"double","nullable":true,"metadata":{}}]},List(),Map(),Some(1797593566962)), 
+logSegment=LogSegment(s3a://lake/gold/kpi_city_10min/_delta_log, 9, 
+[S3AFileStatus{path=s3a://lake/gold/kpi_city_10min/_delta_log/00000000000000000000.json; isDirectory=false; 
+length=1461; replication=1; blocksize=33554432; modification_time=1797593591000; access_time=0; owner=root; 
+group=root; permission=rw-rw-rw-; isSymlink=false; hasAcl=false; isEncrypted=true; isErasureCoded=false} 
+isEmptyDirectory=FALSE eTag="edf7c05defbc8891a22795e7d40f22ef" versionId=null, 
+S3AFileStatus{path=s3a://lake/gold/kpi_city_10min/_delta_log/00000000000000000001.json; isDirectory=false; 
+length=2609; replication=1; blocksize=33554432; modification_time=1797593608000; access_time=0; owner=root; 
+group=root; permission=rw-rw-rw-; isSymlink=false; hasAcl=false; isEncrypted=true; isErasureCoded=false} 
+isEmptyDirectory=FALSE eTag="078347d9c2853a965cf0f059965a476c" versionId=null, 
+S3AFileStatus{path=s3a://lake/gold/kpi_city_10min/_delta_log/00000000000000000002.json; isDirectory=false; length=572; 
+replication=1; blocksize=33554432; modification_time=1797593628000; access_time=0; owner=root; group=root; 
+permission=rw-rw-rw-; isSymlink=false; hasAcl=false; isEncrypted=true; isErasureCoded=false} isEmptyDirectory=FALSE 
+eTag="8db850d7a640741b4bfa81c2390b59a6" versionId=null, 
+S3AFileStatus{path=s3a://lake/gold/kpi_city_10min/_delta_log/00000000000000000003.json; isDirectory=false; length=572; 
+replication=1; blocksize=33554432; modification_time=1797593646000; access_time=0; owner=root; group=root; 
+permission=rw-rw-rw-; isSymlink=false; hasAcl=false; isEncrypted=true; isErasureCoded=false} isEmptyDirectory=FALSE 
+eTag="061ccaeba23e6fdf846d7a6c04909d81" versionId=null, 
+S3AFileStatus{path=s3a://lake/gold/kpi_city_10min/_delta_log/00000000000000000004.json; isDirectory=false; length=572; 
+replication=1; blocksize=33554432; modification_time=1797593662000; access_time=0; owner=root; group=root; 
+permission=rw-rw-rw-; isSymlink=false; hasAcl=false; isEncrypted=true; isErasureCoded=false} isEmptyDirectory=FALSE 
+eTag="9698d7392389738867263e78af461d72" versionId=null, 
+S3AFileStatus{path=s3a://lake/gold/kpi_city_10min/_delta_log/00000000000000000005.json; isDirectory=false; length=572; 
+replication=1; blocksize=33554432; modification_time=1797593679000; access_time=0; owner=root; group=root; 
+permission=rw-rw-rw-; isSymlink=false; hasAcl=false; isEncrypted=true; isErasureCoded=false} isEmptyDirectory=FALSE 
+eTag="9d4e199845bd15eec67c884b1f6e43f7" versionId=null, 
+S3AFileStatus{path=s3a://lake/gold/kpi_city_10min/_delta_log/00000000000000000006.json; isDirectory=false; length=572; 
+replication=1; blocksize=33554432; modification_time=1797593697000; access_time=0; owner=root; group=root; 
+permission=rw-rw-rw-; isSymlink=false; hasAcl=false; isEncrypted=true; isErasureCoded=false} isEmptyDirectory=FALSE 
+eTag="93d4ad40ed5c1163f98f343bd1c82e17" versionId=null, 
+S3AFileStatus{path=s3a://lake/gold/kpi_city_10min/_delta_log/00000000000000000007.json; isDirectory=false; length=572; 
+replication=1; blocksize=33554432; modification_time=1797593715000; access_time=0; owner=root; group=root; 
+permission=rw-rw-rw-; isSymlink=false; hasAcl=false; isEncrypted=true; isErasureCoded=false} isEmptyDirectory=FALSE 
+eTag="9422a424b871e17ec8ecd46672283883" versionId=null, 
+S3AFileStatus{path=s3a://lake/gold/kpi_city_10min/_delta_log/00000000000000000008.json; isDirectory=false; length=572; 
+replication=1; blocksize=33554432; modification_time=1797593732000; access_time=0; owner=root; group=root; 
+permission=rw-rw-rw-; isSymlink=false; hasAcl=false; isEncrypted=true; isErasureCoded=false} isEmptyDirectory=FALSE 
+eTag="494a9a728f9f325e2f4e24edf0657e20" versionId=null, 
+S3AFileStatus{path=s3a://lake/gold/kpi_city_10min/_delta_log/00000000000000000009.json; isDirectory=false; length=572; 
+replication=1; blocksize=33554432; modification_time=1797593750000; access_time=0; owner=root; group=root; 
+permission=rw-rw-rw-; isSymlink=false; hasAcl=false; isEncrypted=true; isErasureCoded=false} isEmptyDirectory=FALSE 
+eTag="96208ed3eeb531a4ca635fe9d3edcde3" versionId=null], 
+Some([S3AFileStatus{path=s3a://lake/gold/kpi_city_10min/_delta_log/00000000000000000000.json; isDirectory=false; 
+length=1461; replication=1; blocksize=33554432; modification_time=1797593591000; access_time=0; owner=root; 
+group=root; permission=rw-rw-rw-; isSymlink=false; hasAcl=false; isEncrypted=true; isErasureCoded=false} 
+isEmptyDirectory=FALSE eTag="edf7c05defbc8891a22795e7d40f22ef" versionId=null, 
+S3AFileStatus{path=s3a://lake/gold/kpi_city_10min/_delta_log/00000000000000000001.json; isDirectory=false; 
+length=2609; replication=1; blocksize=33554432; modification_time=1797593608000; access_time=0; owner=root; 
+group=root; permission=rw-rw-rw-; isSymlink=false; hasAcl=false; isEncrypted=true; isErasureCoded=false} 
+isEmptyDirectory=FALSE eTag="078347d9c2853a965cf0f059965a476c" versionId=null, 
+S3AFileStatus{path=s3a://lake/gold/kpi_city_10min/_delta_log/00000000000000000002.json; isDirectory=false; length=572; 
+replication=1; blocksize=33554432; modification_time=1797593628000; access_time=0; owner=root; group=root; 
+permission=rw-rw-rw-; isSymlink=false; hasAcl=false; isEncrypted=true; isErasureCoded=false} isEmptyDirectory=FALSE 
+eTag="8db850d7a640741b4bfa81c2390b59a6" versionId=null, 
+S3AFileStatus{path=s3a://lake/gold/kpi_city_10min/_delta_log/00000000000000000003.json; isDirectory=false; length=572; 
+replication=1; blocksize=33554432; modification_time=1797593646000; access_time=0; owner=root; group=root; 
+permission=rw-rw-rw-; isSymlink=false; hasAcl=false; isEncrypted=true; isErasureCoded=false} isEmptyDirectory=FALSE 
+eTag="061ccaeba23e6fdf846d7a6c04909d81" versionId=null, 
+S3AFileStatus{path=s3a://lake/gold/kpi_city_10min/_delta_log/00000000000000000004.json; isDirectory=false; length=572; 
+replication=1; blocksize=33554432; modification_time=1797593662000; access_time=0; owner=root; group=root; 
+permission=rw-rw-rw-; isSymlink=false; hasAcl=false; isEncrypted=true; isErasureCoded=false} isEmptyDirectory=FALSE 
+eTag="9698d7392389738867263e78af461d72" versionId=null, 
+S3AFileStatus{path=s3a://lake/gold/kpi_city_10min/_delta_log/00000000000000000005.json; isDirectory=false; length=572; 
+replication=1; blocksize=33554432; modification_time=1797593679000; access_time=0; owner=root; group=root; 
+permission=rw-rw-rw-; isSymlink=false; hasAcl=false; isEncrypted=true; isErasureCoded=false} isEmptyDirectory=FALSE 
+eTag="9d4e199845bd15eec67c884b1f6e43f7" versionId=null, 
+S3AFileStatus{path=s3a://lake/gold/kpi_city_10min/_delta_log/00000000000000000006.json; isDirectory=false; length=572; 
+replication=1; blocksize=33554432; modification_time=1797593697000; access_time=0; owner=root; group=root; 
+permission=rw-rw-rw-; isSymlink=false; hasAcl=false; isEncrypted=true; isErasureCoded=false} isEmptyDirectory=FALSE 
+eTag="93d4ad40ed5c1163f98f343bd1c82e17" versionId=null, 
+S3AFileStatus{path=s3a://lake/gold/kpi_city_10min/_delta_log/00000000000000000007.json; isDirectory=false; length=572; 
+replication=1; blocksize=33554432; modification_time=1797593715000; access_time=0; owner=root; group=root; 
+permission=rw-rw-rw-; isSymlink=false; hasAcl=false; isEncrypted=true; isErasureCoded=false} isEmptyDirectory=FALSE 
+eTag="9422a424b871e17ec8ecd46672283883" versionId=null, 
+S3AFileStatus{path=s3a://lake/gold/kpi_city_10min/_delta_log/00000000000000000008.json; isDirectory=false; length=572; 
+replication=1; blocksize=33554432; modification_time=1797593732000; access_time=0; owner=root; group=root; 
+permission=rw-rw-rw-; isSymlink=false; hasAcl=false; isEncrypted=true; isErasureCoded=false} isEmptyDirectory=FALSE 
+eTag="494a9a728f9f325e2f4e24edf0657e20" versionId=null, 
+S3AFileStatus{path=s3a://lake/gold/kpi_city_10min/_delta_log/00000000000000000009.json; isDirectory=false; length=572; 
+replication=1; blocksize=33554432; modification_time=1797593750000; access_time=0; owner=root; group=root; 
+permission=rw-rw-rw-; isSymlink=false; hasAcl=false; isEncrypted=true; isErasureCoded=false} isEmptyDirectory=FALSE 
+eTag="96208ed3eeb531a4ca635fe9d3edcde3" versionId=null]), None, 
+org.apache.spark.sql.delta.EmptyCheckpointProvider$@2be4682e, 1797593750000), checksumOpt=Some(VersionChecksum(Some(6d1
+5f4cb-c437-4a47-8bbd-c18b52ad5a53),6074,3,None,None,1,1,None,Some(List(SetTransaction(750431f5-bdae-4a1c-b98c-4c7f24b14
+c3e,9,Some(1797593750674)))),Some(List()),Metadata(42a57471-cf02-44b0-92f4-26490fd523d5,null,null,Format(parquet,Map())
+,{"type":"struct","fields":[{"name":"window","type":{"type":"struct","fields":[{"name":"start","type":"timestamp","null
+able":true,"metadata":{}},{"name":"end","type":"timestamp","nullable":true,"metadata":{}}]},"nullable":true,"metadata":
+{"spark.timeWindow":true,"spark.watermarkDelayMs":600000}},{"name":"city","type":"string","nullable":true,"metadata":{}
+},{"name":"nb_trips","type":"long","nullable":true,"metadata":{}},{"name":"ca_mad","type":"double","nullable":true,"met
+adata":{}},{"name":"avg_duration_s","type":"double","nullable":true,"metadata":{}}]},List(),Map(),Some(1797593566962)),
+Protocol(1,2),Some(FileSizeHistogram(Vector(0, 8192, 16384, 32768, 65536, 131072, 262144, 524288, 1048576, 2097152, 
+4194304, 8388608, 12582912, 16777216, 20971520, 25165824, 29360128, 33554432, 37748736, 41943040, 50331648, 58720256, 
+67108864, 75497472, 83886080, 92274688, 100663296, 109051904, 117440512, 125829120, 130023424, 134217728, 138412032, 
+142606336, 146800640, 150994944, 167772160, 184549376, 201326592, 218103808, 234881024, 251658240, 268435456, 
+285212672, 301989888, 318767104, 335544320, 352321536, 369098752, 385875968, 402653184, 419430400, 436207616, 
+452984832, 469762048, 486539264, 503316480, 520093696, 536870912, 553648128, 570425344, 587202560, 603979776, 
+671088640, 738197504, 805306368, 872415232, 939524096, 1006632960, 1073741824, 1140850688, 1207959552, 1275068416, 
+1342177280, 1409286144, 1476395008, 1610612736, 1744830464, 1879048192, 2013265920, 2147483648, 2415919104, 
+2684354560, 2952790016, 3221225472, 3489660928, 3758096384, 4026531840, 4294967296, 8589934592, 17179869184, 
+34359738368, 68719476736, 137438953472, 274877906944),[J@184bb615,[J@3ca825a)),None,Some(List(AddFile(part-00145-c86625
+78-a41e-400d-b8bd-859498e7a51d-c000.snappy.parquet,Map(),2018,1797593607000,false,{"numRecords":1,"minValues":{"window"
+:{"start":"2026-12-18T11:10:00.000Z","end":"2026-12-18T11:20:00.000Z"},"city":"Tanger","nb_trips":1,"ca_mad":36.19,"avg
+_duration_s":2339.0},"maxValues":{"window":{"start":"2026-12-18T11:10:00.000Z","end":"2026-12-18T11:20:00.000Z"},"city"
+:"Tanger","nb_trips":1,"ca_mad":36.19,"avg_duration_s":2339.0},"nullCount":{"window":{"start":0,"end":0},"city":0,"nb_t
+rips":0,"ca_mad":0,"avg_duration_s":0}},Map(),null,None,None,None,None,None,None,None), AddFile(part-00021-d234daeb-a24
+3-4019-b041-362d5882534b-c000.snappy.parquet,Map(),2011,1797593605000,false,{"numRecords":1,"minValues":{"window":{"sta
+rt":"2026-12-18T11:10:00.000Z","end":"2026-12-18T11:20:00.000Z"},"city":"Rabat","nb_trips":2,"ca_mad":59.41,"avg_durati
+on_s":1853.0},"maxValues":{"window":{"start":"2026-12-18T11:10:00.000Z","end":"2026-12-18T11:20:00.000Z"},"city":"Rabat
+","nb_trips":2,"ca_mad":59.41,"avg_duration_s":1853.0},"nullCount":{"window":{"start":0,"end":0},"city":0,"nb_trips":0,
+"ca_mad":0,"avg_duration_s":0}},Map(),null,None,None,None,None,None,None,None), AddFile(part-00123-a49ac4bc-4438-449f-b
+69f-d7ec3346de00-c000.snappy.parquet,Map(),2045,1797593607000,false,{"numRecords":1,"minValues":{"window":{"start":"202
+6-12-18T11:10:00.000Z","end":"2026-12-18T11:20:00.000Z"},"city":"Casablanca","nb_trips":2,"ca_mad":57.47,"avg_duration_
+s":1780.0},"maxValues":{"window":{"start":"2026-12-18T11:10:00.000Z","end":"2026-12-18T11:20:00.000Z"},"city":"Casablan
+ca","nb_trips":2,"ca_mad":57.47,"avg_duration_s":1780.0},"nullCount":{"window":{"start":0,"end":0},"city":0,"nb_trips":
+0,"ca_mad":0,"avg_duration_s":0}},Map(),null,None,None,None,None,None,None,None))),None))). Updated at: 1797631597507. 
+Number of files: 3 files. Table size: 6074 bytes. 
+26/12/18 22:06:37 INFO PrepareDeltaScan: DELTA: Filtering files for query
+26/12/18 22:06:37 INFO MemoryStore: Block broadcast_1 stored as values in memory (estimated size 231.3 KiB, free 434.2 
+MiB)
+26/12/18 22:06:37 INFO MemoryStore: Block broadcast_1_piece0 stored as bytes in memory (estimated size 44.3 KiB, free 
+434.1 MiB)
+26/12/18 22:06:37 INFO SparkContext: Created broadcast 1 from $anonfun$recordDeltaOperationInternal$1 at 
+DatabricksLogging.scala:128
+26/12/18 22:06:37 INFO DeltaLogFileIndex: Created DeltaLogFileIndex(JSON, numFilesInSegment: 10, totalFileSize: 8646)
+26/12/18 22:06:38 INFO DataSourceStrategy: Pruning directories with: Set()
+26/12/18 22:06:38 INFO FileSourceStrategy: Pushed Filters: 
+26/12/18 22:06:38 INFO FileSourceStrategy: Post-Scan Filters: Set()
+26/12/18 22:06:38 WARN SparkStringUtils: Truncated the string representation of a plan since it was too large. This 
+behavior can be adjusted by setting 'spark.sql.debug.maxToStringFields'.
+26/12/18 22:06:38 INFO MemoryStore: Block broadcast_2 stored as values in memory (estimated size 231.7 KiB, free 433.9 
+MiB)
+26/12/18 22:06:38 INFO MemoryStore: Block broadcast_2_piece0 stored as bytes in memory (estimated size 44.4 KiB, free 
+433.9 MiB)
+26/12/18 22:06:38 INFO SparkContext: Created broadcast 2 from $anonfun$withThreadLocalCaptured$1 at 
+CompletableFuture.java:1768
+26/12/18 22:06:38 INFO FileSourceScanExec: Planning scan with bin packing, max size: 10487921 bytes, open cost is 
+considered as scanning 4194304 bytes.
+26/12/18 22:06:38 INFO DAGScheduler: Registering RDD 10 ($anonfun$withThreadLocalCaptured$1 at 
+CompletableFuture.java:1768) as input to shuffle 0
+26/12/18 22:06:38 INFO DAGScheduler: Got map stage job 1 ($anonfun$withThreadLocalCaptured$1 at 
+CompletableFuture.java:1768) with 4 output partitions
+26/12/18 22:06:38 INFO DAGScheduler: Final stage: ShuffleMapStage 1 ($anonfun$withThreadLocalCaptured$1 at 
+CompletableFuture.java:1768)
+26/12/18 22:06:38 INFO DAGScheduler: Parents of final stage: List()
+26/12/18 22:06:38 INFO DAGScheduler: Missing parents: List()
+26/12/18 22:06:38 INFO DAGScheduler: Missing parents found for ShuffleMapStage 1: List()
+26/12/18 22:06:38 INFO DAGScheduler: Submitting ShuffleMapStage 1 (MapPartitionsRDD[10] at 
+$anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768), which has no missing parents
+26/12/18 22:06:38 INFO MemoryStore: Block broadcast_3 stored as values in memory (estimated size 39.8 KiB, free 433.8 
+MiB)
+26/12/18 22:06:38 INFO MemoryStore: Block broadcast_3_piece0 stored as bytes in memory (estimated size 16.1 KiB, free 
+433.8 MiB)
+26/12/18 22:06:38 INFO SparkContext: Created broadcast 3 from broadcast at DAGScheduler.scala:2796
+26/12/18 22:06:38 INFO DAGScheduler: Submitting 4 missing tasks from ShuffleMapStage 1 (MapPartitionsRDD[10] at 
+$anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) (first 15 tasks are for partitions Vector(0, 1, 2, 
+3))
+26/12/18 22:06:38 INFO TaskSchedulerImpl: Adding task set 1.0 with 4 tasks resource profile 0
+26/12/18 22:06:38 INFO TaskSetManager: Starting task 0.0 in stage 1.0 (TID 4) (172.18.0.7,executor 0, partition 0, 
+PROCESS_LOCAL, 17442 bytes) 
+26/12/18 22:06:38 INFO TaskSetManager: Starting task 1.0 in stage 1.0 (TID 5) (172.18.0.6,executor 1, partition 1, 
+PROCESS_LOCAL, 17442 bytes) 
+26/12/18 22:06:38 INFO TaskSetManager: Starting task 2.0 in stage 1.0 (TID 6) (172.18.0.7,executor 0, partition 2, 
+PROCESS_LOCAL, 17442 bytes) 
+26/12/18 22:06:38 INFO TaskSetManager: Starting task 3.0 in stage 1.0 (TID 7) (172.18.0.6,executor 1, partition 3, 
+PROCESS_LOCAL, 17144 bytes) 
+26/12/18 22:06:38 INFO TaskSetManager: Finished task 2.0 in stage 1.0 (TID 6) in 586 ms on 172.18.0.7 (executor 0) 
+(1/4)
+26/12/18 22:06:38 INFO TaskSetManager: Finished task 0.0 in stage 1.0 (TID 4) in 598 ms on 172.18.0.7 (executor 0) 
+(2/4)
+26/12/18 22:06:38 INFO TaskSetManager: Finished task 3.0 in stage 1.0 (TID 7) in 596 ms on 172.18.0.6 (executor 1) 
+(3/4)
+26/12/18 22:06:38 INFO TaskSetManager: Finished task 1.0 in stage 1.0 (TID 5) in 612 ms on 172.18.0.6 (executor 1) 
+(4/4)
+26/12/18 22:06:38 INFO TaskSchedulerImpl: Removed TaskSet 1.0 whose tasks have all completed, from pool 
+26/12/18 22:06:38 INFO DAGScheduler: ShuffleMapStage 1 ($anonfun$withThreadLocalCaptured$1 at 
+CompletableFuture.java:1768) finished in 647 ms
+26/12/18 22:06:38 INFO DAGScheduler: looking for newly runnable stages
+26/12/18 22:06:38 INFO DAGScheduler: running: HashSet()
+26/12/18 22:06:38 INFO DAGScheduler: waiting: HashSet()
+26/12/18 22:06:38 INFO DAGScheduler: failed: HashSet()
+26/12/18 22:06:38 INFO DAGScheduler: Asked to cleanup jobs for query execution 5
+26/12/18 22:06:39 INFO DAGScheduler: Asked to cleanup jobs for query execution 6
+26/12/18 22:06:39 INFO CodeGenerator: Code generated in 20.551965 ms
+26/12/18 22:06:39 INFO SparkContext: Starting job: $anonfun$recordDeltaOperationInternal$1 at 
+DatabricksLogging.scala:128
+26/12/18 22:06:39 INFO DAGScheduler: Got job 2 ($anonfun$recordDeltaOperationInternal$1 at 
+DatabricksLogging.scala:128) with 50 output partitions
+26/12/18 22:06:39 INFO DAGScheduler: Final stage: ResultStage 3 ($anonfun$recordDeltaOperationInternal$1 at 
+DatabricksLogging.scala:128)
+26/12/18 22:06:39 INFO DAGScheduler: Parents of final stage: List(ShuffleMapStage 2)
+26/12/18 22:06:39 INFO DAGScheduler: Missing parents: List()
+26/12/18 22:06:39 INFO DAGScheduler: Missing parents found for ResultStage 3: List()
+26/12/18 22:06:39 INFO DAGScheduler: Submitting ResultStage 3 (MapPartitionsRDD[25] at 
+$anonfun$recordDeltaOperationInternal$1 at DatabricksLogging.scala:128), which has no missing parents
+26/12/18 22:06:39 INFO MemoryStore: Block broadcast_4 stored as values in memory (estimated size 305.7 KiB, free 433.6 
+MiB)
+26/12/18 22:06:39 INFO MemoryStore: Block broadcast_4_piece0 stored as bytes in memory (estimated size 72.1 KiB, free 
+433.5 MiB)
+26/12/18 22:06:39 INFO SparkContext: Created broadcast 4 from broadcast at DAGScheduler.scala:2796
+26/12/18 22:06:39 INFO DAGScheduler: Submitting 50 missing tasks from ResultStage 3 (MapPartitionsRDD[25] at 
+$anonfun$recordDeltaOperationInternal$1 at DatabricksLogging.scala:128) (first 15 tasks are for partitions Vector(0, 
+1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14))
+26/12/18 22:06:39 INFO TaskSchedulerImpl: Adding task set 3.0 with 50 tasks resource profile 0
+26/12/18 22:06:39 INFO TaskSetManager: Starting task 42.0 in stage 3.0 (TID 8) (172.18.0.6,executor 1, partition 42, 
+NODE_LOCAL, 16511 bytes) 
+26/12/18 22:06:39 INFO TaskSetManager: Starting task 24.0 in stage 3.0 (TID 9) (172.18.0.7,executor 0, partition 24, 
+NODE_LOCAL, 16511 bytes) 
+26/12/18 22:06:39 INFO TaskSetManager: Starting task 31.0 in stage 3.0 (TID 10) (172.18.0.7,executor 0, partition 31, 
+NODE_LOCAL, 16511 bytes) 
+26/12/18 22:06:39 INFO TaskSetManager: Starting task 0.0 in stage 3.0 (TID 11) (172.18.0.6,executor 1, partition 0, 
+PROCESS_LOCAL, 16511 bytes) 
+26/12/18 22:06:39 INFO MapOutputTrackerMasterEndpoint: Asked to send map output locations for shuffle 0 to 
+172.18.0.6:58686
+26/12/18 22:06:39 INFO MapOutputTrackerMasterEndpoint: Asked to send map output locations for shuffle 0 to 
+172.18.0.7:42928
+26/12/18 22:06:40 INFO TaskSetManager: Starting task 45.0 in stage 3.0 (TID 12) (172.18.0.7,executor 0, partition 45, 
+NODE_LOCAL, 16511 bytes) 
+26/12/18 22:06:40 INFO TaskSetManager: Starting task 1.0 in stage 3.0 (TID 13) (172.18.0.7,executor 0, partition 1, 
+PROCESS_LOCAL, 16511 bytes) 
+26/12/18 22:06:40 INFO TaskSetManager: Finished task 24.0 in stage 3.0 (TID 9) in 732 ms on 172.18.0.7 (executor 0) 
+(1/50)
+26/12/18 22:06:40 INFO TaskSetManager: Finished task 31.0 in stage 3.0 (TID 10) in 732 ms on 172.18.0.7 (executor 0) 
+(2/50)
+26/12/18 22:06:40 INFO TaskSetManager: Starting task 2.0 in stage 3.0 (TID 14) (172.18.0.6,executor 1, partition 2, 
+PROCESS_LOCAL, 16511 bytes) 
+26/12/18 22:06:40 INFO TaskSetManager: Finished task 42.0 in stage 3.0 (TID 8) in 748 ms on 172.18.0.6 (executor 1) 
+(3/50)
+26/12/18 22:06:40 INFO TaskSetManager: Starting task 3.0 in stage 3.0 (TID 15) (172.18.0.6,executor 1, partition 3, 
+PROCESS_LOCAL, 16511 bytes) 
+26/12/18 22:06:40 INFO TaskSetManager: Finished task 0.0 in stage 3.0 (TID 11) in 747 ms on 172.18.0.6 (executor 1) 
+(4/50)
+26/12/18 22:06:40 INFO TaskSetManager: Starting task 4.0 in stage 3.0 (TID 16) (172.18.0.6,executor 1, partition 4, 
+PROCESS_LOCAL, 16511 bytes) 
+26/12/18 22:06:40 INFO TaskSetManager: Finished task 2.0 in stage 3.0 (TID 14) in 175 ms on 172.18.0.6 (executor 1) 
+(5/50)
+26/12/18 22:06:40 INFO TaskSetManager: Starting task 5.0 in stage 3.0 (TID 17) (172.18.0.6,executor 1, partition 5, 
+PROCESS_LOCAL, 16511 bytes) 
+26/12/18 22:06:40 INFO TaskSetManager: Finished task 3.0 in stage 3.0 (TID 15) in 174 ms on 172.18.0.6 (executor 1) 
+(6/50)
+26/12/18 22:06:40 INFO TaskSetManager: Starting task 6.0 in stage 3.0 (TID 18) (172.18.0.7,executor 0, partition 6, 
+PROCESS_LOCAL, 16511 bytes) 
+26/12/18 22:06:40 INFO TaskSetManager: Finished task 1.0 in stage 3.0 (TID 13) in 195 ms on 172.18.0.7 (executor 0) 
+(7/50)
+26/12/18 22:06:40 INFO TaskSetManager: Starting task 7.0 in stage 3.0 (TID 19) (172.18.0.7,executor 0, partition 7, 
+PROCESS_LOCAL, 16511 bytes) 
+26/12/18 22:06:40 INFO TaskSetManager: Finished task 45.0 in stage 3.0 (TID 12) in 199 ms on 172.18.0.7 (executor 0) 
+(8/50)
+26/12/18 22:06:40 INFO TaskSetManager: Starting task 8.0 in stage 3.0 (TID 20) (172.18.0.6,executor 1, partition 8, 
+PROCESS_LOCAL, 16511 bytes) 
+26/12/18 22:06:40 INFO TaskSetManager: Finished task 4.0 in stage 3.0 (TID 16) in 159 ms on 172.18.0.6 (executor 1) 
+(9/50)
+26/12/18 22:06:40 INFO TaskSetManager: Starting task 9.0 in stage 3.0 (TID 21) (172.18.0.6,executor 1, partition 9, 
+PROCESS_LOCAL, 16511 bytes) 
+26/12/18 22:06:40 INFO TaskSetManager: Finished task 5.0 in stage 3.0 (TID 17) in 160 ms on 172.18.0.6 (executor 1) 
+(10/50)
+26/12/18 22:06:40 INFO TaskSetManager: Starting task 10.0 in stage 3.0 (TID 22) (172.18.0.7,executor 0, partition 10, 
+PROCESS_LOCAL, 16511 bytes) 
+26/12/18 22:06:40 INFO TaskSetManager: Finished task 6.0 in stage 3.0 (TID 18) in 182 ms on 172.18.0.7 (executor 0) 
+(11/50)
+26/12/18 22:06:40 INFO TaskSetManager: Starting task 11.0 in stage 3.0 (TID 23) (172.18.0.7,executor 0, partition 11, 
+PROCESS_LOCAL, 16511 bytes) 
+26/12/18 22:06:40 INFO TaskSetManager: Finished task 7.0 in stage 3.0 (TID 19) in 182 ms on 172.18.0.7 (executor 0) 
+(12/50)
+26/12/18 22:06:40 INFO TaskSetManager: Starting task 12.0 in stage 3.0 (TID 24) (172.18.0.6,executor 1, partition 12, 
+PROCESS_LOCAL, 16511 bytes) 
+26/12/18 22:06:40 INFO TaskSetManager: Finished task 8.0 in stage 3.0 (TID 20) in 173 ms on 172.18.0.6 (executor 1) 
+(13/50)
+26/12/18 22:06:40 INFO TaskSetManager: Starting task 13.0 in stage 3.0 (TID 25) (172.18.0.6,executor 1, partition 13, 
+PROCESS_LOCAL, 16511 bytes) 
+26/12/18 22:06:40 INFO TaskSetManager: Finished task 9.0 in stage 3.0 (TID 21) in 172 ms on 172.18.0.6 (executor 1) 
+(14/50)
+26/12/18 22:06:40 INFO TaskSetManager: Starting task 14.0 in stage 3.0 (TID 26) (172.18.0.7,executor 0, partition 14, 
+PROCESS_LOCAL, 16511 bytes) 
+26/12/18 22:06:40 INFO TaskSetManager: Finished task 10.0 in stage 3.0 (TID 22) in 159 ms on 172.18.0.7 (executor 0) 
+(15/50)
+26/12/18 22:06:40 INFO TaskSetManager: Starting task 15.0 in stage 3.0 (TID 27) (172.18.0.7,executor 0, partition 15, 
+PROCESS_LOCAL, 16511 bytes) 
+26/12/18 22:06:40 INFO TaskSetManager: Finished task 11.0 in stage 3.0 (TID 23) in 158 ms on 172.18.0.7 (executor 0) 
+(16/50)
+26/12/18 22:06:40 INFO TaskSetManager: Starting task 16.0 in stage 3.0 (TID 28) (172.18.0.6,executor 1, partition 16, 
+PROCESS_LOCAL, 16511 bytes) 
+26/12/18 22:06:40 INFO TaskSetManager: Finished task 12.0 in stage 3.0 (TID 24) in 167 ms on 172.18.0.6 (executor 1) 
+(17/50)
+26/12/18 22:06:40 INFO TaskSetManager: Starting task 17.0 in stage 3.0 (TID 29) (172.18.0.6,executor 1, partition 17, 
+PROCESS_LOCAL, 16511 bytes) 
+26/12/18 22:06:40 INFO TaskSetManager: Finished task 13.0 in stage 3.0 (TID 25) in 166 ms on 172.18.0.6 (executor 1) 
+(18/50)
+26/12/18 22:06:40 INFO TaskSetManager: Starting task 18.0 in stage 3.0 (TID 30) (172.18.0.7,executor 0, partition 18, 
+PROCESS_LOCAL, 16511 bytes) 
+26/12/18 22:06:40 INFO TaskSetManager: Finished task 15.0 in stage 3.0 (TID 27) in 169 ms on 172.18.0.7 (executor 0) 
+(19/50)
+26/12/18 22:06:40 INFO TaskSetManager: Starting task 19.0 in stage 3.0 (TID 31) (172.18.0.7,executor 0, partition 19, 
+PROCESS_LOCAL, 16511 bytes) 
+26/12/18 22:06:40 INFO TaskSetManager: Finished task 14.0 in stage 3.0 (TID 26) in 173 ms on 172.18.0.7 (executor 0) 
+(20/50)
+26/12/18 22:06:40 INFO TaskSetManager: Starting task 20.0 in stage 3.0 (TID 32) (172.18.0.7,executor 0, partition 20, 
+PROCESS_LOCAL, 16511 bytes) 
+26/12/18 22:06:40 INFO TaskSetManager: Finished task 19.0 in stage 3.0 (TID 31) in 132 ms on 172.18.0.7 (executor 0) 
+(21/50)
+26/12/18 22:06:40 INFO TaskSetManager: Starting task 21.0 in stage 3.0 (TID 33) (172.18.0.7,executor 0, partition 21, 
+PROCESS_LOCAL, 16511 bytes) 
+26/12/18 22:06:40 INFO TaskSetManager: Finished task 18.0 in stage 3.0 (TID 30) in 135 ms on 172.18.0.7 (executor 0) 
+(22/50)
+26/12/18 22:06:40 INFO TaskSetManager: Starting task 22.0 in stage 3.0 (TID 34) (172.18.0.6,executor 1, partition 22, 
+PROCESS_LOCAL, 16511 bytes) 
+26/12/18 22:06:40 INFO TaskSetManager: Finished task 16.0 in stage 3.0 (TID 28) in 159 ms on 172.18.0.6 (executor 1) 
+(23/50)
+26/12/18 22:06:40 INFO TaskSetManager: Starting task 23.0 in stage 3.0 (TID 35) (172.18.0.6,executor 1, partition 23, 
+PROCESS_LOCAL, 16511 bytes) 
+26/12/18 22:06:40 INFO TaskSetManager: Finished task 17.0 in stage 3.0 (TID 29) in 158 ms on 172.18.0.6 (executor 1) 
+(24/50)
+26/12/18 22:06:41 INFO TaskSetManager: Starting task 25.0 in stage 3.0 (TID 36) (172.18.0.7,executor 0, partition 25, 
+PROCESS_LOCAL, 16511 bytes) 
+26/12/18 22:06:41 INFO TaskSetManager: Finished task 20.0 in stage 3.0 (TID 32) in 113 ms on 172.18.0.7 (executor 0) 
+(25/50)
+26/12/18 22:06:41 INFO TaskSetManager: Starting task 26.0 in stage 3.0 (TID 37) (172.18.0.7,executor 0, partition 26, 
+PROCESS_LOCAL, 16511 bytes) 
+26/12/18 22:06:41 INFO TaskSetManager: Finished task 21.0 in stage 3.0 (TID 33) in 113 ms on 172.18.0.7 (executor 0) 
+(26/50)
+26/12/18 22:06:41 INFO TaskSetManager: Starting task 27.0 in stage 3.0 (TID 38) (172.18.0.6,executor 1, partition 27, 
+PROCESS_LOCAL, 16511 bytes) 
+26/12/18 22:06:41 INFO TaskSetManager: Finished task 22.0 in stage 3.0 (TID 34) in 141 ms on 172.18.0.6 (executor 1) 
+(27/50)
+26/12/18 22:06:41 INFO TaskSetManager: Starting task 28.0 in stage 3.0 (TID 39) (172.18.0.6,executor 1, partition 28, 
+PROCESS_LOCAL, 16511 bytes) 
+26/12/18 22:06:41 INFO TaskSetManager: Finished task 23.0 in stage 3.0 (TID 35) in 140 ms on 172.18.0.6 (executor 1) 
+(28/50)
+26/12/18 22:06:41 INFO TaskSetManager: Starting task 29.0 in stage 3.0 (TID 40) (172.18.0.7,executor 0, partition 29, 
+PROCESS_LOCAL, 16511 bytes) 
+26/12/18 22:06:41 INFO TaskSetManager: Finished task 26.0 in stage 3.0 (TID 37) in 107 ms on 172.18.0.7 (executor 0) 
+(29/50)
+26/12/18 22:06:41 INFO TaskSetManager: Starting task 30.0 in stage 3.0 (TID 41) (172.18.0.7,executor 0, partition 30, 
+PROCESS_LOCAL, 16511 bytes) 
+26/12/18 22:06:41 INFO TaskSetManager: Finished task 25.0 in stage 3.0 (TID 36) in 110 ms on 172.18.0.7 (executor 0) 
+(30/50)
+26/12/18 22:06:41 INFO TaskSetManager: Starting task 32.0 in stage 3.0 (TID 42) (172.18.0.6,executor 1, partition 32, 
+PROCESS_LOCAL, 16511 bytes) 
+26/12/18 22:06:41 INFO TaskSetManager: Finished task 28.0 in stage 3.0 (TID 39) in 119 ms on 172.18.0.6 (executor 1) 
+(31/50)
+26/12/18 22:06:41 INFO TaskSetManager: Starting task 33.0 in stage 3.0 (TID 43) (172.18.0.6,executor 1, partition 33, 
+PROCESS_LOCAL, 16511 bytes) 
+26/12/18 22:06:41 INFO TaskSetManager: Finished task 27.0 in stage 3.0 (TID 38) in 122 ms on 172.18.0.6 (executor 1) 
+(32/50)
+26/12/18 22:06:41 INFO TaskSetManager: Starting task 34.0 in stage 3.0 (TID 44) (172.18.0.7,executor 0, partition 34, 
+PROCESS_LOCAL, 16511 bytes) 
+26/12/18 22:06:41 INFO TaskSetManager: Finished task 29.0 in stage 3.0 (TID 40) in 122 ms on 172.18.0.7 (executor 0) 
+(33/50)
+26/12/18 22:06:41 INFO TaskSetManager: Starting task 35.0 in stage 3.0 (TID 45) (172.18.0.7,executor 0, partition 35, 
+PROCESS_LOCAL, 16511 bytes) 
+26/12/18 22:06:41 INFO TaskSetManager: Finished task 30.0 in stage 3.0 (TID 41) in 122 ms on 172.18.0.7 (executor 0) 
+(34/50)
+26/12/18 22:06:41 INFO TaskSetManager: Starting task 36.0 in stage 3.0 (TID 46) (172.18.0.6,executor 1, partition 36, 
+PROCESS_LOCAL, 16511 bytes) 
+26/12/18 22:06:41 INFO TaskSetManager: Finished task 32.0 in stage 3.0 (TID 42) in 116 ms on 172.18.0.6 (executor 1) 
+(35/50)
+26/12/18 22:06:41 INFO TaskSetManager: Starting task 37.0 in stage 3.0 (TID 47) (172.18.0.6,executor 1, partition 37, 
+PROCESS_LOCAL, 16511 bytes) 
+26/12/18 22:06:41 INFO TaskSetManager: Finished task 33.0 in stage 3.0 (TID 43) in 118 ms on 172.18.0.6 (executor 1) 
+(36/50)
+26/12/18 22:06:41 INFO TaskSetManager: Starting task 38.0 in stage 3.0 (TID 48) (172.18.0.7,executor 0, partition 38, 
+PROCESS_LOCAL, 16511 bytes) 
+26/12/18 22:06:41 INFO TaskSetManager: Finished task 34.0 in stage 3.0 (TID 44) in 96 ms on 172.18.0.7 (executor 0) 
+(37/50)
+26/12/18 22:06:41 INFO TaskSetManager: Starting task 39.0 in stage 3.0 (TID 49) (172.18.0.7,executor 0, partition 39, 
+PROCESS_LOCAL, 16511 bytes) 
+26/12/18 22:06:41 INFO TaskSetManager: Finished task 35.0 in stage 3.0 (TID 45) in 95 ms on 172.18.0.7 (executor 0) 
+(38/50)
+26/12/18 22:06:41 INFO TaskSetManager: Starting task 40.0 in stage 3.0 (TID 50) (172.18.0.6,executor 1, partition 40, 
+PROCESS_LOCAL, 16511 bytes) 
+26/12/18 22:06:41 INFO TaskSetManager: Finished task 37.0 in stage 3.0 (TID 47) in 115 ms on 172.18.0.6 (executor 1) 
+(39/50)
+26/12/18 22:06:41 INFO TaskSetManager: Starting task 41.0 in stage 3.0 (TID 51) (172.18.0.6,executor 1, partition 41, 
+PROCESS_LOCAL, 16511 bytes) 
+26/12/18 22:06:41 INFO TaskSetManager: Finished task 36.0 in stage 3.0 (TID 46) in 121 ms on 172.18.0.6 (executor 1) 
+(40/50)
+26/12/18 22:06:41 INFO TaskSetManager: Starting task 43.0 in stage 3.0 (TID 52) (172.18.0.7,executor 0, partition 43, 
+PROCESS_LOCAL, 16511 bytes) 
+26/12/18 22:06:41 INFO TaskSetManager: Finished task 39.0 in stage 3.0 (TID 49) in 97 ms on 172.18.0.7 (executor 0) 
+(41/50)
+26/12/18 22:06:41 INFO TaskSetManager: Starting task 44.0 in stage 3.0 (TID 53) (172.18.0.7,executor 0, partition 44, 
+PROCESS_LOCAL, 16511 bytes) 
+26/12/18 22:06:41 INFO TaskSetManager: Finished task 38.0 in stage 3.0 (TID 48) in 104 ms on 172.18.0.7 (executor 0) 
+(42/50)
+26/12/18 22:06:41 INFO TaskSetManager: Starting task 46.0 in stage 3.0 (TID 54) (172.18.0.6,executor 1, partition 46, 
+PROCESS_LOCAL, 16511 bytes) 
+26/12/18 22:06:41 INFO TaskSetManager: Finished task 41.0 in stage 3.0 (TID 51) in 103 ms on 172.18.0.6 (executor 1) 
+(43/50)
+26/12/18 22:06:41 INFO TaskSetManager: Starting task 47.0 in stage 3.0 (TID 55) (172.18.0.6,executor 1, partition 47, 
+PROCESS_LOCAL, 16511 bytes) 
+26/12/18 22:06:41 INFO TaskSetManager: Finished task 40.0 in stage 3.0 (TID 50) in 106 ms on 172.18.0.6 (executor 1) 
+(44/50)
+26/12/18 22:06:41 INFO TaskSetManager: Starting task 48.0 in stage 3.0 (TID 56) (172.18.0.7,executor 0, partition 48, 
+PROCESS_LOCAL, 16511 bytes) 
+26/12/18 22:06:41 INFO TaskSetManager: Finished task 43.0 in stage 3.0 (TID 52) in 120 ms on 172.18.0.7 (executor 0) 
+(45/50)
+26/12/18 22:06:41 INFO TaskSetManager: Starting task 49.0 in stage 3.0 (TID 57) (172.18.0.7,executor 0, partition 49, 
+PROCESS_LOCAL, 16511 bytes) 
+26/12/18 22:06:41 INFO TaskSetManager: Finished task 44.0 in stage 3.0 (TID 53) in 117 ms on 172.18.0.7 (executor 0) 
+(46/50)
+26/12/18 22:06:41 INFO TaskSetManager: Finished task 47.0 in stage 3.0 (TID 55) in 101 ms on 172.18.0.6 (executor 1) 
+(47/50)
+26/12/18 22:06:41 INFO TaskSetManager: Finished task 46.0 in stage 3.0 (TID 54) in 102 ms on 172.18.0.6 (executor 1) 
+(48/50)
+26/12/18 22:06:41 INFO TaskSetManager: Finished task 48.0 in stage 3.0 (TID 56) in 93 ms on 172.18.0.7 (executor 0) 
+(49/50)
+26/12/18 22:06:41 INFO TaskSetManager: Finished task 49.0 in stage 3.0 (TID 57) in 92 ms on 172.18.0.7 (executor 0) 
+(50/50)
+26/12/18 22:06:41 INFO TaskSchedulerImpl: Removed TaskSet 3.0 whose tasks have all completed, from pool 
+26/12/18 22:06:41 INFO DAGScheduler: ResultStage 3 ($anonfun$recordDeltaOperationInternal$1 at 
+DatabricksLogging.scala:128) finished in 2338 ms
+26/12/18 22:06:41 INFO DAGScheduler: Job 2 is finished. Cancelling potential speculative or zombie tasks for this job
+26/12/18 22:06:41 INFO TaskSchedulerImpl: Canceling stage 3
+26/12/18 22:06:41 INFO TaskSchedulerImpl: Killing all running tasks in stage 3: Stage finished
+26/12/18 22:06:41 INFO DAGScheduler: Job 2 finished: $anonfun$recordDeltaOperationInternal$1 at 
+DatabricksLogging.scala:128, took 2347.801956 ms
+26/12/18 22:06:41 INFO CodeGenerator: Code generated in 17.891088 ms
+26/12/18 22:06:41 INFO DAGScheduler: Asked to cleanup jobs for query execution 7
+26/12/18 22:06:41 INFO FileSourceStrategy: Pushed Filters: 
+26/12/18 22:06:41 INFO FileSourceStrategy: Post-Scan Filters: Set()
+26/12/18 22:06:41 INFO CodeGenerator: Code generated in 11.530376 ms
+26/12/18 22:06:41 INFO MemoryStore: Block broadcast_5 stored as values in memory (estimated size 234.3 KiB, free 433.3 
+MiB)
+26/12/18 22:06:41 INFO MemoryStore: Block broadcast_5_piece0 stored as bytes in memory (estimated size 45.3 KiB, free 
+433.2 MiB)
+26/12/18 22:06:41 INFO SparkContext: Created broadcast 5 from showString at DirectMethodHandleAccessor.java:103
+26/12/18 22:06:41 INFO FileSourceScanExec: Planning scan with bin packing, max size: 4194304 bytes, open cost is 
+considered as scanning 4194304 bytes.
+26/12/18 22:06:41 INFO SparkContext: Starting job: showString at DirectMethodHandleAccessor.java:103
+26/12/18 22:06:41 INFO DAGScheduler: Got job 3 (showString at DirectMethodHandleAccessor.java:103) with 1 output 
+partitions
+26/12/18 22:06:41 INFO DAGScheduler: Final stage: ResultStage 4 (showString at DirectMethodHandleAccessor.java:103)
+26/12/18 22:06:41 INFO DAGScheduler: Parents of final stage: List()
+26/12/18 22:06:41 INFO DAGScheduler: Missing parents: List()
+26/12/18 22:06:41 INFO DAGScheduler: Missing parents found for ResultStage 4: List()
+26/12/18 22:06:41 INFO DAGScheduler: Submitting ResultStage 4 (MapPartitionsRDD[29] at showString at 
+DirectMethodHandleAccessor.java:103), which has no missing parents
+26/12/18 22:06:41 INFO MemoryStore: Block broadcast_6 stored as values in memory (estimated size 24.8 KiB, free 433.2 
+MiB)
+26/12/18 22:06:41 INFO MemoryStore: Block broadcast_6_piece0 stored as bytes in memory (estimated size 10.2 KiB, free 
+433.2 MiB)
+26/12/18 22:06:41 INFO SparkContext: Created broadcast 6 from broadcast at DAGScheduler.scala:2796
+26/12/18 22:06:41 INFO DAGScheduler: Submitting 1 missing tasks from ResultStage 4 (MapPartitionsRDD[29] at showString 
+at DirectMethodHandleAccessor.java:103) (first 15 tasks are for partitions Vector(0))
+26/12/18 22:06:41 INFO TaskSchedulerImpl: Adding task set 4.0 with 1 tasks resource profile 0
+26/12/18 22:06:41 INFO TaskSetManager: Starting task 0.0 in stage 4.0 (TID 58) (172.18.0.7,executor 0, partition 0, 
+PROCESS_LOCAL, 17172 bytes) 
+26/12/18 22:06:42 WARN TaskSetManager: Lost task 0.0 in stage 4.0 (TID 58) (172.18.0.7 executor 0): 
+org.apache.spark.SparkException: [FAILED_READ_FILE.NO_HINT] Encountered error while reading file 
+s3a://lake/gold/kpi_city_10min/part-00123-a49ac4bc-4438-449f-b69f-d7ec3346de00-c000.snappy.parquet.  SQLSTATE: KD001
+	at org.apache.spark.sql.errors.QueryExecutionErrors$.cannotReadFilesError(QueryExecutionErrors.scala:920)
+	at org.apache.spark.sql.execution.datasources.v2.FileDataSourceV2$.attachFilePath(FileDataSourceV2.scala:142)
+	at org.apache.spark.sql.execution.datasources.FileScanRDD$$anon$1.hasNext(FileScanRDD.scala:153)
+	at org.apache.spark.sql.execution.FileSourceScanExec$$anon$1.hasNext(DataSourceScanExec.scala:826)
+	at org.apache.spark.sql.execution.ColumnarToRowExec$.advanceBatch(Columnar.scala:232)
+	at org.apache.spark.sql.execution.ColumnarToRowExec.advanceBatch(Columnar.scala)
+	at org.apache.spark.sql.catalyst.expressions.GeneratedClass$GeneratedIteratorForCodegenStage1.columnartorow_nextBatch_
+0$(Unknown Source)
+	at org.apache.spark.sql.catalyst.expressions.GeneratedClass$GeneratedIteratorForCodegenStage1.processNext(Unknown 
+Source)
+	at org.apache.spark.sql.execution.BufferedRowIterator.hasNext(BufferedRowIterator.java:44)
+	at org.apache.spark.sql.execution.WholeStageCodegenEvaluatorFactory$WholeStageCodegenPartitionEvaluator$$anon$1.hasNex
+t(WholeStageCodegenEvaluatorFactory.scala:50)
+	at org.apache.spark.sql.execution.SparkPlan.$anonfun$getByteArrayRdd$2(SparkPlan.scala:418)
+	at org.apache.spark.rdd.RDD.$anonfun$mapPartitionsInternal$2(RDD.scala:960)
+	at org.apache.spark.rdd.RDD.$anonfun$mapPartitionsInternal$2$adapted(RDD.scala:960)
+	at org.apache.spark.rdd.MapPartitionsRDD.compute(MapPartitionsRDD.scala:57)
+	at org.apache.spark.rdd.RDD.computeOrReadCheckpoint(RDD.scala:374)
+	at org.apache.spark.rdd.RDD.iterator(RDD.scala:338)
+	at org.apache.spark.scheduler.ResultTask.runTask(ResultTask.scala:93)
+	at org.apache.spark.TaskContext.runTaskWithListeners(TaskContext.scala:240)
+	at org.apache.spark.scheduler.Task.run(Task.scala:147)
+	at org.apache.spark.executor.Executor$TaskRunner.$anonfun$run$4(Executor.scala:903)
+	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally(SparkErrorUtils.scala:86)
+	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally$(SparkErrorUtils.scala:83)
+	at org.apache.spark.util.Utils$.tryWithSafeFinally(Utils.scala:97)
+	at org.apache.spark.executor.Executor$TaskRunner.run(Executor.scala:906)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: java.lang.RuntimeException: java.lang.NoSuchMethodError: 'java.util.List 
+org.apache.hadoop.fs.VectoredReadUtils.validateNonOverlappingAndReturnSortedRanges(java.util.List)'
+	at org.apache.parquet.util.DynMethods$UnboundMethod.invokeChecked(DynMethods.java:67)
+	at org.apache.parquet.hadoop.util.wrapped.io.VectorIoBridge.readWrappedRanges(VectorIoBridge.java:244)
+	at org.apache.parquet.hadoop.util.wrapped.io.VectorIoBridge.readVectoredRanges(VectorIoBridge.java:201)
+	at org.apache.parquet.hadoop.util.H1SeekableInputStream.readVectored(H1SeekableInputStream.java:75)
+	at org.apache.parquet.hadoop.ParquetFileReader.readVectored(ParquetFileReader.java:1357)
+	at org.apache.parquet.hadoop.ParquetFileReader.readAllPartsVectoredOrNormal(ParquetFileReader.java:1274)
+	at org.apache.parquet.hadoop.ParquetFileReader.internalReadRowGroup(ParquetFileReader.java:1185)
+	at org.apache.parquet.hadoop.ParquetFileReader.readNextRowGroup(ParquetFileReader.java:1135)
+	at org.apache.parquet.hadoop.ParquetFileReader.readNextFilteredRowGroup(ParquetFileReader.java:1380)
+	at org.apache.spark.sql.execution.datasources.parquet.SpecificParquetRecordReaderBase$ParquetRowGroupReaderImpl.readNe
+xtRowGroup(SpecificParquetRecordReaderBase.java:292)
+	at org.apache.spark.sql.execution.datasources.parquet.VectorizedParquetRecordReader.checkEndOfRowGroup(VectorizedParqu
+etRecordReader.java:481)
+	at org.apache.spark.sql.execution.datasources.parquet.VectorizedParquetRecordReader.nextBatch(VectorizedParquetRecordR
+eader.java:399)
+	at org.apache.spark.sql.execution.datasources.parquet.VectorizedParquetRecordReader.nextKeyValue(VectorizedParquetReco
+rdReader.java:238)
+	at org.apache.spark.sql.execution.datasources.RecordReaderIterator.hasNext(RecordReaderIterator.scala:39)
+	at org.apache.spark.sql.execution.datasources.FileScanRDD$$anon$1.hasNext0(FileScanRDD.scala:142)
+	at org.apache.spark.sql.execution.datasources.FileScanRDD$$anon$1.nextIterator(FileScanRDD.scala:305)
+	at org.apache.spark.sql.execution.datasources.FileScanRDD$$anon$1.hasNext0(FileScanRDD.scala:142)
+	at org.apache.spark.sql.execution.datasources.FileScanRDD$$anon$1.hasNext(FileScanRDD.scala:151)
+	... 24 more
+Caused by: java.lang.NoSuchMethodError: 'java.util.List 
+org.apache.hadoop.fs.VectoredReadUtils.validateNonOverlappingAndReturnSortedRanges(java.util.List)'
+	at org.apache.hadoop.fs.s3a.S3AInputStream.readVectored(S3AInputStream.java:895)
+	at org.apache.hadoop.fs.FSDataInputStream.readVectored(FSDataInputStream.java:308)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.apache.parquet.util.DynMethods$UnboundMethod.invokeChecked(DynMethods.java:62)
+	... 41 more
+
+26/12/18 22:06:42 INFO TaskSetManager: Starting task 0.1 in stage 4.0 (TID 59) (172.18.0.6,executor 1, partition 0, 
+PROCESS_LOCAL, 17172 bytes) 
+26/12/18 22:06:42 INFO TaskSetManager: Lost task 0.1 in stage 4.0 (TID 59) on 172.18.0.6, executor 1: 
+org.apache.spark.SparkException ([FAILED_READ_FILE.NO_HINT] Encountered error while reading file 
+s3a://lake/gold/kpi_city_10min/part-00123-a49ac4bc-4438-449f-b69f-d7ec3346de00-c000.snappy.parquet.  SQLSTATE: KD001) 
+[duplicate 1]
+26/12/18 22:06:42 INFO TaskSetManager: Starting task 0.2 in stage 4.0 (TID 60) (172.18.0.6,executor 1, partition 0, 
+PROCESS_LOCAL, 17172 bytes) 
+26/12/18 22:06:42 INFO TaskSetManager: Lost task 0.2 in stage 4.0 (TID 60) on 172.18.0.6, executor 1: 
+org.apache.spark.SparkException ([FAILED_READ_FILE.NO_HINT] Encountered error while reading file 
+s3a://lake/gold/kpi_city_10min/part-00123-a49ac4bc-4438-449f-b69f-d7ec3346de00-c000.snappy.parquet.  SQLSTATE: KD001) 
+[duplicate 2]
+26/12/18 22:06:42 INFO TaskSetManager: Starting task 0.3 in stage 4.0 (TID 61) (172.18.0.7,executor 0, partition 0, 
+PROCESS_LOCAL, 17172 bytes) 
+26/12/18 22:06:42 INFO TaskSetManager: Lost task 0.3 in stage 4.0 (TID 61) on 172.18.0.7, executor 0: 
+org.apache.spark.SparkException ([FAILED_READ_FILE.NO_HINT] Encountered error while reading file 
+s3a://lake/gold/kpi_city_10min/part-00123-a49ac4bc-4438-449f-b69f-d7ec3346de00-c000.snappy.parquet.  SQLSTATE: KD001) 
+[duplicate 3]
+26/12/18 22:06:42 ERROR TaskSetManager: Task 0 in stage 4.0 failed 4 times; aborting job
+26/12/18 22:06:42 INFO TaskSchedulerImpl: Removed TaskSet 4.0 whose tasks have all completed, from pool 
+26/12/18 22:06:42 INFO TaskSchedulerImpl: Canceling stage 4
+26/12/18 22:06:42 INFO TaskSchedulerImpl: Killing all running tasks in stage 4: [FAILED_READ_FILE.NO_HINT] Encountered 
+error while reading file 
+s3a://lake/gold/kpi_city_10min/part-00123-a49ac4bc-4438-449f-b69f-d7ec3346de00-c000.snappy.parquet.  SQLSTATE: KD001
+26/12/18 22:06:42 INFO DAGScheduler: ResultStage 4 (showString at DirectMethodHandleAccessor.java:103) failed in 685 
+ms due to [FAILED_READ_FILE.NO_HINT] Encountered error while reading file 
+s3a://lake/gold/kpi_city_10min/part-00123-a49ac4bc-4438-449f-b69f-d7ec3346de00-c000.snappy.parquet.  SQLSTATE: KD001
+26/12/18 22:06:42 INFO DAGScheduler: Job 3 failed: showString at DirectMethodHandleAccessor.java:103, took 688.656314 
+ms
+26/12/18 22:06:42 INFO DAGScheduler: Asked to cleanup jobs for query execution 4
+Traceback (most recent call last):
+  File "/home/jovyan/work/scripts/part5_verify_delta_and_lake.py", line 17, in <module>
+    spark.read.format("delta").load("s3a://lake/gold/kpi_city_10min/").show(10, truncate=False)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/spark/python/lib/pyspark.zip/pyspark/sql/classic/dataframe.py", line 302, in show
+    print(self._show_string(n, truncate, vertical))
+          ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/spark/python/lib/pyspark.zip/pyspark/sql/classic/dataframe.py", line 342, in _show_string
+    return self._jdf.showString(n, int_truncate, vertical)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/java_gateway.py", line 1362, in __call__
+    return_value = get_return_value(
+        answer, self.gateway_client, self.target_id, self.name)
+  File "/usr/local/spark/python/lib/pyspark.zip/pyspark/errors/exceptions/captured.py", line 256, in deco
+    return f(*a, **kw)
+  File "/usr/local/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/protocol.py", line 327, in get_return_value
+    raise Py4JJavaError(
+        "An error occurred while calling {0}{1}{2}.\n".
+        format(target_id, ".", name), value)
+py4j.protocol.Py4JJavaError: An error occurred while calling o54.showString.
+: org.apache.spark.SparkException: [FAILED_READ_FILE.NO_HINT] Encountered error while reading file s3a://lake/gold/kpi_city_10min/part-00123-a49ac4bc-4438-449f-b69f-d7ec3346de00-c000.snappy.parquet.  SQLSTATE: KD001
+	at org.apache.spark.sql.errors.QueryExecutionErrors$.cannotReadFilesError(QueryExecutionErrors.scala:920)
+	at org.apache.spark.sql.execution.datasources.v2.FileDataSourceV2$.attachFilePath(FileDataSourceV2.scala:142)
+	at org.apache.spark.sql.execution.datasources.FileScanRDD$$anon$1.hasNext(FileScanRDD.scala:153)
+	at org.apache.spark.sql.execution.FileSourceScanExec$$anon$1.hasNext(DataSourceScanExec.scala:826)
+	at org.apache.spark.sql.execution.ColumnarToRowExec$.advanceBatch(Columnar.scala:232)
+	at org.apache.spark.sql.execution.ColumnarToRowExec.advanceBatch(Columnar.scala)
+	at org.apache.spark.sql.catalyst.expressions.GeneratedClass$GeneratedIteratorForCodegenStage1.columnartorow_nextBatch_0$(Unknown Source)
+	at org.apache.spark.sql.catalyst.expressions.GeneratedClass$GeneratedIteratorForCodegenStage1.processNext(Unknown Source)
+	at org.apache.spark.sql.execution.BufferedRowIterator.hasNext(BufferedRowIterator.java:44)
+	at org.apache.spark.sql.execution.WholeStageCodegenEvaluatorFactory$WholeStageCodegenPartitionEvaluator$$anon$1.hasNext(WholeStageCodegenEvaluatorFactory.scala:50)
+	at org.apache.spark.sql.execution.SparkPlan.$anonfun$getByteArrayRdd$2(SparkPlan.scala:418)
+	at org.apache.spark.rdd.RDD.$anonfun$mapPartitionsInternal$2(RDD.scala:960)
+	at org.apache.spark.rdd.RDD.$anonfun$mapPartitionsInternal$2$adapted(RDD.scala:960)
+	at org.apache.spark.rdd.MapPartitionsRDD.compute(MapPartitionsRDD.scala:57)
+	at org.apache.spark.rdd.RDD.computeOrReadCheckpoint(RDD.scala:374)
+	at org.apache.spark.rdd.RDD.iterator(RDD.scala:338)
+	at org.apache.spark.scheduler.ResultTask.runTask(ResultTask.scala:93)
+	at org.apache.spark.TaskContext.runTaskWithListeners(TaskContext.scala:240)
+	at org.apache.spark.scheduler.Task.run(Task.scala:147)
+	at org.apache.spark.executor.Executor$TaskRunner.$anonfun$run$4(Executor.scala:903)
+	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally(SparkErrorUtils.scala:86)
+	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally$(SparkErrorUtils.scala:83)
+	at org.apache.spark.util.Utils$.tryWithSafeFinally(Utils.scala:97)
+	at org.apache.spark.executor.Executor$TaskRunner.run(Executor.scala:906)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+	at org.apache.spark.scheduler.DAGScheduler.runJob(DAGScheduler.scala:1549)
+	at org.apache.spark.SparkContext.runJob(SparkContext.scala:2499)
+	at org.apache.spark.SparkContext.runJob(SparkContext.scala:2520)
+	at org.apache.spark.SparkContext.runJob(SparkContext.scala:2539)
+	at org.apache.spark.sql.execution.SparkPlan.executeTake(SparkPlan.scala:562)
+	at org.apache.spark.sql.execution.SparkPlan.executeTake(SparkPlan.scala:515)
+	at org.apache.spark.sql.execution.CollectLimitExec.executeCollect(limit.scala:58)
+	at org.apache.spark.sql.classic.Dataset.collectFromPlan(Dataset.scala:2335)
+	at org.apache.spark.sql.classic.Dataset.$anonfun$head$1(Dataset.scala:1470)
+	at org.apache.spark.sql.classic.Dataset.$anonfun$withAction$3(Dataset.scala:2324)
+	at org.apache.spark.sql.execution.QueryExecution$.withInternalError(QueryExecution.scala:927)
+	at org.apache.spark.sql.classic.Dataset.$anonfun$withAction$2(Dataset.scala:2322)
+	at org.apache.spark.sql.execution.QueryExecution.withQueryExecutionId(QueryExecution.scala:450)
+	at org.apache.spark.sql.classic.Dataset.$anonfun$withAction$1(Dataset.scala:2322)
+	at org.apache.spark.sql.execution.SQLExecution$.$anonfun$withNewExecutionId0$8(SQLExecution.scala:228)
+	at org.apache.spark.sql.execution.SQLExecution$.withSessionTagsApplied(SQLExecution.scala:352)
+	at org.apache.spark.sql.execution.SQLExecution$.$anonfun$withNewExecutionId0$7(SQLExecution.scala:189)
+	at org.apache.spark.JobArtifactSet$.withActiveJobArtifactState(JobArtifactSet.scala:94)
+	at org.apache.spark.sql.artifact.ArtifactManager.$anonfun$withResources$1(ArtifactManager.scala:112)
+	at org.apache.spark.sql.artifact.ArtifactManager.withClassLoaderIfNeeded(ArtifactManager.scala:106)
+	at org.apache.spark.sql.artifact.ArtifactManager.withResources(ArtifactManager.scala:111)
+	at org.apache.spark.sql.execution.SQLExecution$.$anonfun$withNewExecutionId0$6(SQLExecution.scala:189)
+	at org.apache.spark.sql.execution.SQLExecution$.withSQLConfPropagated(SQLExecution.scala:375)
+	at org.apache.spark.sql.execution.SQLExecution$.$anonfun$withNewExecutionId0$1(SQLExecution.scala:188)
+	at org.apache.spark.sql.SparkSession.withActive(SparkSession.scala:810)
+	at org.apache.spark.sql.execution.SQLExecution$.withNewExecutionId0(SQLExecution.scala:130)
+	at org.apache.spark.sql.execution.SQLExecution$.withNewExecutionId(SQLExecution.scala:317)
+	at org.apache.spark.sql.classic.Dataset.withAction(Dataset.scala:2321)
+	at org.apache.spark.sql.classic.Dataset.head(Dataset.scala:1470)
+	at org.apache.spark.sql.Dataset.take(Dataset.scala:2939)
+	at org.apache.spark.sql.classic.Dataset.getRows(Dataset.scala:337)
+	at org.apache.spark.sql.classic.Dataset.showString(Dataset.scala:373)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at py4j.reflection.MethodInvoker.invoke(MethodInvoker.java:244)
+	at py4j.reflection.ReflectionEngine.invoke(ReflectionEngine.java:374)
+	at py4j.Gateway.invoke(Gateway.java:282)
+	at py4j.commands.AbstractCommand.invokeMethod(AbstractCommand.java:132)
+	at py4j.commands.CallCommand.execute(CallCommand.java:79)
+	at py4j.ClientServerConnection.waitForCommands(ClientServerConnection.java:184)
+	at py4j.ClientServerConnection.run(ClientServerConnection.java:108)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: java.lang.RuntimeException: java.lang.NoSuchMethodError: 'java.util.List org.apache.hadoop.fs.VectoredReadUtils.validateNonOverlappingAndReturnSortedRanges(java.util.List)'
+	at org.apache.parquet.util.DynMethods$UnboundMethod.invokeChecked(DynMethods.java:67)
+	at org.apache.parquet.hadoop.util.wrapped.io.VectorIoBridge.readWrappedRanges(VectorIoBridge.java:244)
+	at org.apache.parquet.hadoop.util.wrapped.io.VectorIoBridge.readVectoredRanges(VectorIoBridge.java:201)
+	at org.apache.parquet.hadoop.util.H1SeekableInputStream.readVectored(H1SeekableInputStream.java:75)
+	at org.apache.parquet.hadoop.ParquetFileReader.readVectored(ParquetFileReader.java:1357)
+	at org.apache.parquet.hadoop.ParquetFileReader.readAllPartsVectoredOrNormal(ParquetFileReader.java:1274)
+	at org.apache.parquet.hadoop.ParquetFileReader.internalReadRowGroup(ParquetFileReader.java:1185)
+	at org.apache.parquet.hadoop.ParquetFileReader.readNextRowGroup(ParquetFileReader.java:1135)
+	at org.apache.parquet.hadoop.ParquetFileReader.readNextFilteredRowGroup(ParquetFileReader.java:1380)
+	at org.apache.spark.sql.execution.datasources.parquet.SpecificParquetRecordReaderBase$ParquetRowGroupReaderImpl.readNextRowGroup(SpecificParquetRecordReaderBase.java:292)
+	at org.apache.spark.sql.execution.datasources.parquet.VectorizedParquetRecordReader.checkEndOfRowGroup(VectorizedParquetRecordReader.java:481)
+	at org.apache.spark.sql.execution.datasources.parquet.VectorizedParquetRecordReader.nextBatch(VectorizedParquetRecordReader.java:399)
+	at org.apache.spark.sql.execution.datasources.parquet.VectorizedParquetRecordReader.nextKeyValue(VectorizedParquetRecordReader.java:238)
+	at org.apache.spark.sql.execution.datasources.RecordReaderIterator.hasNext(RecordReaderIterator.scala:39)
+	at org.apache.spark.sql.execution.datasources.FileScanRDD$$anon$1.hasNext0(FileScanRDD.scala:142)
+	at org.apache.spark.sql.execution.datasources.FileScanRDD$$anon$1.nextIterator(FileScanRDD.scala:305)
+	at org.apache.spark.sql.execution.datasources.FileScanRDD$$anon$1.hasNext0(FileScanRDD.scala:142)
+	at org.apache.spark.sql.execution.datasources.FileScanRDD$$anon$1.hasNext(FileScanRDD.scala:151)
+	at org.apache.spark.sql.execution.FileSourceScanExec$$anon$1.hasNext(DataSourceScanExec.scala:826)
+	at org.apache.spark.sql.execution.ColumnarToRowExec$.advanceBatch(Columnar.scala:232)
+	at org.apache.spark.sql.execution.ColumnarToRowExec.advanceBatch(Columnar.scala)
+	at org.apache.spark.sql.catalyst.expressions.GeneratedClass$GeneratedIteratorForCodegenStage1.columnartorow_nextBatch_0$(Unknown Source)
+	at org.apache.spark.sql.catalyst.expressions.GeneratedClass$GeneratedIteratorForCodegenStage1.processNext(Unknown Source)
+	at org.apache.spark.sql.execution.BufferedRowIterator.hasNext(BufferedRowIterator.java:44)
+	at org.apache.spark.sql.execution.WholeStageCodegenEvaluatorFactory$WholeStageCodegenPartitionEvaluator$$anon$1.hasNext(WholeStageCodegenEvaluatorFactory.scala:50)
+	at org.apache.spark.sql.execution.SparkPlan.$anonfun$getByteArrayRdd$2(SparkPlan.scala:418)
+	at org.apache.spark.rdd.RDD.$anonfun$mapPartitionsInternal$2(RDD.scala:960)
+	at org.apache.spark.rdd.RDD.$anonfun$mapPartitionsInternal$2$adapted(RDD.scala:960)
+	at org.apache.spark.rdd.MapPartitionsRDD.compute(MapPartitionsRDD.scala:57)
+	at org.apache.spark.rdd.RDD.computeOrReadCheckpoint(RDD.scala:374)
+	at org.apache.spark.rdd.RDD.iterator(RDD.scala:338)
+	at org.apache.spark.scheduler.ResultTask.runTask(ResultTask.scala:93)
+	at org.apache.spark.TaskContext.runTaskWithListeners(TaskContext.scala:240)
+	at org.apache.spark.scheduler.Task.run(Task.scala:147)
+	at org.apache.spark.executor.Executor$TaskRunner.$anonfun$run$4(Executor.scala:903)
+	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally(SparkErrorUtils.scala:86)
+	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally$(SparkErrorUtils.scala:83)
+	at org.apache.spark.util.Utils$.tryWithSafeFinally(Utils.scala:97)
+	at org.apache.spark.executor.Executor$TaskRunner.run(Executor.scala:906)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	... 1 more
+Caused by: java.lang.NoSuchMethodError: 'java.util.List org.apache.hadoop.fs.VectoredReadUtils.validateNonOverlappingAndReturnSortedRanges(java.util.List)'
+	at org.apache.hadoop.fs.s3a.S3AInputStream.readVectored(S3AInputStream.java:895)
+	at org.apache.hadoop.fs.FSDataInputStream.readVectored(FSDataInputStream.java:308)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.apache.parquet.util.DynMethods$UnboundMethod.invokeChecked(DynMethods.java:62)
+	... 41 more
+
+26/12/18 22:06:42 INFO SparkContext: Invoking stop() from shutdown hook
+26/12/18 22:06:42 INFO SparkContext: SparkContext is stopping with exitCode 0 from run at Executors.java:572.
+26/12/18 22:06:42 INFO SparkUI: Stopped Spark web UI at http://6bf2ea1bda70:4040
+26/12/18 22:06:42 INFO StandaloneSchedulerBackend: Shutting down all executors
+26/12/18 22:06:42 INFO StandaloneSchedulerBackend$StandaloneDriverEndpoint: Asking each executor to shut down
+26/12/18 22:06:42 INFO MapOutputTrackerMasterEndpoint: MapOutputTrackerMasterEndpoint stopped!
+26/12/18 22:06:42 INFO StreamingShuffleOutputTrackerMasterEndpoint: StreamingShuffleOutputTrackerMasterEndpoint 
+stopped!
+26/12/18 22:06:42 INFO MemoryStore: MemoryStore cleared
+26/12/18 22:06:42 INFO BlockManager: BlockManager stopped
+26/12/18 22:06:42 INFO BlockManagerMaster: BlockManagerMaster stopped
+26/12/18 22:06:42 INFO OutputCommitCoordinator$OutputCommitCoordinatorEndpoint: OutputCommitCoordinator stopped!
+26/12/18 22:06:42 INFO SparkContext: Successfully stopped SparkContext (Uptime: 14972 ms)
